@@ -1,0 +1,667 @@
+/* ==========================================================================
+   CARTORA UI DESIGN SYSTEM — UNIFIED LUXURY EXPERIENCE (PHASE 3.6)
+   Extends variables.css & luxury-reference.css across all Cartora pages
+   ========================================================================== */
+
+/* Universal Body & Layout Setup */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-family-sans);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 5.5rem; /* Dock clearance */
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 7.5rem; /* Extra clearance for mobile floating dock */
+  }
+}
+
+/* Page Container Defaults */
+.page-luxury-wrapper {
+  flex: 1 0 auto;
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+}
+
+/* --------------------------------------------------------------------------
+   Universal Page Banner & Breadcrumb
+   -------------------------------------------------------------------------- */
+.page-banner-luxury {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 2rem 2.25rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.page-banner-luxury::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(197, 165, 114, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.page-banner-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.page-banner-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  max-width: 680px;
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Stat & Metric Cards (Champagne Gold Glass)
+   -------------------------------------------------------------------------- */
+.stat-card-luxury {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.stat-card-luxury:hover {
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15), 0 0 15px rgba(197, 165, 114, 0.18);
+}
+
+.stat-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--gold-gradient-soft);
+  border: 1px solid var(--gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-primary);
+  margin-bottom: 1rem;
+}
+
+.stat-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.stat-value-gold {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-subtext {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Badges & Pills System
+   -------------------------------------------------------------------------- */
+.cartora-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.badge-gold {
+  background: rgba(197, 165, 114, 0.15);
+  color: var(--gold-primary);
+  border: 1px solid rgba(197, 165, 114, 0.35);
+}
+
+[data-theme="light"] .badge-gold {
+  background: rgba(197, 165, 114, 0.18);
+  color: #8C6D3B;
+  border-color: rgba(197, 165, 114, 0.5);
+}
+
+.badge-approval {
+  background: rgba(245, 158, 11, 0.14);
+  color: #F59E0B;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-open {
+  background: rgba(16, 185, 129, 0.14);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.badge-pending {
+  background: rgba(245, 158, 11, 0.18);
+  color: #F59E0B;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.badge-approved {
+  background: rgba(16, 185, 129, 0.18);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.badge-strict {
+  background: rgba(239, 68, 68, 0.15);
+  color: #EF4444;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.badge-flexible {
+  background: rgba(197, 165, 114, 0.15);
+  color: var(--gold-primary);
+  border: 1px solid rgba(197, 165, 114, 0.35);
+}
+
+.badge-demo {
+  background: rgba(197, 165, 114, 0.2);
+  color: var(--gold-primary);
+  border: 1px dashed rgba(197, 165, 114, 0.6);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+[data-theme="light"] .badge-demo {
+  color: #8C6D3B;
+  background: rgba(197, 165, 114, 0.22);
+  border-color: rgba(140, 109, 59, 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   Form Controls (Luxury Inputs, Floating & Groups)
+   -------------------------------------------------------------------------- */
+.form-label-luxury {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.4rem;
+}
+
+.form-control-luxury,
+.form-select-luxury {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.95rem;
+  font-size: 0.925rem;
+  transition: all var(--transition-fast);
+}
+
+.form-control-luxury:focus,
+.form-select-luxury:focus {
+  background-color: var(--bg-surface);
+  border-color: var(--gold-primary);
+  box-shadow: 0 0 0 3px rgba(197, 165, 114, 0.25);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.form-control-luxury::placeholder {
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Tables (Luxury Glass Table)
+   -------------------------------------------------------------------------- */
+.table-luxury-wrapper {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.table-luxury {
+  width: 100%;
+  margin-bottom: 0;
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.table-luxury th {
+  background: var(--bg-surface-elevated);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table-luxury td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.table-luxury tr:last-child td {
+  border-bottom: none;
+}
+
+.table-luxury tr:hover td {
+  background: rgba(197, 165, 114, 0.04);
+}
+
+/* --------------------------------------------------------------------------
+   Progress Bars & Budget Indicators
+   -------------------------------------------------------------------------- */
+.progress-luxury {
+  height: 8px;
+  background-color: var(--bg-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.progress-bar-gold {
+  background: var(--gold-gradient);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.progress-bar-warning {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+}
+
+.progress-bar-danger {
+  background: linear-gradient(135deg, #EF4444, #DC2626);
+}
+
+/* --------------------------------------------------------------------------
+   Empty States
+   -------------------------------------------------------------------------- */
+.empty-state-luxury {
+  padding: 3.5rem 2rem;
+  text-align: center;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-xl);
+  margin: 1.5rem 0;
+}
+
+.empty-state-icon-box {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-full);
+  background: var(--gold-gradient-soft);
+  border: 1px solid var(--gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem auto;
+  color: var(--gold-primary);
+  box-shadow: 0 0 20px rgba(197, 165, 114, 0.2);
+}
+
+.empty-state-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.empty-state-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 440px;
+  margin: 0 auto 1.5rem auto;
+}
+
+/* --------------------------------------------------------------------------
+   Loading Skeletons
+   -------------------------------------------------------------------------- */
+.skeleton-box {
+  background: linear-gradient(90deg, var(--bg-surface-elevated) 25%, var(--bg-subtle) 50%, var(--bg-surface-elevated) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.6s infinite ease-in-out;
+  border-radius: var(--radius-md);
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* --------------------------------------------------------------------------
+   Interactive Tab Pills
+   -------------------------------------------------------------------------- */
+.nav-pills-luxury {
+  display: flex;
+  gap: 0.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  padding: 0.35rem;
+  width: fit-content;
+}
+
+.nav-pill-item {
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-pill-item:hover {
+  color: var(--text-primary);
+}
+
+.nav-pill-item.active {
+  background: var(--gold-gradient);
+  color: #080808 !important;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(197, 165, 114, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Print Styles for Receipts & Invoices
+   -------------------------------------------------------------------------- */
+@media print {
+  .luxury-header,
+  .floating-bottom-nav,
+  .sidebar-nav,
+  .btn,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+  .receipt-printable-card {
+    border: 1px solid #CCCCCC !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Bootstrap Primary Overrides & Universal Champagne Gold Branding
+   -------------------------------------------------------------------------- */
+.btn-primary {
+  background: var(--gold-gradient) !important;
+  color: #080808 !important;
+  border: 1px solid var(--gold-border) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 8px rgba(197, 165, 114, 0.2) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background: linear-gradient(135deg, #D4BA8C 0%, #F5E8D0 45%, #B3925F 100%) !important;
+  color: #080808 !important;
+  box-shadow: 0 0 16px rgba(197, 165, 114, 0.4) !important;
+  transform: translateY(-1px);
+}
+
+.badge.bg-primary {
+  background: rgba(197, 165, 114, 0.18) !important;
+  color: var(--gold-primary) !important;
+  border: 1px solid rgba(197, 165, 114, 0.4) !important;
+}
+
+.border-primary {
+  border-color: var(--gold-border) !important;
+}
+
+.text-cartora-primary,
+.text-primary {
+  color: var(--gold-primary) !important;
+}
+
+/* --------------------------------------------------------------------------
+   High-Contrast Light Theme Overrides (Ivory White Light Mode)
+   -------------------------------------------------------------------------- */
+[data-theme="light"] .text-white {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="light"] .text-secondary {
+  color: #4A4A54 !important;
+}
+
+[data-theme="light"] .text-muted {
+  color: #646470 !important;
+}
+
+[data-theme="light"] .glass-panel-luxury,
+[data-theme="light"] .page-banner-luxury,
+[data-theme="light"] .cartora-card,
+[data-theme="light"] .stat-card-luxury,
+[data-theme="light"] .stat-card,
+[data-theme="light"] .room-card,
+[data-theme="light"] .card {
+  background: #FFFFFF !important;
+  border-color: rgba(197, 165, 114, 0.32) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .luxury-header {
+  background: rgba(251, 249, 245, 0.9) !important;
+  border-bottom-color: rgba(197, 165, 114, 0.3) !important;
+}
+
+[data-theme="light"] .floating-bottom-nav {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(197, 165, 114, 0.35) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+[data-theme="light"] .floating-nav-item {
+  color: #646470 !important;
+}
+
+[data-theme="light"] .floating-nav-item.active {
+  color: var(--gold-primary) !important;
+}
+
+[data-theme="light"] .form-control-luxury,
+[data-theme="light"] .form-control-cartora,
+[data-theme="light"] .form-select-luxury {
+  background-color: #FFFFFF !important;
+  border-color: rgba(197, 165, 114, 0.35) !important;
+  color: #121214 !important;
+}
+
+[data-theme="light"] .badge-admin {
+  background: rgba(197, 165, 114, 0.18) !important;
+  color: #8C6D3B !important;
+  border: 1px solid rgba(197, 165, 114, 0.5) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Split-Screen Authentication Architecture
+   -------------------------------------------------------------------------- */
+.auth-split-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-page);
+}
+
+.auth-brand-side {
+  flex: 1;
+  background: linear-gradient(135deg, #080808 0%, #121216 50%, #1A1A22 100%);
+  border-right: 1px solid var(--border-color);
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="light"] .auth-brand-side {
+  background: linear-gradient(135deg, #F9F6F0 0%, #F1EAE0 50%, #E8DFD0 100%);
+  border-right-color: rgba(197, 165, 114, 0.3);
+}
+
+.auth-brand-side::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(197, 165, 114, 0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.auth-form-side {
+  width: 50%;
+  min-width: 480px;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 4rem;
+  background: var(--bg-page);
+}
+
+@media (max-width: 991.98px) {
+  .auth-split-wrapper {
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  .auth-brand-side {
+    display: none !important;
+  }
+  .auth-form-side {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 480px !important;
+    margin: 0 auto;
+    padding: 2rem 1.5rem !important;
+  }
+}
+
+.auth-card-luxury {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem 2rem;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  padding-right: 44px !important;
+}
+
+.btn-password-inside {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent !important;
+  border: none !important;
+  color: var(--gold-primary) !important;
+  padding: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  transition: opacity var(--transition-fast);
+}
+
+.btn-password-inside:hover {
+  opacity: 0.8;
+}
+
+/* --------------------------------------------------------------------------
+   Settings & Profile Layout (Sidebar Nav & Content Pane)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  .settings-sidebar-nav {
+    position: sticky;
+    top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .settings-sidebar-nav {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 0.5rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .settings-sidebar-nav .nav-pill-item {
+    flex-shrink: 0;
+  }
+}
+

@@ -1,0 +1,624 @@
+{
+  "prod-watches": {
+    "item": {
+      "id": "prod-watches",
+      "brand": "Fossil",
+      "name": "Fossil Neutra Chronograph Amber Glass Watch"
+    },
+    "matches": [
+      {
+        "title": "File:Barracudasauroides panxianensis MHNT Chine.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Barracudasauroides_panxianensis_MHNT_Chine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Barracudasauroides_panxianensis_MHNT_Chine.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Perisphinctes wartae - Museum fur Naturkunde, Berlin - DSC00011.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Perisphinctes_wartae_-_Museum_fur_Naturkunde%2C_Berlin_-_DSC00011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Perisphinctes_wartae_-_Museum_fur_Naturkunde,_Berlin_-_DSC00011.JPG",
+        "license": "CC0"
+      }
+    ]
+  },
+  "prod-elec-noise-smartwatch": {
+    "item": {
+      "id": "prod-elec-noise-smartwatch",
+      "brand": "Noise",
+      "name": "Noise ColorFit Pulse 2 Max Smartwatch"
+    },
+    "matches": [
+      {
+        "title": "File:Measurement of energy irradiance from single pulse sources (IA measurementofene935scha).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Measurement_of_energy_irradiance_from_single_pulse_sources_%28IA_measurementofene935scha%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Measurement_of_energy_irradiance_from_single_pulse_sources_(IA_measurementofene935scha).pdf",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Pacific Pulse June 2014 (IA GuamPacificPulseJUNE2014FINAL).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pacific_Pulse_June_2014_%28IA_GuamPacificPulseJUNE2014FINAL%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Pulse_June_2014_(IA_GuamPacificPulseJUNE2014FINAL).pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-elec-hp-pendrive": {
+    "item": {
+      "id": "prod-elec-hp-pendrive",
+      "brand": "HP",
+      "name": "HP v236w 64GB USB 2.0 Metal Pen Drive"
+    },
+    "matches": [
+      {
+        "title": "File:HPE Nimble Arrays.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/HPE_Nimble_Arrays.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:HPE_Nimble_Arrays.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Hp Icon icon 02.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hp_Icon_icon_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Hp_Icon_icon_02.png",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-elec-fireboltt-ninja": {
+    "item": {
+      "id": "prod-elec-fireboltt-ninja",
+      "brand": "Fire-Boltt",
+      "name": "Fire-Boltt Ninja Call Pro Plus 1.83-inch Bluetooth Calling Watch"
+    },
+    "matches": []
+  },
+  "prod-elec-zebronics-combo": {
+    "item": {
+      "id": "prod-elec-zebronics-combo",
+      "brand": "Zebronics",
+      "name": "Zebronics Zeb-Transformer Gaming Keyboard & Mouse Combo"
+    },
+    "matches": [
+      {
+        "title": "File:Zebronics CRT external TV tuner.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zebronics_CRT_external_TV_tuner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Zebronics_CRT_external_TV_tuner.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Zebronics headphones.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Zebronics_headphones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Zebronics_headphones.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-elec-portronics-cable": {
+    "item": {
+      "id": "prod-elec-portronics-cable",
+      "brand": "Portronics",
+      "name": "Portronics Konnect L 1.2M Fast Charging Lightning Cable"
+    },
+    "matches": []
+  },
+  "prod-elec-sony-xb100": {
+    "item": {
+      "id": "prod-elec-sony-xb100",
+      "brand": "Sony",
+      "name": "Sony SRS-XB100 Wireless Ultra-Portable Speaker"
+    },
+    "matches": [
+      {
+        "title": "File:CeBIT 2005 Sony Cyber-shot Stand.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/CeBIT_2005_Sony_Cyber-shot_Stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:CeBIT_2005_Sony_Cyber-shot_Stand.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:SONY STORE IN SHENZHEN (2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/SONY_STORE_IN_SHENZHEN_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:SONY_STORE_IN_SHENZHEN_(2).jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-fash-titan-neo": {
+    "item": {
+      "id": "prod-fash-titan-neo",
+      "brand": "Titan",
+      "name": "Titan Neo Workwear Quartz Analog Watch for Men"
+    },
+    "matches": [
+      {
+        "title": "File:Titan-crystal bar.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Titan-crystal_bar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Vase (AM 9242-2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Vase_%28AM_9242-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Vase_(AM_9242-2).jpg",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "prod-fash-fastrack-watch": {
+    "item": {
+      "id": "prod-fash-fastrack-watch",
+      "brand": "Fastrack",
+      "name": "Fastrack Casual Analog Watch for Men"
+    },
+    "matches": [
+      {
+        "title": "File:Watch fastrack.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Watch_fastrack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Watch_fastrack.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:GoAheadFastrackE200.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/GoAheadFastrackE200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:GoAheadFastrackE200.jpg",
+        "license": "CC0"
+      }
+    ]
+  },
+  "prod-fash-casio-vintage": {
+    "item": {
+      "id": "prod-fash-casio-vintage",
+      "brand": "Casio",
+      "name": "Casio Vintage Digital Stainless Steel Watch A168WA"
+    },
+    "matches": [
+      {
+        "title": "File:Vintage Casio Computer Quartz CQ-1 Electronic Pocket Calculator, Made in Japan, Circa 1975 (11574678186).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Vintage_Casio_Computer_Quartz_CQ-1_Electronic_Pocket_Calculator%2C_Made_in_Japan%2C_Circa_1975_%2811574678186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Vintage_Casio_Computer_Quartz_CQ-1_Electronic_Pocket_Calculator,_Made_in_Japan,_Circa_1975_(11574678186).jpg",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:CASIO Vintage CA-53WF-8BEF.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/CASIO_Vintage_CA-53WF-8BEF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:CASIO_Vintage_CA-53WF-8BEF.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-fash-skechers-gowalk": {
+    "item": {
+      "id": "prod-fash-skechers-gowalk",
+      "brand": "Skechers",
+      "name": "Skechers GO WALK 6 Slip-On Walking Shoes"
+    },
+    "matches": [
+      {
+        "title": "File:January to December 2002 (IA cfaminutes18april2002).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/January_to_December_2002_%28IA_cfaminutes18april2002%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:January_to_December_2002_(IA_cfaminutes18april2002).pdf",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:January to December 2002 (IA cfaminutes21feb2002).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/January_to_December_2002_%28IA_cfaminutes21feb2002%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:January_to_December_2002_(IA_cfaminutes21feb2002).pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-fash-lenskart-sunglass": {
+    "item": {
+      "id": "prod-fash-lenskart-sunglass",
+      "brand": "Lenskart",
+      "name": "Vincent Chase Polarized Clubmaster Sunglasses"
+    },
+    "matches": [
+      {
+        "title": "File:Piyush Bansal of Lenskart239.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Piyush_Bansal_of_Lenskart239.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Piyush_Bansal_of_Lenskart239.JPG",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lenskart.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lenskart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Lenskart.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-groc-1": {
+    "item": {
+      "id": "prod-groc-1",
+      "brand": "Daawat",
+      "name": "Daawat Rozana Gold Basmati Rice 5kg"
+    },
+    "matches": [
+      {
+        "title": "File:Daawat Restaurant 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Daawat_Restaurant_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Daawat_Restaurant_1.jpg",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:PROVERBII UTILI, E VIRTUOSI IN LINGUA ARABA, PERSIANA, E TURCA, GRAN PARTE IN VERSI - Con la loro ispiegatione in Lingua Latina & Italiana.pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/PROVERBII_UTILI%2C_E_VIRTUOSI_IN_LINGUA_ARABA%2C_PERSIANA%2C_E_TURCA%2C_GRAN_PARTE_IN_VERSI_-_Con_la_loro_ispiegatione_in_Lingua_Latina_%26_Italiana.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:PROVERBII_UTILI,_E_VIRTUOSI_IN_LINGUA_ARABA,_PERSIANA,_E_TURCA,_GRAN_PARTE_IN_VERSI_-_Con_la_loro_ispiegatione_in_Lingua_Latina_%26_Italiana.pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-groc-22": {
+    "item": {
+      "id": "prod-groc-22",
+      "brand": "MDH",
+      "name": "MDH Chunky Chat Masala 100g"
+    },
+    "matches": [
+      {
+        "name": "MDH Chunky Chat Masala 100 gm",
+        "brands": "MDH",
+        "url": "https://images.openfoodfacts.org/images/products/890/216/700/0065/front_fr.11.400.jpg",
+        "sourceUrl": "https://in.openfoodfacts.org/product/8902167000065",
+        "license": "ODbL / Open Food Facts"
+      },
+      {
+        "name": "KASHMIRI CHILLI POWDER mdh",
+        "brands": "MDH",
+        "url": "https://images.openfoodfacts.org/images/products/890/216/700/1284/front_en.3.400.jpg",
+        "sourceUrl": "https://in.openfoodfacts.org/product/8902167001284",
+        "license": "ODbL / Open Food Facts"
+      }
+    ]
+  },
+  "prod-groc-25": {
+    "item": {
+      "id": "prod-groc-25",
+      "brand": "Epigamia",
+      "name": "Epigamia Greek Yogurt Natural High Protein 400g"
+    },
+    "matches": [
+      {
+        "name": "GREEK YOGURT natural",
+        "brands": "Epigamia",
+        "url": "https://images.openfoodfacts.org/images/products/890/605/963/5007/front_en.7.400.jpg",
+        "sourceUrl": "https://in.openfoodfacts.org/product/8906059635007",
+        "license": "ODbL / Open Food Facts"
+      },
+      {
+        "name": "Epigamia Everyday Yogurt Mango",
+        "brands": "Epigamia",
+        "url": "https://images.openfoodfacts.org/images/products/890/605/963/6936/front_en.3.400.jpg",
+        "sourceUrl": "https://in.openfoodfacts.org/product/8906059636936",
+        "license": "ODbL / Open Food Facts"
+      }
+    ]
+  },
+  "prod-care-8": {
+    "item": {
+      "id": "prod-care-8",
+      "brand": "L'Oréal",
+      "name": "L'Oréal Professionnel Absolut Repair Hair Mask 250g"
+    },
+    "matches": [
+      {
+        "name": "Garnier Skin Naturals Vitamin C Face Wash",
+        "brands": "Garnier",
+        "url": "https://images.openbeautyfacts.org/images/products/890/152/600/5208/front_en.6.400.jpg",
+        "sourceUrl": "https://in.openbeautyfacts.org/product/8901526005208",
+        "license": "ODbL / Open Beauty Facts"
+      },
+      {
+        "name": "L'OREAL Hyaluron Moisture",
+        "brands": "L'Oréal",
+        "url": "https://images.openbeautyfacts.org/images/products/890/152/660/6405/front_en.3.400.jpg",
+        "sourceUrl": "https://in.openbeautyfacts.org/product/8901526606405",
+        "license": "ODbL / Open Beauty Facts"
+      }
+    ]
+  },
+  "prod-care-13": {
+    "item": {
+      "id": "prod-care-13",
+      "brand": "Kama Ayurveda",
+      "name": "Kama Ayurveda Pure Rose Water Facial Toner 200ml"
+    },
+    "matches": [
+      {
+        "title": "File:Kama-Ayurveda-logo.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kama-Ayurveda-logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Kama-Ayurveda-logo.png",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Kama Ayurveda Logo.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Kama_Ayurveda_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Kama_Ayurveda_Logo.png",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-care-22": {
+    "item": {
+      "id": "prod-care-22",
+      "brand": "Bombay Shaving Co",
+      "name": "Bombay Shaving Company 6-in-1 Precision Grooming Kit"
+    },
+    "matches": []
+  },
+  "prod-stat-2": {
+    "item": {
+      "id": "prod-stat-2",
+      "brand": "Classmate",
+      "name": "Classmate Pulse 6-Subject Spiral Bound Notebook 300 Pages"
+    },
+    "matches": [
+      {
+        "title": "File:Casual essays of the Sun; editorial articles on many subjects, clothed with the philosophy of the bright side of things (IA casualessays00cookrich).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Casual_essays_of_the_Sun%3B_editorial_articles_on_many_subjects%2C_clothed_with_the_philosophy_of_the_bright_side_of_things_%28IA_casualessays00cookrich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Casual_essays_of_the_Sun;_editorial_articles_on_many_subjects,_clothed_with_the_philosophy_of_the_bright_side_of_things_(IA_casualessays00cookrich).pdf",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:The New York Evangelist 1847-02-11- Vol 18 Iss 6 (IA sim evangelist-and-religious-review 1847-02-11 18 6).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_New_York_Evangelist_1847-02-11-_Vol_18_Iss_6_%28IA_sim_evangelist-and-religious-review_1847-02-11_18_6%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:The_New_York_Evangelist_1847-02-11-_Vol_18_Iss_6_(IA_sim_evangelist-and-religious-review_1847-02-11_18_6).pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-stat-3": {
+    "item": {
+      "id": "prod-stat-3",
+      "brand": "Pilot",
+      "name": "Pilot V7 Hi-Tecpoint 0.7mm Liquid Ink Roller Pen Pack of 3"
+    },
+    "matches": [
+      {
+        "title": "File:Jak-18 Góraszka 2008 1.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jak-18_G%C3%B3raszka_2008_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Jak-18_G%C3%B3raszka_2008_1.JPG",
+        "license": "Attribution"
+      },
+      {
+        "title": "File:Thulin-Blériot XI replica.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Thulin-Bl%C3%A9riot_XI_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Thulin-Bl%C3%A9riot_XI_replica.jpg",
+        "license": "FAL"
+      }
+    ]
+  },
+  "prod-stat-4": {
+    "item": {
+      "id": "prod-stat-4",
+      "brand": "Faber-Castell",
+      "name": "Faber-Castell Triangular Colour Pencils 24 Shades"
+    },
+    "matches": [
+      {
+        "title": "File:Pencil Fabrick Fabers. In Stein.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pencil_Fabrick_Fabers._In_Stein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Pencil_Fabrick_Fabers._In_Stein.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:AW Faber blue pencils catalog 1940.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/AW_Faber_blue_pencils_catalog_1940.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:AW_Faber_blue_pencils_catalog_1940.png",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-stat-7": {
+    "item": {
+      "id": "prod-stat-7",
+      "brand": "Camlin",
+      "name": "Camlin Kokuyo Artist Water Colour Cakes 24 Shades"
+    },
+    "matches": [
+      {
+        "title": "File:Seattle - Camlin Hotel to Olive Tower.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Seattle_-_Camlin_Hotel_to_Olive_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Seattle_-_Camlin_Hotel_to_Olive_Tower.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Seattle - looking west toward the Paramount and other buildings.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Seattle_-_looking_west_toward_the_Paramount_and_other_buildings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Seattle_-_looking_west_toward_the_Paramount_and_other_buildings.jpg",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "prod-stat-8": {
+    "item": {
+      "id": "prod-stat-8",
+      "brand": "Brustro",
+      "name": "Brustro Artists Mixed Media Sketchbook A4 250gsm"
+    },
+    "matches": [
+      {
+        "title": "File:3D Big Ben Model.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/3D_Big_Ben_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:3D_Big_Ben_Model.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-stat-9": {
+    "item": {
+      "id": "prod-stat-9",
+      "brand": "Luxor",
+      "name": "Luxor Microliter Fine Tip Highlighters Pack of 5 Pastel Shades"
+    },
+    "matches": [
+      {
+        "title": "File:Luxor 11.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Luxor_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Luxor_11.jpg",
+        "license": "CC BY 3.0"
+      },
+      {
+        "title": "File:Luxor, Egypt, Life on the streets of Luxor.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Luxor%2C_Egypt%2C_Life_on_the_streets_of_Luxor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Life_on_the_streets_of_Luxor.jpg",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "prod-stat-10": {
+    "item": {
+      "id": "prod-stat-10",
+      "brand": "Kangaro",
+      "name": "Kangaro Heavy Duty Paper Stapler HP-45 with Pins"
+    },
+    "matches": [
+      {
+        "title": "File:Coleman Municipal Airport - 42I Classbook.pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Coleman_Municipal_Airport_-_42I_Classbook.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Coleman_Municipal_Airport_-_42I_Classbook.pdf",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Collections for a monograph of Tasmanian land shells (IA collectionsmono00legr).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Collections_for_a_monograph_of_Tasmanian_land_shells_%28IA_collectionsmono00legr%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Collections_for_a_monograph_of_Tasmanian_land_shells_(IA_collectionsmono00legr).pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-stat-11": {
+    "item": {
+      "id": "prod-stat-11",
+      "brand": "Cello",
+      "name": "Cello Gripper Ballpoint Pens 0.7mm Blue Pack of 25"
+    },
+    "matches": [
+      {
+        "title": "File:Cello front side.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cello_front_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Cello_front_side.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Cello study.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Cello_study.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Cello_study.jpg",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "prod-stat-18": {
+    "item": {
+      "id": "prod-stat-18",
+      "brand": "Fevikwik",
+      "name": "Fevikwik Instant Adhesive Gel 3g Pack of 5"
+    },
+    "matches": []
+  },
+  "prod-stat-19": {
+    "item": {
+      "id": "prod-stat-19",
+      "brand": "Paperkraft",
+      "name": "Paperkraft Expressions Leatherette Hardbound Journal 192 Pages"
+    },
+    "matches": []
+  },
+  "prod-stat-20": {
+    "item": {
+      "id": "prod-stat-20",
+      "brand": "Nataraj",
+      "name": "Nataraj 621 Bold Pencils Box of 50"
+    },
+    "matches": [
+      {
+        "title": "File:Shiva as the Lord of Dance LACMA edit.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Nataraja(Lord of the Dance) -makeup.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nataraja%28Lord_of_the_Dance%29_-makeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Nataraja(Lord_of_the_Dance)_-makeup.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-stat-22": {
+    "item": {
+      "id": "prod-stat-22",
+      "brand": "Faber-Castell",
+      "name": "Faber-Castell Connector Pen Marker Set 25 Shades"
+    },
+    "matches": [
+      {
+        "title": "File:Glimpses of the cosmos (IA cu31924087910919).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Glimpses_of_the_cosmos_%28IA_cu31924087910919%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_cosmos_(IA_cu31924087910919).pdf",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "prod-stat-23": {
+    "item": {
+      "id": "prod-stat-23",
+      "brand": "Oddy",
+      "name": "Oddy Multipurpose Self-Adhesive Label Sheets A4 100 Sheets"
+    },
+    "matches": [
+      {
+        "title": "File:Victoria Daily Times (1905-01-09) (IA victoriadailytimes19050109).pdf",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Victoria_Daily_Times_%281905-01-09%29_%28IA_victoriadailytimes19050109%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Daily_Times_(1905-01-09)_(IA_victoriadailytimes19050109).pdf",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:BritishMuseumKeepers Oddy.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/BritishMuseumKeepers_Oddy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:BritishMuseumKeepers_Oddy.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "prod-stat-24": {
+    "item": {
+      "id": "prod-stat-24",
+      "brand": "Kokuyo",
+      "name": "Kokuyo Campus Twin-Ring Dot Grid Notebook B5 50 Sheets"
+    },
+    "matches": [
+      {
+        "title": "File:Kokuyo Shinagawa.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Kokuyo_Shinagawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Kokuyo_Shinagawa.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Campus(Notebook) Series 2026-05.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Campus%28Notebook%29_Series_2026-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Campus(Notebook)_Series_2026-05.jpg",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "prod-stat-25": {
+    "item": {
+      "id": "prod-stat-25",
+      "brand": "Luxor",
+      "name": "Luxor Whiteboard Markers Bullet Tip Assorted Pack of 4"
+    },
+    "matches": [
+      {
+        "title": "File:Luxor 11.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Luxor_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Luxor_11.jpg",
+        "license": "CC BY 3.0"
+      },
+      {
+        "title": "File:Luxor, Egypt, Life on the streets of Luxor.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Luxor%2C_Egypt%2C_Life_on_the_streets_of_Luxor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descUrl": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Life_on_the_streets_of_Luxor.jpg",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1058 @@
+{
+  "Electronics": [
+    {
+      "id": "prod-headphones",
+      "brand": "Sony",
+      "name": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones"
+    },
+    {
+      "id": "prod-elec-airpods-pro",
+      "brand": "Apple",
+      "name": "Apple AirPods Pro (2nd Gen) with MagSafe Case"
+    },
+    {
+      "id": "prod-elec-boat-rockerz",
+      "brand": "boAt",
+      "name": "boAt Rockerz 450 Bluetooth On-Ear Headphones"
+    },
+    {
+      "id": "prod-elec-samsung-tab",
+      "brand": "Samsung",
+      "name": "Samsung Galaxy Tab A9+ Wi-Fi 64GB"
+    },
+    {
+      "id": "prod-elec-oneplus-buds",
+      "brand": "OnePlus",
+      "name": "OnePlus Nord Buds 2r TWS Earbuds"
+    },
+    {
+      "id": "prod-elec-noise-smartwatch",
+      "brand": "Noise",
+      "name": "Noise ColorFit Pulse 2 Max Smartwatch"
+    },
+    {
+      "id": "prod-elec-jbl-flip6",
+      "brand": "JBL",
+      "name": "JBL Flip 6 Portable Waterproof Bluetooth Speaker"
+    },
+    {
+      "id": "prod-elec-logitech-mouse",
+      "brand": "Logitech",
+      "name": "Logitech MX Master 3S Wireless Performance Mouse"
+    },
+    {
+      "id": "prod-elec-sandisk-ssd",
+      "brand": "SanDisk",
+      "name": "SanDisk Extreme Portable 1TB NVMe SSD"
+    },
+    {
+      "id": "prod-elec-anker-powerbank",
+      "brand": "Anker",
+      "name": "Anker 737 Power Bank (PowerCore 24K)"
+    },
+    {
+      "id": "prod-elec-dell-km3322w",
+      "brand": "Dell",
+      "name": "Dell Wireless Keyboard and Mouse KM3322W Combo"
+    },
+    {
+      "id": "prod-elec-hp-pendrive",
+      "brand": "HP",
+      "name": "HP v236w 64GB USB 2.0 Metal Pen Drive"
+    },
+    {
+      "id": "prod-elec-fireboltt-ninja",
+      "brand": "Fire-Boltt",
+      "name": "Fire-Boltt Ninja Call Pro Plus 1.83-inch Bluetooth Calling Watch"
+    },
+    {
+      "id": "prod-elec-mi-camera",
+      "brand": "Xiaomi",
+      "name": "Mi 360 Home Security Camera 2K Pro"
+    },
+    {
+      "id": "prod-elec-tplink-router",
+      "brand": "TP-Link",
+      "name": "TP-Link Archer C6 AC1200 Dual Band Gigabit Wi-Fi Router"
+    },
+    {
+      "id": "prod-elec-philips-hue",
+      "brand": "Philips",
+      "name": "Philips Hue White & Color Ambiance Smart Bulb E27"
+    },
+    {
+      "id": "prod-elec-zebronics-combo",
+      "brand": "Zebronics",
+      "name": "Zebronics Zeb-Transformer Gaming Keyboard & Mouse Combo"
+    },
+    {
+      "id": "prod-elec-portronics-cable",
+      "brand": "Portronics",
+      "name": "Portronics Konnect L 1.2M Fast Charging Lightning Cable"
+    },
+    {
+      "id": "prod-elec-echo-dot",
+      "brand": "Amazon",
+      "name": "Amazon Echo Dot (5th Gen) Smart Speaker with Alexa"
+    },
+    {
+      "id": "prod-elec-wacom-one",
+      "brand": "Wacom",
+      "name": "Wacom One by CTL-472 Digital Drawing Pen Tablet"
+    },
+    {
+      "id": "prod-elec-belkin-magsafe",
+      "brand": "Belkin",
+      "name": "Belkin BoostCharge Pro 3-in-1 Wireless MagSafe Charger"
+    },
+    {
+      "id": "prod-elec-seagate-2tb",
+      "brand": "Seagate",
+      "name": "Seagate One Touch 2TB External Hard Drive"
+    },
+    {
+      "id": "prod-elec-sony-xb100",
+      "brand": "Sony",
+      "name": "Sony SRS-XB100 Wireless Ultra-Portable Speaker"
+    },
+    {
+      "id": "prod-elec-boult-z40",
+      "brand": "Boult",
+      "name": "Boult Audio Z40 True Wireless Earbuds"
+    },
+    {
+      "id": "prod-elec-ambrane-20k",
+      "brand": "Ambrane",
+      "name": "Ambrane 20000mAh Power Bank Stylo 20K"
+    },
+    {
+      "id": "prod-elec-typec-adapter",
+      "brand": "Realtek",
+      "name": "Realtek USB Type C to 3.5mm Headphone Jack Adapter"
+    }
+  ],
+  "Fashion": [
+    {
+      "id": "prod-sneakers",
+      "brand": "Nike",
+      "name": "Nike Air Jordan 1 Low Retro Sneakers"
+    },
+    {
+      "id": "prod-watches",
+      "brand": "Fossil",
+      "name": "Fossil Neutra Chronograph Amber Glass Watch"
+    },
+    {
+      "id": "prod-fash-levis-jeans",
+      "brand": "Levi's",
+      "name": "Levi's 511 Slim Fit Men's Stretch Denim Jeans"
+    },
+    {
+      "id": "prod-fash-puma-smash",
+      "brand": "Puma",
+      "name": "Puma Smash v2 Unisex Leather Low-Top Sneakers"
+    },
+    {
+      "id": "prod-fash-adidas-jacket",
+      "brand": "Adidas",
+      "name": "Adidas Essentials 3-Stripes Fleece Track Top"
+    },
+    {
+      "id": "prod-fash-titan-neo",
+      "brand": "Titan",
+      "name": "Titan Neo Workwear Quartz Analog Watch for Men"
+    },
+    {
+      "id": "prod-fash-rayban-aviator",
+      "brand": "Ray-Ban",
+      "name": "Ray-Ban Aviator Classic Green Lens Sunglasses"
+    },
+    {
+      "id": "prod-fash-fabindia-kurta",
+      "brand": "FabIndia",
+      "name": "FabIndia Men's Cotton Silk Solid Long Kurta"
+    },
+    {
+      "id": "prod-fash-allensolly-shirt",
+      "brand": "Allen Solly",
+      "name": "Allen Solly Men's Slim Fit Casual Shirt"
+    },
+    {
+      "id": "prod-fash-woodland-boots",
+      "brand": "Woodland",
+      "name": "Woodland Camel Nubuck Leather Rugged Hiking Boots"
+    },
+    {
+      "id": "prod-fash-hm-tshirt",
+      "brand": "H&M",
+      "name": "H&M Relaxed Fit Heavyweight Cotton T-Shirt"
+    },
+    {
+      "id": "prod-fash-zara-sweater",
+      "brand": "Zara",
+      "name": "Zara Textured Knit V-Neck Fine Cotton Sweater"
+    },
+    {
+      "id": "prod-fash-fastrack-watch",
+      "brand": "Fastrack",
+      "name": "Fastrack Casual Analog Watch for Men"
+    },
+    {
+      "id": "prod-fash-uspa-polo",
+      "brand": "U.S. Polo Assn.",
+      "name": "U.S. Polo Assn. Denim Co. Solid Cotton Pique Polo"
+    },
+    {
+      "id": "prod-fash-redtape-boots",
+      "brand": "Red Tape",
+      "name": "Red Tape Classic Leather Chelsea Boots"
+    },
+    {
+      "id": "prod-fash-tommy-wallet",
+      "brand": "Tommy Hilfiger",
+      "name": "Tommy Hilfiger Leather Tri-Fold Wallet for Men"
+    },
+    {
+      "id": "prod-fash-casio-vintage",
+      "brand": "Casio",
+      "name": "Casio Vintage Digital Stainless Steel Watch A168WA"
+    },
+    {
+      "id": "prod-fash-wildcraft-rucksack",
+      "brand": "Wildcraft",
+      "name": "Wildcraft 45L Unisex Rucksack Trailblazer"
+    },
+    {
+      "id": "prod-fash-manyavar-sherwani",
+      "brand": "Manyavar",
+      "name": "Manyavar Jacquard Silk Blend Indo-Western Sherwani"
+    },
+    {
+      "id": "prod-fash-biba-anarkali",
+      "brand": "Biba",
+      "name": "Biba Women's Printed Anarkali Kurta & Dupatta Set"
+    },
+    {
+      "id": "prod-fash-skechers-gowalk",
+      "brand": "Skechers",
+      "name": "Skechers GO WALK 6 Slip-On Walking Shoes"
+    },
+    {
+      "id": "prod-fash-parkavenue-trouser",
+      "brand": "Park Avenue",
+      "name": "Park Avenue Men's Classic Formal Trousers"
+    },
+    {
+      "id": "prod-fash-lavie-tote",
+      "brand": "Lavie",
+      "name": "Lavie Women's Betula Structured Shoulder Tote Bag"
+    },
+    {
+      "id": "prod-fash-baggit-handbag",
+      "brand": "Baggit",
+      "name": "Baggit Soft Grain Faux Leather Handbag"
+    },
+    {
+      "id": "prod-fash-peterengland-blazer",
+      "brand": "Peter England",
+      "name": "Peter England Men's Slim Fit Formal Blazer"
+    },
+    {
+      "id": "prod-fash-lenskart-sunglass",
+      "brand": "Lenskart",
+      "name": "Vincent Chase Polarized Clubmaster Sunglasses"
+    }
+  ],
+  "Groceries": [
+    {
+      "id": "prod-groc-1",
+      "brand": "Daawat",
+      "name": "Daawat Rozana Gold Basmati Rice 5kg"
+    },
+    {
+      "id": "prod-groc-2",
+      "brand": "Fortune",
+      "name": "Fortune Sunlite Refined Sunflower Oil 5L"
+    },
+    {
+      "id": "prod-groc-3",
+      "brand": "Amul",
+      "name": "Amul Pure Cow Ghee Tin 1L"
+    },
+    {
+      "id": "prod-groc-4",
+      "brand": "Tata Sampann",
+      "name": "Tata Sampann Unpolished Toor Dal 1kg"
+    },
+    {
+      "id": "prod-groc-5",
+      "brand": "Happilo",
+      "name": "Happilo 100% Natural Premium California Almonds 500g"
+    },
+    {
+      "id": "prod-groc-6",
+      "brand": "Organic India",
+      "name": "Organic India Tulsi Green Tea Classic 25 Tea Bags"
+    },
+    {
+      "id": "prod-groc-7",
+      "brand": "Blue Tokai",
+      "name": "Blue Tokai Vienna Roast Ground Coffee 250g"
+    },
+    {
+      "id": "prod-groc-8",
+      "brand": "Quaker",
+      "name": "Quaker Rolled Oats 100% Wholegrain 1kg"
+    },
+    {
+      "id": "prod-groc-9",
+      "brand": "Lindt",
+      "name": "Lindt Excellence 70% Cocoa Dark Chocolate 100g"
+    },
+    {
+      "id": "prod-groc-10",
+      "brand": "Dabur",
+      "name": "Dabur Honey 100% Pure Squeezy Pack 1kg"
+    },
+    {
+      "id": "prod-groc-11",
+      "brand": "Aashirvaad",
+      "name": "Aashirvaad Shuddh Chakki Atta 10kg"
+    },
+    {
+      "id": "prod-groc-12",
+      "brand": "Tata Salt",
+      "name": "Tata Salt Vacuum Evaporated Iodised Salt 1kg"
+    },
+    {
+      "id": "prod-groc-13",
+      "brand": "Maggi",
+      "name": "Maggi 2-Minute Masala Instant Noodles 12-Pack"
+    },
+    {
+      "id": "prod-groc-14",
+      "brand": "Cadbury",
+      "name": "Cadbury Bournvita Chocolate Health Drink 1kg"
+    },
+    {
+      "id": "prod-groc-15",
+      "brand": "Red Label",
+      "name": "Brooke Bond Red Label Natural Care Tea 1kg"
+    },
+    {
+      "id": "prod-groc-16",
+      "brand": "Nescafe",
+      "name": "Nescafe Classic 100% Pure Instant Coffee Jar 200g"
+    },
+    {
+      "id": "prod-groc-17",
+      "brand": "Saffola",
+      "name": "Saffola Total Pro Heart Conscious Edible Oil 5L"
+    },
+    {
+      "id": "prod-groc-18",
+      "brand": "Catch",
+      "name": "Catch Pink Himalayan Rock Salt Grinder 100g"
+    },
+    {
+      "id": "prod-groc-19",
+      "brand": "Kellogg's",
+      "name": "Kellogg's Real Almond & Honey Corn Flakes 1kg"
+    },
+    {
+      "id": "prod-groc-20",
+      "brand": "Nutella",
+      "name": "Nutella Hazelnut Spread with Cocoa 750g Jar"
+    },
+    {
+      "id": "prod-groc-21",
+      "brand": "Kissan",
+      "name": "Kissan Fresh Tomato Ketchup Glass Bottle 1.2kg"
+    },
+    {
+      "id": "prod-groc-22",
+      "brand": "MDH",
+      "name": "MDH Chunky Chat Masala 100g"
+    },
+    {
+      "id": "prod-groc-23",
+      "brand": "Everest",
+      "name": "Everest Pav Bhaji Masala 100g"
+    },
+    {
+      "id": "prod-groc-24",
+      "brand": "Sunfeast",
+      "name": "Sunfeast Dark Fantasy Choco Fills Cookies 300g"
+    },
+    {
+      "id": "prod-groc-25",
+      "brand": "Epigamia",
+      "name": "Epigamia Greek Yogurt Natural High Protein 400g"
+    },
+    {
+      "id": "prod-groc-26",
+      "brand": "Raw Pressery",
+      "name": "Raw Pressery Cold Pressed Valencia Orange Juice 1L"
+    }
+  ],
+  "Home & Kitchen": [
+    {
+      "id": "prod-home-1",
+      "brand": "Prestige",
+      "name": "Prestige Iris 750W Mixer Grinder with 4 Jars"
+    },
+    {
+      "id": "prod-home-2",
+      "brand": "Philips",
+      "name": "Philips Daily Collection 1.2L Electric Kettle HD9306"
+    },
+    {
+      "id": "prod-home-3",
+      "brand": "Pigeon",
+      "name": "Pigeon by Stovekraft 3-Burner Toughened Glass Gas Stove"
+    },
+    {
+      "id": "prod-home-4",
+      "brand": "Kent",
+      "name": "Kent Grand Plus RO+UV+UF Water Purifier 9L"
+    },
+    {
+      "id": "prod-home-5",
+      "brand": "Bajaj",
+      "name": "Bajaj New Shakti 15L Storage Water Heater Geyser"
+    },
+    {
+      "id": "prod-home-6",
+      "brand": "Victorinox",
+      "name": "Victorinox Swiss Classic 5-Piece Kitchen Knife Set"
+    },
+    {
+      "id": "prod-home-7",
+      "brand": "Bombay Dyeing",
+      "name": "Bombay Dyeing 100% Cotton Double Bedsheet with 2 Pillow Covers"
+    },
+    {
+      "id": "prod-home-8",
+      "brand": "Milton",
+      "name": "Milton Thermosteel Flip Lid Flask 1000ml"
+    },
+    {
+      "id": "prod-home-9",
+      "brand": "Borosil",
+      "name": "Borosil Vision Glass Tumblers Set of 6 295ml"
+    },
+    {
+      "id": "prod-home-10",
+      "brand": "Wonderchef",
+      "name": "Wonderchef Nutri-blend 400W Mixer Grinder & Blender"
+    },
+    {
+      "id": "prod-home-11",
+      "brand": "Hawkins",
+      "name": "Hawkins Contura Hard Anodized 3L Pressure Cooker"
+    },
+    {
+      "id": "prod-home-12",
+      "brand": "Cello",
+      "name": "Cello Checkers Plastic PET Container Set of 18"
+    },
+    {
+      "id": "prod-home-13",
+      "brand": "Solimo",
+      "name": "Solimo Microfibre Comforter Blanket Double Bed"
+    },
+    {
+      "id": "prod-home-14",
+      "brand": "Sleepyhead",
+      "name": "Sleepyhead Original Orthopedic Memory Foam Pillow"
+    },
+    {
+      "id": "prod-home-15",
+      "brand": "Scotch-Brite",
+      "name": "Scotch-Brite Spin Mop with Microfiber Refills"
+    },
+    {
+      "id": "prod-home-16",
+      "brand": "Bajaj",
+      "name": "Bajaj Rex 500W Mixer Grinder with Nutri-Pro Feature"
+    },
+    {
+      "id": "prod-home-17",
+      "brand": "Morphy Richards",
+      "name": "Morphy Richards 300W Hand Blender with Stainless Steel Stem"
+    },
+    {
+      "id": "prod-home-18",
+      "brand": "Godrej aer",
+      "name": "Godrej aer O Spray Air Freshener Cool Surf Blue 240ml"
+    },
+    {
+      "id": "prod-home-19",
+      "brand": "Wipro",
+      "name": "Wipro 16A Wi-Fi Smart Plug with Energy Monitoring"
+    },
+    {
+      "id": "prod-home-20",
+      "brand": "Agaro",
+      "name": "Agaro Regency Multicooker 1.2L Electric Kettle"
+    },
+    {
+      "id": "prod-home-21",
+      "brand": "Tupperware",
+      "name": "Tupperware Modular Mates Oval Storage Set 4-Piece"
+    },
+    {
+      "id": "prod-home-22",
+      "brand": "Pigeon",
+      "name": "Pigeon Sheen 1000W Dry Iron"
+    },
+    {
+      "id": "prod-home-23",
+      "brand": "Kuber Industries",
+      "name": "Kuber Industries Non-Woven Wardrobe Saree Organizer Set of 6"
+    },
+    {
+      "id": "prod-home-24",
+      "brand": "Vinod",
+      "name": "Vinod Stainless Steel Induction Base Saucepan 1.5L"
+    },
+    {
+      "id": "prod-home-25",
+      "brand": "Story@Home",
+      "name": "Story@Home Blackout Thermal Insulated Door Curtains Set of 2"
+    },
+    {
+      "id": "prod-home-26",
+      "brand": "Pigeon",
+      "name": "Pigeon by Stovekraft Non-Stick Flat Tawa 280mm"
+    }
+  ],
+  "Personal Care": [
+    {
+      "id": "prod-care-1",
+      "brand": "Minimalist",
+      "name": "Minimalist 10% Niacinamide Face Serum with Zinc 30ml"
+    },
+    {
+      "id": "prod-care-2",
+      "brand": "The Derma Co",
+      "name": "The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 50g"
+    },
+    {
+      "id": "prod-care-3",
+      "brand": "Philips",
+      "name": "Philips OneBlade Hybrid Trimmer & Shaver QP1424"
+    },
+    {
+      "id": "prod-care-4",
+      "brand": "Dyson",
+      "name": "Dyson Supersonic Hair Dryer HD08 Iron/Fuchsia"
+    },
+    {
+      "id": "prod-care-5",
+      "brand": "Nivea",
+      "name": "Nivea Soft Light Moisturizer Cream with Vitamin E 300ml"
+    },
+    {
+      "id": "prod-care-6",
+      "brand": "Cetaphil",
+      "name": "Cetaphil Gentle Skin Cleanser for Sensitive Skin 250ml"
+    },
+    {
+      "id": "prod-care-7",
+      "brand": "Forest Essentials",
+      "name": "Forest Essentials Ayurvedic Soundarya Radiance Cream 50g"
+    },
+    {
+      "id": "prod-care-8",
+      "brand": "L'Oréal",
+      "name": "L'Oréal Professionnel Absolut Repair Hair Mask 250g"
+    },
+    {
+      "id": "prod-care-9",
+      "brand": "Oral-B",
+      "name": "Oral-B Vitality CrossAction Electric Rechargeable Toothbrush"
+    },
+    {
+      "id": "prod-care-10",
+      "brand": "Biotique",
+      "name": "Biotique Morning Nectar Flawless Skin Moisturizer 190ml"
+    },
+    {
+      "id": "prod-care-11",
+      "brand": "Plum",
+      "name": "Plum Green Tea Alcohol-Free Toner with Glycolic Acid 200ml"
+    },
+    {
+      "id": "prod-care-12",
+      "brand": "MCaffeine",
+      "name": "MCaffeine Naked & Raw Coffee Body Scrub with Coconut Oil 100g"
+    },
+    {
+      "id": "prod-care-13",
+      "brand": "Kama Ayurveda",
+      "name": "Kama Ayurveda Pure Rose Water Facial Toner 200ml"
+    },
+    {
+      "id": "prod-care-14",
+      "brand": "Neutrogena",
+      "name": "Neutrogena Hydro Boost Water Gel Face Moisturizer 50g"
+    },
+    {
+      "id": "prod-care-15",
+      "brand": "Gillette",
+      "name": "Gillette Fusion ProGlide FlexBall Men’s Razor"
+    },
+    {
+      "id": "prod-care-16",
+      "brand": "Beardo",
+      "name": "Beardo Godfather Beard Oil for Growth & Nourishment 30ml"
+    },
+    {
+      "id": "prod-care-17",
+      "brand": "Himalaya",
+      "name": "Himalaya Purifying Neem Face Wash 400ml"
+    },
+    {
+      "id": "prod-care-18",
+      "brand": "Tresemme",
+      "name": "Tresemme Keratin Smooth Hair Shampoo with Argan Oil 1L"
+    },
+    {
+      "id": "prod-care-19",
+      "brand": "Dove",
+      "name": "Dove Deep Moisture Body Wash 800ml"
+    },
+    {
+      "id": "prod-care-20",
+      "brand": "Dettol",
+      "name": "Dettol Original Liquid Handwash Refill Pouch 1.5L"
+    },
+    {
+      "id": "prod-care-21",
+      "brand": "Vaseline",
+      "name": "Vaseline Intensive Care Cocoa Glow Body Lotion 400ml"
+    },
+    {
+      "id": "prod-care-22",
+      "brand": "Bombay Shaving Co",
+      "name": "Bombay Shaving Company 6-in-1 Precision Grooming Kit"
+    },
+    {
+      "id": "prod-care-23",
+      "brand": "Mamaearth",
+      "name": "Mamaearth Onion Hair Oil with Redensyl for Hair Fall 250ml"
+    },
+    {
+      "id": "prod-care-24",
+      "brand": "Maybelline",
+      "name": "Maybelline New York Colossal Kajal Deep Black"
+    },
+    {
+      "id": "prod-care-25",
+      "brand": "WOW",
+      "name": "WOW Skin Science Apple Cider Vinegar Shampoo 300ml"
+    },
+    {
+      "id": "prod-care-26",
+      "brand": "Park Avenue",
+      "name": "Park Avenue Voyage Signature Deo Spray for Men 220ml"
+    }
+  ],
+  "Stationery": [
+    {
+      "id": "prod-stat-1",
+      "brand": "Parker",
+      "name": "Parker Vector Standard Chrome Trim Rollerball Pen"
+    },
+    {
+      "id": "prod-stat-2",
+      "brand": "Classmate",
+      "name": "Classmate Pulse 6-Subject Spiral Bound Notebook 300 Pages"
+    },
+    {
+      "id": "prod-stat-3",
+      "brand": "Pilot",
+      "name": "Pilot V7 Hi-Tecpoint 0.7mm Liquid Ink Roller Pen Pack of 3"
+    },
+    {
+      "id": "prod-stat-4",
+      "brand": "Faber-Castell",
+      "name": "Faber-Castell Triangular Colour Pencils 24 Shades"
+    },
+    {
+      "id": "prod-stat-5",
+      "brand": "Post-it",
+      "name": "3M Post-it Neon Self-Adhesive Sticky Notes 4 Pads"
+    },
+    {
+      "id": "prod-stat-6",
+      "brand": "Staedtler",
+      "name": "Staedtler Mars Lumograph Graphite Sketching Pencils Set of 6"
+    },
+    {
+      "id": "prod-stat-7",
+      "brand": "Camlin",
+      "name": "Camlin Kokuyo Artist Water Colour Cakes 24 Shades"
+    },
+    {
+      "id": "prod-stat-8",
+      "brand": "Brustro",
+      "name": "Brustro Artists Mixed Media Sketchbook A4 250gsm"
+    },
+    {
+      "id": "prod-stat-9",
+      "brand": "Luxor",
+      "name": "Luxor Microliter Fine Tip Highlighters Pack of 5 Pastel Shades"
+    },
+    {
+      "id": "prod-stat-10",
+      "brand": "Kangaro",
+      "name": "Kangaro Heavy Duty Paper Stapler HP-45 with Pins"
+    },
+    {
+      "id": "prod-stat-11",
+      "brand": "Cello",
+      "name": "Cello Gripper Ballpoint Pens 0.7mm Blue Pack of 25"
+    },
+    {
+      "id": "prod-stat-12",
+      "brand": "Casio",
+      "name": "Casio FX-991CW ClassWiz Scientific Calculator"
+    },
+    {
+      "id": "prod-stat-13",
+      "brand": "Solo",
+      "name": "Solo Document File Folder with 20 Clear Pockets A4"
+    },
+    {
+      "id": "prod-stat-14",
+      "brand": "Doms",
+      "name": "Doms Groove Triangle Pencils Pack of 10 with Eraser & Sharpener"
+    },
+    {
+      "id": "prod-stat-15",
+      "brand": "Maped",
+      "name": "Maped Universal Craft Scissors 17cm"
+    },
+    {
+      "id": "prod-stat-16",
+      "brand": "Scotch",
+      "name": "Scotch Double Sided Foam Mounting Tape 1 Inch x 3M"
+    },
+    {
+      "id": "prod-stat-17",
+      "brand": "Reynolds",
+      "name": "Reynolds 045 Fine Carbure Ball Pen Blue Pack of 20"
+    },
+    {
+      "id": "prod-stat-18",
+      "brand": "Fevikwik",
+      "name": "Fevikwik Instant Adhesive Gel 3g Pack of 5"
+    },
+    {
+      "id": "prod-stat-19",
+      "brand": "Paperkraft",
+      "name": "Paperkraft Expressions Leatherette Hardbound Journal 192 Pages"
+    },
+    {
+      "id": "prod-stat-20",
+      "brand": "Nataraj",
+      "name": "Nataraj 621 Bold Pencils Box of 50"
+    },
+    {
+      "id": "prod-stat-21",
+      "brand": "Cross",
+      "name": "Cross Classic Century Medalist Ballpoint Pen"
+    },
+    {
+      "id": "prod-stat-22",
+      "brand": "Faber-Castell",
+      "name": "Faber-Castell Connector Pen Marker Set 25 Shades"
+    },
+    {
+      "id": "prod-stat-23",
+      "brand": "Oddy",
+      "name": "Oddy Multipurpose Self-Adhesive Label Sheets A4 100 Sheets"
+    },
+    {
+      "id": "prod-stat-24",
+      "brand": "Kokuyo",
+      "name": "Kokuyo Campus Twin-Ring Dot Grid Notebook B5 50 Sheets"
+    },
+    {
+      "id": "prod-stat-25",
+      "brand": "Luxor",
+      "name": "Luxor Whiteboard Markers Bullet Tip Assorted Pack of 4"
+    },
+    {
+      "id": "prod-stat-26",
+      "brand": "Lamy",
+      "name": "Lamy Safari Fountain Pen Charcoal Black Fine Nib"
+    }
+  ],
+  "Sports": [
+    {
+      "id": "prod-sport-1",
+      "brand": "Yonex",
+      "name": "Yonex Muscle Power 29 Lite Carbon Badminton Racquet"
+    },
+    {
+      "id": "prod-sport-2",
+      "brand": "Cosco",
+      "name": "Cosco Super Volley Volleyball Official Size & Weight"
+    },
+    {
+      "id": "prod-sport-3",
+      "brand": "Nivia",
+      "name": "Nivia Storm Football Rubber Molded Size 5"
+    },
+    {
+      "id": "prod-sport-4",
+      "brand": "SG",
+      "name": "SG Savage Edition English Willow Cricket Bat Full Size"
+    },
+    {
+      "id": "prod-sport-5",
+      "brand": "Strauss",
+      "name": "Strauss Yoga Mat 6mm Anti-Skid with Carrying Strap"
+    },
+    {
+      "id": "prod-sport-6",
+      "brand": "Boldfit",
+      "name": "Boldfit Heavy Resistance Bands Set of 5 with Handles"
+    },
+    {
+      "id": "prod-sport-7",
+      "brand": "Decathlon",
+      "name": "Decathlon Domyos Speed Jump Rope 500"
+    },
+    {
+      "id": "prod-sport-8",
+      "brand": "Btwin",
+      "name": "Btwin Rockrider 100 Mountain Bike 26 Inch Frame"
+    },
+    {
+      "id": "prod-sport-9",
+      "brand": "Speedo",
+      "name": "Speedo Futura Biofuse Flexiseal Swimming Goggles"
+    },
+    {
+      "id": "prod-sport-10",
+      "brand": "Vector X",
+      "name": "Vector X Leather Weight Lifting Gym Gloves with Wrist Support"
+    },
+    {
+      "id": "prod-sport-11",
+      "brand": "Nivia",
+      "name": "Nivia Pro Carbon Enamel Table Tennis Racket with Case"
+    },
+    {
+      "id": "prod-sport-12",
+      "brand": "Cosco",
+      "name": "Cosco Light Cricket Tennis Balls Yellow Pack of 6"
+    },
+    {
+      "id": "prod-sport-13",
+      "brand": "Spalding",
+      "name": "Spalding NBA Player Basketball Rubber Size 7"
+    },
+    {
+      "id": "prod-sport-14",
+      "brand": "Boldfit",
+      "name": "Boldfit Gym Shaker Pro 700ml Protein Mixer Bottle"
+    },
+    {
+      "id": "prod-sport-15",
+      "brand": "Yonex",
+      "name": "Yonex Mavis 350 Nylon Shuttlecocks Green Cap Tube of 6"
+    },
+    {
+      "id": "prod-sport-16",
+      "brand": "Decathlon",
+      "name": "Decathlon Quechua NH100 20L Hiking Backpack"
+    },
+    {
+      "id": "prod-sport-17",
+      "brand": "Kobo",
+      "name": "Kobo Leather Abdominal Wheel Roller with Knee Mat"
+    },
+    {
+      "id": "prod-sport-18",
+      "brand": "Nivia",
+      "name": "Nivia Double Action High Pressure Ball Air Pump"
+    },
+    {
+      "id": "prod-sport-19",
+      "brand": "Strauss",
+      "name": "Strauss Wrist & Forearm Exerciser Strengthening Gripper"
+    },
+    {
+      "id": "prod-sport-20",
+      "brand": "Speedo",
+      "name": "Speedo Pace Silicone Swim Cap Ergonomic Fit"
+    },
+    {
+      "id": "prod-sport-21",
+      "brand": "Boldfit",
+      "name": "Boldfit Knee Support Brace with Side Stabilizers"
+    },
+    {
+      "id": "prod-sport-22",
+      "brand": "Decathlon",
+      "name": "Decathlon Kipsta Agility 100 Hard Ground Football Boots"
+    },
+    {
+      "id": "prod-sport-23",
+      "brand": "Everlast",
+      "name": "Everlast Pro Style Training Boxing Gloves 12oz"
+    },
+    {
+      "id": "prod-sport-24",
+      "brand": "Wilson",
+      "name": "Wilson Tour Slam Adult Strung Tennis Racket"
+    },
+    {
+      "id": "prod-sport-25",
+      "brand": "Lifelong",
+      "name": "Lifelong PVC Hex Dumbbells Pair 5kg x 2 (10kg Total)"
+    },
+    {
+      "id": "prod-sport-26",
+      "brand": "Cosco",
+      "name": "Cosco High Bounce Squash Ball Double Yellow Dot Pack of 3"
+    }
+  ],
+  "Daily Essentials": [
+    {
+      "id": "prod-daily-1",
+      "brand": "Ariel",
+      "name": "Ariel Matic Top Load Liquid Detergent 2L Refill"
+    },
+    {
+      "id": "prod-daily-2",
+      "brand": "Surf Excel",
+      "name": "Surf Excel Easy Wash Detergent Powder 5kg"
+    },
+    {
+      "id": "prod-daily-3",
+      "brand": "Harpic",
+      "name": "Harpic Power Plus Disinfectant Toilet Cleaner 1L"
+    },
+    {
+      "id": "prod-daily-4",
+      "brand": "Lizol",
+      "name": "Lizol Surface Disinfectant Floor Cleaner Citrus 2L"
+    },
+    {
+      "id": "prod-daily-5",
+      "brand": "All Out",
+      "name": "All Out Ultra Mosquito Vaporizer Machine with 2 Refills"
+    },
+    {
+      "id": "prod-daily-6",
+      "brand": "Dettol",
+      "name": "Dettol Antiseptic Liquid Disinfectant 1L"
+    },
+    {
+      "id": "prod-daily-7",
+      "brand": "Lifebuoy",
+      "name": "Lifebuoy Total 10 Germ Protection Soap Bar 125g Pack of 4"
+    },
+    {
+      "id": "prod-daily-8",
+      "brand": "Origami",
+      "name": "Origami So Soft 3-Ply Luxury Toilet Paper Rolls Pack of 12"
+    },
+    {
+      "id": "prod-daily-9",
+      "brand": "Vim",
+      "name": "Vim Dishwash Liquid Gel Lemon Concentrate 2L"
+    },
+    {
+      "id": "prod-daily-10",
+      "brand": "Savlon",
+      "name": "Savlon Moisture Shield Liquid Handwash Refill 1.5L"
+    },
+    {
+      "id": "prod-daily-11",
+      "brand": "Colin",
+      "name": "Colin Glass and Household Surface Cleaner Spray 500ml"
+    },
+    {
+      "id": "prod-daily-12",
+      "brand": "Comfort",
+      "name": "Comfort After Wash Morning Fresh Fabric Conditioner 2L"
+    },
+    {
+      "id": "prod-daily-13",
+      "brand": "Odonil",
+      "name": "Odonil Room Air Freshener Gel Passion Fruit Pack of 3"
+    },
+    {
+      "id": "prod-daily-14",
+      "brand": "Hit",
+      "name": "Hit Mosquito & Fly Killer Spray Aerosol 625ml"
+    },
+    {
+      "id": "prod-daily-15",
+      "brand": "Scotch-Brite",
+      "name": "Scotch-Brite Heavy Duty Scrub Sponges Pack of 6"
+    },
+    {
+      "id": "prod-daily-16",
+      "brand": "Godrej aer",
+      "name": "Godrej aer Power Pocket Bathroom Fragrance Pack of 5"
+    },
+    {
+      "id": "prod-daily-17",
+      "brand": "Whisper",
+      "name": "Whisper Choice Ultra Sanitary Pads XL Wings Pack of 40"
+    },
+    {
+      "id": "prod-daily-18",
+      "brand": "Selpak",
+      "name": "Selpak Professional Luxury Facial Tissues 200 Pulls Pack of 3"
+    },
+    {
+      "id": "prod-daily-19",
+      "brand": "Good Knight",
+      "name": "Good Knight Gold Flash Electric Liquid Mosquito Repellent"
+    },
+    {
+      "id": "prod-daily-20",
+      "brand": "Pril",
+      "name": "Pril Kraft Dishwashing Liquid Lime Concentrate 750ml"
+    },
+    {
+      "id": "prod-daily-21",
+      "brand": "Vanish",
+      "name": "Vanish All in One Stain Remover Powder for Clothes 400g"
+    },
+    {
+      "id": "prod-daily-22",
+      "brand": "Odonil",
+      "name": "Odonil Smile Bathroom Fragrance Blocks 50g Pack of 4"
+    },
+    {
+      "id": "prod-daily-23",
+      "brand": "Exo",
+      "name": "Exo Touch & Shine Round Dishwash Antibacterial Bar 500g"
+    },
+    {
+      "id": "prod-daily-24",
+      "brand": "Dettol",
+      "name": "Dettol Disinfectant Multi-Surface Spray Original Pine 500ml"
+    },
+    {
+      "id": "prod-daily-25",
+      "brand": "Godrej Protekt",
+      "name": "Godrej Protekt Multipurpose Disinfectant Surface Wipes 80s"
+    },
+    {
+      "id": "prod-daily-26",
+      "brand": "Baygon",
+      "name": "Baygon Max Cockroach Killer Spray 400ml"
+    }
+  ]
+}

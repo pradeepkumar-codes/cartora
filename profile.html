@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile &amp; Settings — Cartora</title>
+  <meta name="description" content="Manage your personal profile, account security, theme preferences, currency selection, and notification settings on Cartora.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Universal Luxury Header -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html" class="luxury-brand-logo text-decoration-none">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+          <span class="luxury-brand-title">CARTORA</span>
+        </a>
+        <div class="vr mx-2 d-none d-md-block opacity-25"></div>
+        <a href="dashboard.html" class="btn-gold-outline py-1 px-3 d-none d-sm-inline-flex" style="font-size: 0.85rem;">
+          <i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i> Rooms
+        </a>
+      </div>
+
+      <div class="luxury-header-actions">
+        <!-- Theme Switcher -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme" onclick="window.CartoraUI.toggleTheme()">
+          <span class="theme-icon-container"><i data-lucide="sun" class="w-4 h-4 text-warning"></i></span>
+        </button>
+
+        <!-- Cart -->
+        <a href="cart.html" class="luxury-header-icon-btn" title="Shared Cart">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse luxury-cart-count">3</span>
+        </a>
+
+        <!-- Notifications -->
+        <a href="notifications.html" class="luxury-header-icon-btn" title="Notifications">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse">3</span>
+        </a>
+
+        <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="page-luxury-wrapper">
+    <div class="container">
+
+      <!-- Profile Header Banner -->
+      <div class="page-banner-luxury glass-panel-luxury illuminated-border mb-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar avatar-xl" style="width: 72px; height: 72px; font-size: 1.6rem; background: var(--gold-gradient); color: #080808; font-weight: 800; border: 2px solid var(--gold-border);">
+              AR
+            </div>
+            <div>
+              <div class="d-flex align-items-center gap-2 mb-1">
+                <h2 class="fw-bold mb-0">Alex Rivera</h2>
+                <span class="cartora-badge badge-gold"><i data-lucide="crown" class="w-3.5 h-3.5"></i> Host Admin</span>
+              </div>
+              <p class="text-secondary small mb-0">alex.rivera@cartora.demo • Apartment 4B Household Admin</p>
+            </div>
+          </div>
+          <button type="button" class="btn btn-outline-danger btn-sm py-2 px-3" onclick="window.CartoraUI.confirmSignOut()">
+            <i data-lucide="log-out" class="w-4 h-4"></i> Sign Out
+          </button>
+        </div>
+      </div>
+
+      <!-- Settings Layout Grid -->
+      <div class="row g-4 mb-5">
+        <!-- Settings Nav Pills (Responsive Sidebar on Desktop, Horizontal Tabs on Mobile) -->
+        <div class="col-lg-3">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border settings-sidebar-nav">
+            <button class="nav-pill-item text-start active w-100" id="btnSettingsProfile" onclick="switchSettingsTab('profile')">
+              <i data-lucide="user" class="w-4 h-4"></i> Personal Profile
+            </button>
+            <button class="nav-pill-item text-start w-100" id="btnSettingsSecurity" onclick="switchSettingsTab('security')">
+              <i data-lucide="shield-check" class="w-4 h-4"></i> Password &amp; Security
+            </button>
+            <button class="nav-pill-item text-start w-100" id="btnSettingsPreferences" onclick="switchSettingsTab('preferences')">
+              <i data-lucide="palette" class="w-4 h-4"></i> Theme &amp; Currency
+            </button>
+            <button class="nav-pill-item text-start w-100" id="btnSettingsNotifications" onclick="switchSettingsTab('notifications')">
+              <i data-lucide="bell" class="w-4 h-4"></i> Notification Alerts
+            </button>
+            <button class="nav-pill-item text-start w-100" id="btnSettingsPrivacy" onclick="switchSettingsTab('privacy')">
+              <i data-lucide="lock" class="w-4 h-4"></i> Privacy &amp; Sessions
+            </button>
+          </div>
+        </div>
+
+        <!-- Settings Content Column -->
+        <div class="col-lg-9">
+
+          <!-- 1. PERSONAL PROFILE TAB -->
+          <div id="tabContentProfile" class="glass-panel-luxury p-4 rounded-4 illuminated-border settings-pane">
+            <h4 class="fw-bold mb-3">Edit Personal Profile</h4>
+            <form onsubmit="saveProfile(event)">
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label-luxury">First Name *</label>
+                  <input type="text" class="form-control-luxury" id="profFirstName" value="Alex" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label-luxury">Last Name *</label>
+                  <input type="text" class="form-control-luxury" id="profLastName" value="Rivera" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label-luxury">Email Address *</label>
+                <input type="email" class="form-control-luxury" id="profEmail" value="alex.rivera@cartora.demo" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label-luxury">Mobile Number (Optional)</label>
+                <input type="tel" class="form-control-luxury" id="profPhone" value="+91 98765 43210">
+                <small class="text-muted">Used for UPI payment settlement notifications.</small>
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label-luxury">Short Bio / Room Role</label>
+                <textarea class="form-control-luxury" rows="2" id="profBio">Apartment 4B grocery coordinator & tech gear enthusiast.</textarea>
+              </div>
+
+              <button type="submit" class="btn-gold-luxury py-2 px-4">
+                <i data-lucide="save" class="w-4 h-4"></i> Save Profile Details
+              </button>
+            </form>
+          </div>
+
+          <!-- 2. PASSWORD & SECURITY TAB -->
+          <div id="tabContentSecurity" class="glass-panel-luxury p-4 rounded-4 illuminated-border settings-pane d-none">
+            <h4 class="fw-bold mb-3">Password &amp; Security</h4>
+            <form onsubmit="updatePassword(event)">
+              <div class="mb-3">
+                <label class="form-label-luxury">Current Password *</label>
+                <input type="password" class="form-control-luxury" id="currentPass" placeholder="••••••••••••" required>
+              </div>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label-luxury">New Password *</label>
+                  <input type="password" class="form-control-luxury" id="newPass" placeholder="Minimum 6 characters" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label-luxury">Confirm New Password *</label>
+                  <input type="password" class="form-control-luxury" id="confirmNewPass" placeholder="Confirm password" required>
+                </div>
+              </div>
+              <div class="p-3 mb-4 rounded-3 border" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-success"></i>
+                  <strong class="small">Supabase Encrypted Passwords</strong>
+                </div>
+                <small class="text-muted">Passwords are hashed using bcrypt with custom salt rounds.</small>
+              </div>
+              <button type="submit" class="btn-gold-luxury py-2 px-4">
+                <i data-lucide="key" class="w-4 h-4"></i> Update Password
+              </button>
+            </form>
+          </div>
+
+          <!-- 3. THEME & CURRENCY PREFERENCES TAB -->
+          <div id="tabContentPreferences" class="glass-panel-luxury p-4 rounded-4 illuminated-border settings-pane d-none">
+            <h4 class="fw-bold mb-3">Theme &amp; Regional Preferences</h4>
+            <div class="row g-4 mb-4">
+              <div class="col-md-6">
+                <label class="form-label-luxury">Interface Theme</label>
+                <div class="d-flex flex-column gap-2">
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="prefTheme" value="dark" checked onchange="window.CartoraUI.toggleTheme()">
+                    <div>
+                      <strong class="d-block">Midnight Black (Dark Mode)</strong>
+                      <small class="text-muted">Obsidian surfaces, liquid glass, and Champagne Gold glow.</small>
+                    </div>
+                  </label>
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="prefTheme" value="light" onchange="window.CartoraUI.toggleTheme()">
+                    <div>
+                      <strong class="d-block">Ivory White (Light Mode)</strong>
+                      <small class="text-muted">Warm ivory backgrounds with high-contrast antique gold accents.</small>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label-luxury">Preferred Currency</label>
+                <select class="form-select-luxury w-100 mb-3" id="prefCurrency" onchange="changeCurrency(this.value)">
+                  <option value="INR" selected>INR — ₹ (Indian Rupee) [Default]</option>
+                  <option value="USD">USD — $ (US Dollar)</option>
+                  <option value="EUR">EUR — € (Euro)</option>
+                  <option value="GBP">GBP — £ (British Pound)</option>
+                </select>
+                <small class="text-muted">All catalog and shared cart figures will be displayed in your selected currency.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. NOTIFICATIONS TAB -->
+          <div id="tabContentNotifications" class="glass-panel-luxury p-4 rounded-4 illuminated-border settings-pane d-none">
+            <h4 class="fw-bold mb-3">Notification Preferences</h4>
+            <div class="d-flex flex-column gap-3 mb-4">
+              <label class="d-flex align-items-center justify-content-between p-3 rounded-3 border" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                <div>
+                  <strong class="d-block">Item Added to Room Cart</strong>
+                  <small class="text-muted">Receive toast and in-app feed notification when any member adds an item.</small>
+                </div>
+                <input type="checkbox" checked style="accent-color: var(--gold-primary); transform: scale(1.2);">
+              </label>
+
+              <label class="d-flex align-items-center justify-content-between p-3 rounded-3 border" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                <div>
+                  <strong class="d-block">Host Approval Requests</strong>
+                  <small class="text-muted">Alert host immediately when pending items require authorization.</small>
+                </div>
+                <input type="checkbox" checked style="accent-color: var(--gold-primary); transform: scale(1.2);">
+              </label>
+
+              <label class="d-flex align-items-center justify-content-between p-3 rounded-3 border" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                <div>
+                  <strong class="d-block">Budget Utilization Alerts (80% &amp; 100%)</strong>
+                  <small class="text-muted">Warn room members when spending approaches or hits strict ceilings.</small>
+                </div>
+                <input type="checkbox" checked style="accent-color: var(--gold-primary); transform: scale(1.2);">
+              </label>
+            </div>
+            <button type="button" class="btn-gold-luxury py-2 px-4" onclick="window.CartoraUI.showToast('Alerts Saved', 'Notification preferences updated.', 'success')">
+              Save Alert Preferences
+            </button>
+          </div>
+
+          <!-- 5. PRIVACY & SESSIONS TAB -->
+          <div id="tabContentPrivacy" class="glass-panel-luxury p-4 rounded-4 illuminated-border settings-pane d-none">
+            <h4 class="fw-bold mb-3">Privacy &amp; Active Sessions</h4>
+            <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <strong class="d-block">Current Active Browser Session</strong>
+                  <small class="text-muted">Windows 11 • Edge / Chrome • Port 8080 Active</small>
+                </div>
+                <span class="badge bg-success rounded-pill">Active Now</span>
+              </div>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-warning btn-sm py-2 px-3" onclick="clearCache()">
+                <i data-lucide="refresh-cw" class="w-4 h-4"></i> Clear Local Demo Cache
+              </button>
+              <button class="btn btn-outline-danger btn-sm py-2 px-3" onclick="window.CartoraUI.confirmSignOut()">
+                <i data-lucide="log-out" class="w-4 h-4"></i> Terminate All Sessions
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item active" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cartora-ui.js"></script>
+
+  <script>
+    function switchSettingsTab(tabKey) {
+      document.querySelectorAll('.settings-pane').forEach(el => el.classList.add('d-none'));
+      document.querySelectorAll('.nav-pill-item').forEach(el => el.classList.remove('active'));
+
+      if (tabKey === 'profile') {
+        document.getElementById('tabContentProfile').classList.remove('d-none');
+        document.getElementById('btnSettingsProfile').classList.add('active');
+      } else if (tabKey === 'security') {
+        document.getElementById('tabContentSecurity').classList.remove('d-none');
+        document.getElementById('btnSettingsSecurity').classList.add('active');
+      } else if (tabKey === 'preferences') {
+        document.getElementById('tabContentPreferences').classList.remove('d-none');
+        document.getElementById('btnSettingsPreferences').classList.add('active');
+      } else if (tabKey === 'notifications') {
+        document.getElementById('tabContentNotifications').classList.remove('d-none');
+        document.getElementById('btnSettingsNotifications').classList.add('active');
+      } else if (tabKey === 'privacy') {
+        document.getElementById('tabContentPrivacy').classList.remove('d-none');
+        document.getElementById('btnSettingsPrivacy').classList.add('active');
+      }
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function saveProfile(e) {
+      e.preventDefault();
+      window.CartoraUI.showToast('Profile Saved', 'Personal information updated successfully.', 'success');
+    }
+
+    function updatePassword(e) {
+      e.preventDefault();
+      const n = document.getElementById('newPass').value;
+      const c = document.getElementById('confirmNewPass').value;
+      if (n !== c) {
+        window.CartoraUI.showToast('Password Mismatch', 'New passwords do not match.', 'error');
+        return;
+      }
+      window.CartoraUI.showToast('Password Updated', 'Your account credentials have been refreshed.', 'success');
+    }
+
+    function changeCurrency(curr) {
+      window.CartoraUI.showToast('Currency Set', `Preferred currency set to ${curr}.`, 'info');
+    }
+
+    function clearCache() {
+      localStorage.removeItem('cartora_cart_items');
+      window.CartoraUI.showToast('Cache Cleared', 'Local demo item cache cleared.', 'info');
+    }
+  </script>
+</body>
+</html>

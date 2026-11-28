@@ -1,0 +1,587 @@
+{
+  "prod-elec-noise-smartwatch": [],
+  "prod-elec-noise-smartwatch-alt": [
+    {
+      "title": "File:Apple Watch back sensors.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Apple_Watch_back_sensors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Apple_Watch_back_sensors.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Apple Watch series \"0\", 6, 7 (51680095540).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Apple_Watch_series_%220%22%2C_6%2C_7_%2851680095540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Apple_Watch_series_%220%22,_6,_7_(51680095540).jpg",
+      "license": "CC BY 2.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Apple Watch series \"0\", 6, 7 (51679881659).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Apple_Watch_series_%220%22%2C_6%2C_7_%2851679881659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Apple_Watch_series_%220%22,_6,_7_(51679881659).jpg",
+      "license": "CC BY 2.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-elec-hp-pendrive": [
+    {
+      "title": "File:SanDisk Cruzer Blade.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/SanDisk_Cruzer_Blade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:SanDisk_Cruzer_Blade.jpg",
+      "license": "CC0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:SanDisk SDCZ50-008G-B35 20140610.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/SanDisk_SDCZ50-008G-B35_20140610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:SanDisk_SDCZ50-008G-B35_20140610.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:İki tane USB bellek.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%C4%B0ki_tane_USB_bellek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:%C4%B0ki_tane_USB_bellek.jpg",
+      "license": "CC0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-elec-fireboltt-ninja": [
+    {
+      "title": "File:Pebble Time front.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pebble_Time_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Pebble_Time_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Pebble time.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Pebble_time.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Pebble_time.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Day 24 - Pebble Time (17959930314).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Day_24_-_Pebble_Time_%2817959930314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Day_24_-_Pebble_Time_(17959930314).jpg",
+      "license": "CC BY 2.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-elec-fireboltt-ninja-alt": [
+    {
+      "title": "File:SAMSUNG Galaxy Watch, SAMSUNG Galaxy Buds+, SAMSUNG Galaxy S10 5G, SAMSUNG Galaxy S22 Ultra.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_S10_5G%2C_SAMSUNG_Galaxy_S22_Ultra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch,_SAMSUNG_Galaxy_Buds%2B,_SAMSUNG_Galaxy_S10_5G,_SAMSUNG_Galaxy_S22_Ultra.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:SAMSUNG Galaxy Watch (5).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/SAMSUNG_Galaxy_Watch_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Samsung Galaxy A34 5G 20231122 HOF01948-HDR RAW-Export cens.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Samsung_Galaxy_A34_5G_20231122_HOF01948-HDR_RAW-Export_cens.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A34_5G_20231122_HOF01948-HDR_RAW-Export_cens.png",
+      "license": "CC BY 4.0",
+      "mime": "image/png"
+    }
+  ],
+  "prod-elec-zebronics-combo": [
+    {
+      "title": "File:NSS Guillobel (K120) (52036180503).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/NSS_Guillobel_%28K120%29_%2852036180503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:NSS_Guillobel_(K120)_(52036180503).jpg",
+      "license": "CC BY-SA 2.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:NSS Guillobel (K120) (52036649550).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NSS_Guillobel_%28K120%29_%2852036649550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:NSS_Guillobel_(K120)_(52036649550).jpg",
+      "license": "CC BY-SA 2.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Logitech K120 Keyboard.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Logitech_K120_Keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Logitech_K120_Keyboard.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-elec-portronics-cable": [
+    {
+      "title": "File:Lightning to USB Cable.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Lightning_to_USB_Cable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Lightning_to_USB_Cable.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Amazon Basics Lightning to USB-C Cable.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Amazon_Basics_Lightning_to_USB-C_Cable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Basics_Lightning_to_USB-C_Cable.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Lightning USB type C cable - 2.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lightning_USB_type_C_cable_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Lightning_USB_type_C_cable_-_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-elec-sony-xb100": [
+    {
+      "title": "File:JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/JBL_Flip_3_bluetooth_speaker_%28DSCF2653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:JBL_Flip_3_bluetooth_speaker_(DSCF2653).jpg",
+      "license": "CC BY 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Głośnik JBL Flip 3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/G%C5%82o%C5%9Bnik_JBL_Flip_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:G%C5%82o%C5%9Bnik_JBL_Flip_3.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:JBL Flip 4.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/JBL_Flip_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:JBL_Flip_4.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-fash-titan-neo": [
+    {
+      "title": "File:Titan Octane Series Watch.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Titan_Octane_Series_Watch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Titan_Octane_Series_Watch.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-fash-fastrack-watch": [
+    {
+      "title": "File:Watch fastrack.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Watch_fastrack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Watch_fastrack.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Fastrack watch.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Fastrack_watch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Fastrack_watch.jpg",
+      "license": "CC0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Image of a Watch.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Image_of_a_Watch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Image_of_a_Watch.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-fash-casio-vintage": [
+    {
+      "title": "File:Casio F-91W watch (2023) (packaging and contents) (ii).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Casio_F-91W_watch_%282023%29_%28packaging_and_contents%29_%28ii%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_watch_(2023)_(packaging_and_contents)_(ii).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Casio F-91W watch (2023) (front closeup - time) (no retouch).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Casio_F-91W_watch_%282023%29_%28front_closeup_-_time%29_%28no_retouch%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_watch_(2023)_(front_closeup_-_time)_(no_retouch).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Casio F-91W watch (2023) (front closeup - time) (minor retouch).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Casio_F-91W_watch_%282023%29_%28front_closeup_-_time%29_%28minor_retouch%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-fash-skechers-gowalk": [
+    {
+      "title": "File:Emo beat up chuck taylor all star converse.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Emo_beat_up_chuck_taylor_all_star_converse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Emo_beat_up_chuck_taylor_all_star_converse.jpg",
+      "license": "CC BY 2.5",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Converse All Star de couro preto - Black Leather Converse All star.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Converse_All_Star_de_couro_preto_-_Black_Leather_Converse_All_star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Converse_All_Star_de_couro_preto_-_Black_Leather_Converse_All_star.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Converse All-Star Chuck Taylor Shoe - DPLA - 215e6f66263950c10d6cb1bf4f7e222e (page 2).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Converse_All-Star_Chuck_Taylor_Shoe_-_DPLA_-_215e6f66263950c10d6cb1bf4f7e222e_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Converse_All-Star_Chuck_Taylor_Shoe_-_DPLA_-_215e6f66263950c10d6cb1bf4f7e222e_(page_2).jpg",
+      "license": "Public domain",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-fash-lenskart-sunglass": [
+    {
+      "title": "File:RayBanAviator.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/RayBanAviator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg",
+      "license": "CC BY 2.5",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Ray-Ban Aviator sunglasses.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ray-Ban_Aviator_sunglasses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Aviator_sunglasses.jpg",
+      "license": "CC0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:1968 Ray Ban Advertisement.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/1968_Ray_Ban_Advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:1968_Ray_Ban_Advertisement.jpg",
+      "license": "CC BY 2.5",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-groc-1": [],
+  "prod-groc-1-alt": [],
+  "prod-care-13": [
+    {
+      "name": "rose water facial toner",
+      "brand": "THE BEAUTY DEPT.",
+      "url": "https://images.openbeautyfacts.org/images/products/871/923/801/1321/front_ru.5.400.jpg",
+      "sourceUrl": "https://world.openbeautyfacts.org/product/8719238011321",
+      "license": "ODbL / Open Beauty Facts"
+    },
+    {
+      "name": "NIVEA Rose Care Micellair Rozenwater met Olie",
+      "url": "https://images.openbeautyfacts.org/images/products/400/590/080/3535/front_nl.8.400.jpg",
+      "sourceUrl": "https://world.openbeautyfacts.org/product/4005900803535",
+      "license": "ODbL / Open Beauty Facts"
+    }
+  ],
+  "prod-care-13-alt": [
+    {
+      "name": "Sun Shield Sandalwood",
+      "brand": "Biotique",
+      "url": "https://images.openbeautyfacts.org/images/products/890/435/200/3974/front_en.3.400.jpg",
+      "sourceUrl": "https://world.openbeautyfacts.org/product/8904352003974",
+      "license": "ODbL / Open Beauty Facts"
+    },
+    {
+      "name": "Biotique Soya Protein Shampoo & Conditioner",
+      "brand": "Biotique",
+      "url": "https://images.openbeautyfacts.org/images/products/890/435/200/4469/front_en.3.400.jpg",
+      "sourceUrl": "https://world.openbeautyfacts.org/product/8904352004469",
+      "license": "ODbL / Open Beauty Facts"
+    },
+    {
+      "name": "biotique advanced ayurveda",
+      "brand": "Biotique",
+      "url": "https://images.openbeautyfacts.org/images/products/890/435/200/4520/front_en.12.400.jpg",
+      "sourceUrl": "https://world.openbeautyfacts.org/product/8904352004520",
+      "license": "ODbL / Open Beauty Facts"
+    }
+  ],
+  "prod-care-22": [
+    {
+      "title": "File:Gillette Mach3 razor from Indonesia, 2015-08-03.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gillette_Mach3_razor_from_Indonesia%2C_2015-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Gillette_Mach3_razor_from_Indonesia,_2015-08-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Clip for cartridge of Gillette Mach3 razor, 2015-08-03.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Clip_for_cartridge_of_Gillette_Mach3_razor%2C_2015-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Clip_for_cartridge_of_Gillette_Mach3_razor,_2015-08-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Cartridge for Gillette Mach3 razor, 2015-08-03.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cartridge_for_Gillette_Mach3_razor%2C_2015-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Cartridge_for_Gillette_Mach3_razor,_2015-08-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-2": [],
+  "prod-stat-2-alt": [
+    {
+      "title": "File:PGrand wirebound notebook100.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/PGrand_wirebound_notebook100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:PGrand_wirebound_notebook100.JPG",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-3": [
+    {
+      "title": "File:Comparison of impact and g-2 refills.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Comparison_of_impact_and_g-2_refills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Comparison_of_impact_and_g-2_refills.jpg",
+      "license": "CC BY-SA 2.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Pilot G2-Scales.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pilot_G2-Scales.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Pilot_G2-Scales.png",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/png"
+    }
+  ],
+  "prod-stat-4": [
+    {
+      "title": "File:Faber Castell Polychromos.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Faber_Castell_Polychromos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Faber_Castell_Polychromos.jpg",
+      "license": "CC BY-SA 2.5",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:AW Faber Castell Polychromos blikje.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/AW_Faber_Castell_Polychromos_blikje.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:AW_Faber_Castell_Polychromos_blikje.JPG",
+      "license": "Public domain",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Faber Castell Polychromos (cropped).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Faber_Castell_Polychromos_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Faber_Castell_Polychromos_(cropped).jpg",
+      "license": "CC BY-SA 2.5",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-7": [
+    {
+      "title": "File:Chinese white dolphin.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Chinese_white_dolphin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Chinese_white_dolphin.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:20161022 iCatch J02 Traditional Chinese iCatch-brand white panel.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/20161022_iCatch_J02_Traditional_Chinese_iCatch-brand_white_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:20161022_iCatch_J02_Traditional_Chinese_iCatch-brand_white_panel.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Chinese white goose 1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chinese_white_goose_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Chinese_white_goose_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-8": [
+    {
+      "title": "File:Moleskine ruled notebook, inside view.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Moleskine_ruled_notebook%2C_inside_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Moleskine_ruled_notebook,_inside_view.jpg",
+      "license": "CC BY-SA 2.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Moleskine Notebook - Lego.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Moleskine_Notebook_-_Lego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Moleskine_Notebook_-_Lego.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Moleskine notebook - 2019.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Moleskine_notebook_-_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Moleskine_notebook_-_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-9": [
+    {
+      "title": "File:Stabilo boss original.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Stabilo_boss_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Stabilo_boss_original.jpg",
+      "license": "Public domain",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Stabilo Boss Original (2).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Stabilo_Boss_Original_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Stabilo_Boss_Original_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Stabilo Boss Original (5).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Stabilo_Boss_Original_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Stabilo_Boss_Original_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-10": [
+    {
+      "title": "File:Heavy-duty-stapler-firestone.jpeg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Heavy-duty-stapler-firestone.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Heavy-duty-stapler-firestone.jpeg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:2017 Zszywacz biurowy.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2017_Zszywacz_biurowy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Stapler office.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Stapler_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Stapler_office.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-11": [
+    {
+      "title": "File:4 Bic Cristal pens and caps.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/4_Bic_Cristal_pens_and_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:4_Bic_Cristal_pens_and_caps.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:4 BIC pen caps.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/4_BIC_pen_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:4_BIC_pen_caps.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Blue and red BIC Cristal pen caps.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Blue_and_red_BIC_Cristal_pen_caps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Blue_and_red_BIC_Cristal_pen_caps.jpg",
+      "license": "CC BY-SA 3.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-18": [
+    {
+      "title": "File:СУПЕР-КЛЕЙ (cyanoacrylate). Склеивание детали (1).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%D0%A1%D0%A3%D0%9F%D0%95%D0%A0-%D0%9A%D0%9B%D0%95%D0%99_%28cyanoacrylate%29._%D0%A1%D0%BA%D0%BB%D0%B5%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%A3%D0%9F%D0%95%D0%A0-%D0%9A%D0%9B%D0%95%D0%99_(cyanoacrylate)._%D0%A1%D0%BA%D0%BB%D0%B5%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:2g ACE All-Purpose Super Glue tube.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2g_ACE_All-Purpose_Super_Glue_tube.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:2g_ACE_All-Purpose_Super_Glue_tube.png",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/png"
+    }
+  ],
+  "prod-stat-19": [],
+  "prod-stat-20": [
+    {
+      "title": "File:Olovke staedtler.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Olovke_staedtler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Olovke_staedtler.JPG",
+      "license": "Public domain",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Staedtler Noris Stick.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Staedtler_Noris_Stick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Staedtler_Noris_Stick.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Staedtler Noris products.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Staedtler_Noris_products.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Staedtler_Noris_products.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-22": [
+    {
+      "title": "File:Marker ucu.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Marker_ucu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Marker_ucu.jpg",
+      "license": "CC0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-23": [
+    {
+      "title": "File:Eugène Fischer herbarium labels Carex hirta.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Eug%C3%A8ne_Fischer_herbarium_labels_Carex_hirta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fischer_herbarium_labels_Carex_hirta.jpg",
+      "license": "CC BY 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Eugène Fischer herbarium label Orchis latifolia.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Eug%C3%A8ne_Fischer_herbarium_label_Orchis_latifolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fischer_herbarium_label_Orchis_latifolia.jpg",
+      "license": "CC BY 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Ferdinand Paul Wirtgen herbarium label Rosa.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ferdinand_Paul_Wirtgen_herbarium_label_Rosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Ferdinand_Paul_Wirtgen_herbarium_label_Rosa.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ],
+  "prod-stat-25": [
+    {
+      "title": "File:Writing on the whiteboard.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Writing_on_the_whiteboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Writing_on_the_whiteboard.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Whiteboard marker and eraser.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Whiteboard_marker_and_eraser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Whiteboard_marker_and_eraser.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Colored whiteboard markers in case.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Colored_whiteboard_markers_in_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descUrl": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers_in_case.jpg",
+      "license": "CC BY-SA 4.0",
+      "mime": "image/jpeg"
+    }
+  ]
+}

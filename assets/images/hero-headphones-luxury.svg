@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Liquid Wave Gradients -->
+    <linearGradient id="goldLiquid1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A572" stop-opacity="0.85" />
+      <stop offset="35%" stop-color="#E8D5B5" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#A68652" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#59431E" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="goldLiquid2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3E5C8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#C5A572" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#80622C" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="goldLiquid3" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E0C79E" stop-opacity="0.5" />
+      <stop offset="40%" stop-color="#C5A572" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#6F5224" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#C5A572" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Headphone Hardware Gradients -->
+    <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4E6CC" />
+      <stop offset="25%" stop-color="#C5A572" />
+      <stop offset="50%" stop-color="#E5D1AD" />
+      <stop offset="75%" stop-color="#9C7A45" />
+      <stop offset="100%" stop-color="#D4BB8B" />
+    </linearGradient>
+
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282834" />
+      <stop offset="50%" stop-color="#14141A" />
+      <stop offset="100%" stop-color="#0B0B0E" />
+    </linearGradient>
+
+    <linearGradient id="cushionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F1F27" />
+      <stop offset="60%" stop-color="#101015" />
+      <stop offset="100%" stop-color="#09090C" />
+    </linearGradient>
+
+    <!-- Glow & Shadow Filters -->
+    <filter id="goldGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="liquidBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="headphoneShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="25" stdDeviation="25" flood-color="#000000" flood-opacity="0.75" />
+    </filter>
+  </defs>
+
+  <!-- Deep Fluid Golden Waves in Background -->
+  <g opacity="0.85">
+    <!-- Fluid Wave 1 (Deepest) -->
+    <path d="M-50,420 C120,380 250,520 450,440 C650,360 760,480 950,410 L950,650 L-50,650 Z" fill="url(#goldLiquid1)" opacity="0.35" />
+    
+    <!-- Fluid Wave 2 (Middle Liquid Ribbon) -->
+    <path d="M-50,460 C150,540 320,380 520,470 C720,560 810,430 950,480 L950,650 L-50,650 Z" fill="url(#goldLiquid2)" opacity="0.5" />
+
+    <!-- Wave 3 Flowing Crests (Golden Splashes / Waves) -->
+    <path d="M-50,320 C180,260 280,480 480,360 C680,240 820,440 950,320 L950,380 C800,500 660,300 480,420 C300,540 160,320 -50,380 Z" fill="url(#goldLiquid1)" opacity="0.75" filter="url(#liquidBlur)" />
+
+    <!-- Liquid Wave 4 (Top High Gloss Gold Ribbon) -->
+    <path d="M-20,480 C180,430 310,560 520,490 C730,420 820,530 920,470 C810,560 690,460 500,520 C310,580 160,470 -20,520 Z" fill="url(#goldLiquid3)" opacity="0.85" />
+
+    <!-- Swirling Ambient Liquid Ribbons around Base -->
+    <path d="M120,530 C260,460 380,590 560,520 C740,450 820,560 880,510" stroke="url(#goldMetal)" stroke-width="6" stroke-linecap="round" opacity="0.6" filter="url(#goldGlow)" />
+    <path d="M180,560 C320,510 440,610 600,550 C760,490 830,580 870,540" stroke="#FFF0D4" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Radiant Light Spheres / Bokeh Particles -->
+    <circle cx="220" cy="380" r="4" fill="#FFE5B4" opacity="0.7" filter="url(#goldGlow)" />
+    <circle cx="340" cy="280" r="3" fill="#FFFFFF" opacity="0.8" />
+    <circle cx="680" cy="320" r="5" fill="#FFE5B4" opacity="0.75" filter="url(#goldGlow)" />
+    <circle cx="750" cy="450" r="3.5" fill="#C5A572" opacity="0.9" />
+    <circle cx="560" cy="220" r="2.5" fill="#FFF8E7" opacity="0.6" />
+    <circle cx="480" cy="580" r="4" fill="#FFD700" opacity="0.6" />
+  </g>
+
+  <!-- ========================================================================
+       PREMIUM FLAGSHIP WIRELESS HEADPHONES (Center Hero Subject)
+       ======================================================================== -->
+  <g filter="url(#headphoneShadow)" transform="translate(0, -15)">
+    <!-- Outer Arc / Headband Outer Arch -->
+    <path d="M280,360 C260,180 370,110 480,110 C590,110 700,180 680,360" fill="none" stroke="url(#goldMetal)" stroke-width="32" stroke-linecap="round" />
+    
+    <!-- Headband Leather Cushion (Inner Arch) -->
+    <path d="M305,340 C290,195 385,130 480,130 C575,130 670,195 655,340" fill="none" stroke="url(#cushionGrad)" stroke-width="24" stroke-linecap="round" />
+
+    <!-- Headband Top Gold Inset Spine -->
+    <path d="M360,165 C410,135 480,130 550,150 C580,160 600,175 600,175" fill="none" stroke="url(#goldMetal)" stroke-width="3" opacity="0.8" />
+
+    <!-- Telescopic Adjustment Arms (Left & Right) -->
+    <!-- Left Arm -->
+    <rect x="264" y="325" width="22" height="65" rx="5" fill="url(#goldMetal)" transform="rotate(-6, 275, 357)" />
+    <line x1="268" y1="345" x2="282" y2="345" stroke="#7A5A29" stroke-width="2" transform="rotate(-6, 275, 357)" />
+    <line x1="268" y1="355" x2="282" y2="355" stroke="#7A5A29" stroke-width="2" transform="rotate(-6, 275, 357)" />
+    <line x1="268" y1="365" x2="282" y2="365" stroke="#7A5A29" stroke-width="2" transform="rotate(-6, 275, 357)" />
+
+    <!-- Right Arm -->
+    <rect x="674" y="325" width="22" height="65" rx="5" fill="url(#goldMetal)" transform="rotate(6, 685, 357)" />
+    <line x1="678" y1="345" x2="692" y2="345" stroke="#7A5A29" stroke-width="2" transform="rotate(6, 685, 357)" />
+    <line x1="678" y1="355" x2="692" y2="355" stroke="#7A5A29" stroke-width="2" transform="rotate(6, 685, 357)" />
+    <line x1="678" y1="365" x2="692" y2="365" stroke="#7A5A29" stroke-width="2" transform="rotate(6, 685, 357)" />
+
+    <!-- LEFT EAR CUP ASSEMBLY -->
+    <!-- Outer Yoke / Gimbal (Champagne Gold Arc) -->
+    <path d="M245,370 C220,410 220,470 245,510" fill="none" stroke="url(#goldMetal)" stroke-width="12" stroke-linecap="round" />
+    <circle cx="245" cy="370" r="8" fill="url(#goldMetal)" />
+    <circle cx="245" cy="510" r="8" fill="url(#goldMetal)" />
+
+    <!-- Left Ear Cup Cushion (Obsidian Ergonomic Oval) -->
+    <ellipse cx="295" cy="440" rx="42" ry="74" fill="url(#cushionGrad)" stroke="url(#darkMetal)" stroke-width="5" transform="rotate(-10, 295, 440)" />
+
+    <!-- Left Outer Earcup Bevel (Champagne Gold Outer Ring) -->
+    <ellipse cx="275" cy="440" rx="34" ry="66" fill="url(#darkMetal)" stroke="url(#goldMetal)" stroke-width="7" transform="rotate(-10, 275, 440)" />
+
+    <!-- Left Brushed Metallic Acoustic Dial Face -->
+    <ellipse cx="270" cy="440" rx="26" ry="54" fill="url(#goldLiquid1)" opacity="0.85" transform="rotate(-10, 270, 440)" />
+    <ellipse cx="270" cy="440" rx="14" ry="32" fill="#14141A" stroke="url(#goldMetal)" stroke-width="2" transform="rotate(-10, 270, 440)" />
+    
+    <!-- Concentric Acoustic Ring Grooves -->
+    <ellipse cx="270" cy="440" rx="20" ry="42" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.3" transform="rotate(-10, 270, 440)" />
+
+    <!-- RIGHT EAR CUP ASSEMBLY -->
+    <!-- Outer Yoke / Gimbal (Champagne Gold Arc) -->
+    <path d="M715,370 C740,410 740,470 715,510" fill="none" stroke="url(#goldMetal)" stroke-width="12" stroke-linecap="round" />
+    <circle cx="715" cy="370" r="8" fill="url(#goldMetal)" />
+    <circle cx="715" cy="510" r="8" fill="url(#goldMetal)" />
+
+    <!-- Right Ear Cup Cushion (Obsidian Ergonomic Oval) -->
+    <ellipse cx="665" cy="440" rx="42" ry="74" fill="url(#cushionGrad)" stroke="url(#darkMetal)" stroke-width="5" transform="rotate(10, 665, 440)" />
+
+    <!-- Right Outer Earcup Bevel (Champagne Gold Outer Ring) -->
+    <ellipse cx="685" cy="440" rx="34" ry="66" fill="url(#darkMetal)" stroke="url(#goldMetal)" stroke-width="7" transform="rotate(10, 685, 440)" />
+
+    <!-- Right Brushed Metallic Acoustic Dial Face -->
+    <ellipse cx="690" cy="440" rx="26" ry="54" fill="url(#goldLiquid1)" opacity="0.85" transform="rotate(10, 690, 440)" />
+    <ellipse cx="690" cy="440" rx="14" ry="32" fill="#14141A" stroke="url(#goldMetal)" stroke-width="2" transform="rotate(10, 690, 440)" />
+
+    <!-- Concentric Acoustic Ring Grooves -->
+    <ellipse cx="690" cy="440" rx="20" ry="42" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.3" transform="rotate(10, 690, 440)" />
+
+    <!-- Illuminated Specular Highlights on Headband -->
+    <path d="M410,116 C450,112 500,112 540,117" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6" filter="url(#goldGlow)" />
+  </g>
+</svg>

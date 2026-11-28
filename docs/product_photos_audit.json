@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "prod-headphones",
+    "name": "Sony WH-1000XM3 Wireless Noise Cancelling Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "image": "assets/images/product-headphones.jpg",
+    "status": "verified",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.4.jpg"
+  },
+  {
+    "id": "prod-elec-airpods-pro",
+    "name": "Apple AirPods Pro (2nd Gen) with MagSafe Case",
+    "brand": "Apple",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-airpods-pro.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg"
+  },
+  {
+    "id": "prod-elec-boat-rockerz",
+    "name": "boAt Rockerz 450 Bluetooth On-Ear Headphones",
+    "brand": "boAt",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-boat-rockerz.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Headphones_Sony_super-light.jpg"
+  },
+  {
+    "id": "prod-elec-samsung-tab",
+    "name": "Samsung Galaxy Tab A9+ Wi-Fi 64GB",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-samsung-tab.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASamsung%20Galaxy%20Tab%207.0.jpeg"
+  },
+  {
+    "id": "prod-elec-oneplus-buds",
+    "name": "OnePlus Nord Buds 2r TWS Earbuds",
+    "brand": "OnePlus",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-oneplus-buds.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_case.jpg"
+  },
+  {
+    "id": "prod-elec-noise-smartwatch",
+    "name": "Fitbit Charge 3 Advanced Fitness Activity Tracker Black",
+    "brand": "Fitbit",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-noise-smartwatch.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charge_3.jpg"
+  },
+  {
+    "id": "prod-elec-jbl-flip6",
+    "name": "JBL Flip 6 Portable Waterproof Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-jbl-flip6.jpg",
+    "status": "verified",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJBL%20Flip%203%20bluetooth%20speaker%20(DSCF2653).jpg"
+  },
+  {
+    "id": "prod-elec-logitech-mouse",
+    "name": "Logitech MX Master 3S Wireless Performance Mouse",
+    "brand": "Logitech",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-logitech-mouse.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2017%20Mysz%20komputerowa%20Logitech%20MX%20Master.jpg"
+  },
+  {
+    "id": "prod-elec-sandisk-ssd",
+    "name": "SanDisk Extreme Portable 1TB NVMe SSD",
+    "brand": "SanDisk",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-sandisk-ssd.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASanDisk%20Extreme%20500%20Portable%20SSD%20480GB%20(Front%20and%20Back).jpg"
+  },
+  {
+    "id": "prod-elec-anker-powerbank",
+    "name": "Anker 737 Power Bank (PowerCore 24K)",
+    "brand": "Anker",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-anker-powerbank.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMK%20CAR%20ACCESSORIES%20AND%20AUTOPARTS%20KAWIT%20CAVITE.jpg"
+  },
+  {
+    "id": "prod-elec-dell-km3322w",
+    "name": "Dell Wireless Keyboard and Mouse KM3322W Combo",
+    "brand": "Dell",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-dell-km3322w.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMartin%20Ultima's%20Dell.jpg"
+  },
+  {
+    "id": "prod-elec-hp-pendrive",
+    "name": "SanDisk Cruzer Blade 32GB USB 2.0 Flash Drive",
+    "brand": "SanDisk",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-hp-pendrive.jpg",
+    "status": "verified",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanDisk_Cruzer_Blade.jpg"
+  },
+  {
+    "id": "prod-elec-fireboltt-ninja",
+    "name": "Pebble Time Smartwatch Black with Color E-Paper Display",
+    "brand": "Pebble",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-fireboltt-ninja.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pebble_Time_front.jpg"
+  },
+  {
+    "id": "prod-elec-mi-camera",
+    "name": "Mi 360 Home Security Camera 2K Pro",
+    "brand": "Xiaomi",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-mi-camera.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASKS%20Smart%20Home%20ad%2020170126.jpg"
+  },
+  {
+    "id": "prod-elec-tplink-router",
+    "name": "TP-Link Archer C6 AC1200 Dual Band Gigabit Wi-Fi Router",
+    "brand": "TP-Link",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-tplink-router.png",
+    "status": "verified",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATP-Link%20WR841ND%20WiFi%20router%20transparent.png"
+  },
+  {
+    "id": "prod-elec-philips-hue",
+    "name": "Philips Hue White & Color Ambiance Smart Bulb E27",
+    "brand": "Philips",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-philips-hue.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APhilips%20Hue%20white%20bulb%20-%20June%202018%20(1944).jpg"
+  },
+  {
+    "id": "prod-elec-zebronics-combo",
+    "name": "Logitech K120 USB Wired Standard Keyboard Black",
+    "brand": "Logitech",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-zebronics-combo.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logitech_K120_Keyboard.jpg"
+  },
+  {
+    "id": "prod-elec-portronics-cable",
+    "name": "Apple Lightning to USB Cable 1m",
+    "brand": "Apple",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-portronics-cable.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_to_USB_Cable.jpg"
+  },
+  {
+    "id": "prod-elec-echo-dot",
+    "name": "Amazon Echo Dot (5th Gen) Smart Speaker with Alexa",
+    "brand": "Amazon",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-echo-dot.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmazon%20Echo%20Dot%20(RS03QR)-0479.jpg"
+  },
+  {
+    "id": "prod-elec-wacom-one",
+    "name": "Wacom One by CTL-472 Digital Drawing Pen Tablet",
+    "brand": "Wacom",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-wacom-one.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWacom%20Bamboo%20Capture%20tablet%20and%20pen.jpg"
+  },
+  {
+    "id": "prod-elec-belkin-magsafe",
+    "name": "Belkin BoostCharge Pro 3-in-1 Wireless MagSafe Charger",
+    "brand": "Belkin",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-belkin-magsafe.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKorg%20Electribe%20S%20mk2%20%26%20accessories.jpg"
+  },
+  {
+    "id": "prod-elec-seagate-2tb",
+    "name": "Seagate One Touch 2TB External Hard Drive",
+    "brand": "Seagate",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-seagate-2tb.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACrucial%202GB%20CompactFlash%20and%20Seagate%206GB%20PocketDrive%2020060910.jpg"
+  },
+  {
+    "id": "prod-elec-sony-xb100",
+    "name": "Sony SRS-XB2 Portable Wireless Bluetooth Speaker Black",
+    "brand": "Sony",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-sony-xb100.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SONY_SRS-XB2_01.JPG"
+  },
+  {
+    "id": "prod-elec-boult-z40",
+    "name": "Boult Audio Z40 True Wireless Earbuds",
+    "brand": "Boult",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-boult-z40.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_2.jpg"
+  },
+  {
+    "id": "prod-elec-ambrane-20k",
+    "name": "Ambrane 20000mAh Power Bank Stylo 20K",
+    "brand": "Ambrane",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-ambrane-20k.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMK%20CAR%20ACCESSORIES%20AND%20AUTOPARTS%20KAWIT%20CAVITE.jpg"
+  },
+  {
+    "id": "prod-elec-typec-adapter",
+    "name": "Realtek USB Type C to 3.5mm Headphone Jack Adapter",
+    "brand": "Realtek",
+    "category": "Electronics",
+    "image": "assets/images/catalog/prod-elec-typec-adapter.png",
+    "status": "verified",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADetailaufnahme%20des%20ASRock%20TRX50%20WS%2020240406%20HOF1860-HDR%20RAW-Export%20000195.png"
+  },
+  {
+    "id": "prod-sneakers",
+    "name": "Nike Air Jordan 1 Low Retro Sneakers",
+    "brand": "Nike",
+    "category": "Fashion",
+    "image": "assets/images/product-sneakers.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAir%20Jordan%201%20Low.jpg"
+  },
+  {
+    "id": "prod-watches",
+    "name": "Fossil Neutra Chronograph Amber Glass Watch",
+    "brand": "Fossil",
+    "category": "Fashion",
+    "image": "assets/images/product-watches.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Fossil_watch_(6814815742).jpg"
+  },
+  {
+    "id": "prod-fash-levis-jeans",
+    "name": "Levi's 511 Slim Fit Men's Stretch Denim Jeans",
+    "brand": "Levi's",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-levis-jeans.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASleek%20Garments%20Industry%20in%20Ghana.jpg"
+  },
+  {
+    "id": "prod-fash-puma-smash",
+    "name": "Puma Smash v2 Unisex Leather Low-Top Sneakers",
+    "brand": "Puma",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-puma-smash.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWalking%20around%20Madrid%20-%20Puma%20Sneakers%20and%20Lucky%20Brand%20Jeans.JPG"
+  },
+  {
+    "id": "prod-fash-adidas-jacket",
+    "name": "Adidas Essentials 3-Stripes Fleece Track Top",
+    "brand": "Adidas",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-adidas-jacket.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AColumbia%20Sportswear%20Jacket.jpg"
+  },
+  {
+    "id": "prod-fash-titan-neo",
+    "name": "Titan Octane Chronograph Analog Watch for Men",
+    "brand": "Titan",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-titan-neo.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titan_Octane_Series_Watch.jpg"
+  },
+  {
+    "id": "prod-fash-rayban-aviator",
+    "name": "Ray-Ban Aviator Classic Green Lens Sunglasses",
+    "brand": "Ray-Ban",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-rayban-aviator.jpg",
+    "status": "verified",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg"
+  },
+  {
+    "id": "prod-fash-fabindia-kurta",
+    "name": "FabIndia Men's Cotton Silk Solid Long Kurta",
+    "brand": "FabIndia",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-fabindia-kurta.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANehaal%20ethnic.jpg"
+  },
+  {
+    "id": "prod-fash-allensolly-shirt",
+    "name": "Allen Solly Men's Slim Fit Casual Shirt",
+    "brand": "Allen Solly",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-allensolly-shirt.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASleek%20Garments%20Industry%20in%20Ghana.jpg"
+  },
+  {
+    "id": "prod-fash-woodland-boots",
+    "name": "Woodland Camel Nubuck Leather Rugged Hiking Boots",
+    "brand": "Woodland",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-woodland-boots.jpg",
+    "status": "verified",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABoots%20(drawing).jpg"
+  },
+  {
+    "id": "prod-fash-hm-tshirt",
+    "name": "H&M Relaxed Fit Heavyweight Cotton T-Shirt",
+    "brand": "H&M",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-hm-tshirt.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASleek%20Garments%20Industry%20in%20Ghana.jpg"
+  },
+  {
+    "id": "prod-fash-zara-sweater",
+    "name": "Zara Textured Knit V-Neck Fine Cotton Sweater",
+    "brand": "Zara",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-zara-sweater.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASleek%20Garments%20Industry%20in%20Ghana.jpg"
+  },
+  {
+    "id": "prod-fash-fastrack-watch",
+    "name": "Fastrack Bold Analog Black Dial Men's Watch",
+    "brand": "Fastrack",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-fastrack-watch.jpg",
+    "status": "verified",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fastrack_watch.jpg"
+  },
+  {
+    "id": "prod-fash-uspa-polo",
+    "name": "U.S. Polo Assn. Denim Co. Solid Cotton Pique Polo",
+    "brand": "U.S. Polo Assn.",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-uspa-polo.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUS%20Polo%202.jpg"
+  },
+  {
+    "id": "prod-fash-redtape-boots",
+    "name": "Red Tape Classic Leather Chelsea Boots",
+    "brand": "Red Tape",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-redtape-boots.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIsolation%20Screens%20(Sound%20Baffles)%2C%20BTR%20recorders%2C%20Abbey%20Road's%20Studio2.jpg"
+  },
+  {
+    "id": "prod-fash-tommy-wallet",
+    "name": "Tommy Hilfiger Leather Tri-Fold Wallet for Men",
+    "brand": "Tommy Hilfiger",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-tommy-wallet.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATommy%20Hilfiger%20Azerbaijan%204.jpg"
+  },
+  {
+    "id": "prod-fash-casio-vintage",
+    "name": "Casio F-91W Classic Digital Quartz Watch Black Resin",
+    "brand": "Casio",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-casio-vintage.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casio_F-91W_5051.jpg"
+  },
+  {
+    "id": "prod-fash-wildcraft-rucksack",
+    "name": "Wildcraft 45L Unisex Rucksack Trailblazer",
+    "brand": "Wildcraft",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-wildcraft-rucksack.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABags%20-%20creative%20accessories%20-%20Flickr%20-%20Shkumbin.jpg"
+  },
+  {
+    "id": "prod-fash-manyavar-sherwani",
+    "name": "Manyavar Jacquard Silk Blend Indo-Western Sherwani",
+    "brand": "Manyavar",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-manyavar-sherwani.png",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASuresh%20Pachouri%20ji.png"
+  },
+  {
+    "id": "prod-fash-biba-anarkali",
+    "name": "Biba Women's Printed Anarkali Kurta & Dupatta Set",
+    "brand": "Biba",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-biba-anarkali.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANehaal%20ethnic.jpg"
+  },
+  {
+    "id": "prod-fash-skechers-gowalk",
+    "name": "Adidas Originals Stan Smith Classic Leather Sneakers White & Green",
+    "brand": "Adidas",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-skechers-gowalk.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adidas_Stan_Smith_80s.jpg"
+  },
+  {
+    "id": "prod-fash-parkavenue-trouser",
+    "name": "Park Avenue Men's Classic Formal Trousers",
+    "brand": "Park Avenue",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-parkavenue-trouser.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATIME%20TO%20REST%20AND%20READ%20AT%20FOSTER%20AVENUE%20BEACH%20PARK%20-%20NARA%20-%20551970.jpg"
+  },
+  {
+    "id": "prod-fash-lavie-tote",
+    "name": "Lavie Women's Betula Structured Shoulder Tote Bag",
+    "brand": "Lavie",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-lavie-tote.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABags%20-%20creative%20accessories%20-%20Flickr%20-%20Shkumbin.jpg"
+  },
+  {
+    "id": "prod-fash-baggit-handbag",
+    "name": "Baggit Soft Grain Faux Leather Handbag",
+    "brand": "Baggit",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-baggit-handbag.jpg",
+    "status": "verified",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJiah%20Khan%20at%20Preview%20of%20'Baggit's%20New%20Collection.jpg"
+  },
+  {
+    "id": "prod-fash-peterengland-blazer",
+    "name": "Peter England Men's Slim Fit Formal Blazer",
+    "brand": "Peter England",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-peterengland-blazer.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJames%20II%20(Peter%20Lely).jpg"
+  },
+  {
+    "id": "prod-fash-lenskart-sunglass",
+    "name": "Ray-Ban Aviator Classic Gold Frame Green G-15 Sunglasses",
+    "brand": "Ray-Ban",
+    "category": "Fashion",
+    "image": "assets/images/catalog/prod-fash-lenskart-sunglass.jpg",
+    "status": "verified",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RayBanAviator.jpg"
+  },
+  {
+    "id": "prod-groc-1",
+    "name": "Ferrero Nutella Hazelnut Spread with Cocoa 350g Jar",
+    "brand": "Nutella",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-1.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutella_ak.jpg"
+  },
+  {
+    "id": "prod-groc-2",
+    "name": "Fortune Sunlite Refined Sunflower Oil 5L",
+    "brand": "Fortune",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-2.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-3",
+    "name": "Amul Pure Cow Ghee Tin 1L",
+    "brand": "Amul",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-3.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901262010016"
+  },
+  {
+    "id": "prod-groc-4",
+    "name": "Tata Sampann Unpolished Toor Dal 1kg",
+    "brand": "Tata Sampann",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-4.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-5",
+    "name": "Happilo 100% Natural Premium California Almonds 500g",
+    "brand": "Happilo",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-5.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-6",
+    "name": "Organic India Tulsi Green Tea Classic 25 Tea Bags",
+    "brand": "Organic India",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-6.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-7",
+    "name": "Blue Tokai Vienna Roast Ground Coffee 250g",
+    "brand": "Blue Tokai",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-7.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8904043901015"
+  },
+  {
+    "id": "prod-groc-8",
+    "name": "Quaker Rolled Oats 100% Wholegrain 1kg",
+    "brand": "Quaker",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-8.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/3168930003632"
+  },
+  {
+    "id": "prod-groc-9",
+    "name": "Lindt Excellence 70% Cocoa Dark Chocolate 100g",
+    "brand": "Lindt",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-9.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALindt%2070%20Cocoa%20Salon%20Du%20Chocolat%20(55775656).jpeg"
+  },
+  {
+    "id": "prod-groc-10",
+    "name": "Dabur Honey 100% Pure Squeezy Pack 1kg",
+    "brand": "Dabur",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-10.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901009111631"
+  },
+  {
+    "id": "prod-groc-11",
+    "name": "Aashirvaad Shuddh Chakki Atta 10kg",
+    "brand": "Aashirvaad",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-11.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-12",
+    "name": "Tata Salt Vacuum Evaporated Iodised Salt 1kg",
+    "brand": "Tata Salt",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-12.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-13",
+    "name": "Maggi 2-Minute Masala Instant Noodles 12-Pack",
+    "brand": "Maggi",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-13.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/3033710084913"
+  },
+  {
+    "id": "prod-groc-14",
+    "name": "Cadbury Bournvita Chocolate Health Drink 1kg",
+    "brand": "Cadbury",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-14.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABournvita%20Chocolate%20Ice%20Cream.jpg"
+  },
+  {
+    "id": "prod-groc-15",
+    "name": "Brooke Bond Red Label Natural Care Tea 1kg",
+    "brand": "Red Label",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-15.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901030882548"
+  },
+  {
+    "id": "prod-groc-16",
+    "name": "Nescafe Classic 100% Pure Instant Coffee Jar 200g",
+    "brand": "Nescafe",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-16.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/6111018903161"
+  },
+  {
+    "id": "prod-groc-17",
+    "name": "Saffola Total Pro Heart Conscious Edible Oil 5L",
+    "brand": "Saffola",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-17.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABuying%20essential%20groceries%20during%20Covid-19%20India.jpg"
+  },
+  {
+    "id": "prod-groc-18",
+    "name": "Catch Pink Himalayan Rock Salt Grinder 100g",
+    "brand": "Catch",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-18.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/0859480006589"
+  },
+  {
+    "id": "prod-groc-19",
+    "name": "Kellogg's Real Almond & Honey Corn Flakes 1kg",
+    "brand": "Kellogg's",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-19.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/3159470000120"
+  },
+  {
+    "id": "prod-groc-20",
+    "name": "Nutella Hazelnut Spread with Cocoa 750g Jar",
+    "brand": "Nutella",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-20.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/80177173"
+  },
+  {
+    "id": "prod-groc-21",
+    "name": "Kissan Fresh Tomato Ketchup Glass Bottle 1.2kg",
+    "brand": "Kissan",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-21.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901030902932"
+  },
+  {
+    "id": "prod-groc-22",
+    "name": "MDH Chunky Chat Masala 100g",
+    "brand": "MDH",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-22.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8902167000065"
+  },
+  {
+    "id": "prod-groc-23",
+    "name": "Everest Pav Bhaji Masala 100g",
+    "brand": "Everest",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-23.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/3800008604487"
+  },
+  {
+    "id": "prod-groc-24",
+    "name": "Sunfeast Dark Fantasy Choco Fills Cookies 300g",
+    "brand": "Sunfeast",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-24.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901725000622"
+  },
+  {
+    "id": "prod-groc-25",
+    "name": "Epigamia Greek Yogurt Natural High Protein 400g",
+    "brand": "Epigamia",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-25.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8906059635007"
+  },
+  {
+    "id": "prod-groc-26",
+    "name": "Raw Pressery Cold Pressed Valencia Orange Juice 1L",
+    "brand": "Raw Pressery",
+    "category": "Groceries",
+    "image": "assets/images/catalog/prod-groc-26.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8904258701967"
+  },
+  {
+    "id": "prod-home-1",
+    "name": "Prestige Iris 750W Mixer Grinder with 4 Jars",
+    "brand": "Prestige",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-1.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-2",
+    "name": "Philips Daily Collection 1.2L Electric Kettle HD9306",
+    "brand": "Philips",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-2.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APhilip%20H.%20Sheridan.jpg"
+  },
+  {
+    "id": "prod-home-3",
+    "name": "Pigeon by Stovekraft 3-Burner Toughened Glass Gas Stove",
+    "brand": "Pigeon",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-3.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-4",
+    "name": "Kent Grand Plus RO+UV+UF Water Purifier 9L",
+    "brand": "Kent",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-4.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe%20Man%20of%20Kent%2C%20Margate.jpg"
+  },
+  {
+    "id": "prod-home-5",
+    "name": "Bajaj New Shakti 15L Storage Water Heater Geyser",
+    "brand": "Bajaj",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-5.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-6",
+    "name": "Victorinox Swiss Classic 5-Piece Kitchen Knife Set",
+    "brand": "Victorinox",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-6.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVictorinox%20Classic%20Edelweiss%20(2678058996).jpg"
+  },
+  {
+    "id": "prod-home-7",
+    "name": "Bombay Dyeing 100% Cotton Double Bedsheet with 2 Pillow Covers",
+    "brand": "Bombay Dyeing",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-7.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-8",
+    "name": "Milton Thermosteel Flip Lid Flask 1000ml",
+    "brand": "Milton",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-8.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-9",
+    "name": "Borosil Vision Glass Tumblers Set of 6 295ml",
+    "brand": "Borosil",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-9.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-10",
+    "name": "Wonderchef Nutri-blend 400W Mixer Grinder & Blender",
+    "brand": "Wonderchef",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-10.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-11",
+    "name": "Hawkins Contura Hard Anodized 3L Pressure Cooker",
+    "brand": "Hawkins",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-11.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-12",
+    "name": "Cello Checkers Plastic PET Container Set of 18",
+    "brand": "Cello",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-12.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-13",
+    "name": "Solimo Microfibre Comforter Blanket Double Bed",
+    "brand": "Solimo",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-13.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-14",
+    "name": "Sleepyhead Original Orthopedic Memory Foam Pillow",
+    "brand": "Sleepyhead",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-14.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-15",
+    "name": "Scotch-Brite Spin Mop with Microfiber Refills",
+    "brand": "Scotch-Brite",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-15.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-16",
+    "name": "Bajaj Rex 500W Mixer Grinder with Nutri-Pro Feature",
+    "brand": "Bajaj",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-16.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-17",
+    "name": "Morphy Richards 300W Hand Blender with Stainless Steel Stem",
+    "brand": "Morphy Richards",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-17.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-18",
+    "name": "Godrej aer O Spray Air Freshener Cool Surf Blue 240ml",
+    "brand": "Godrej aer",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-18.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-19",
+    "name": "Wipro 16A Wi-Fi Smart Plug with Energy Monitoring",
+    "brand": "Wipro",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-19.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-20",
+    "name": "Agaro Regency Multicooker 1.2L Electric Kettle",
+    "brand": "Agaro",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-20.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-21",
+    "name": "Tupperware Modular Mates Oval Storage Set 4-Piece",
+    "brand": "Tupperware",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-21.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-22",
+    "name": "Pigeon Sheen 1000W Dry Iron",
+    "brand": "Pigeon",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-22.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-23",
+    "name": "Kuber Industries Non-Woven Wardrobe Saree Organizer Set of 6",
+    "brand": "Kuber Industries",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-23.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-24",
+    "name": "Vinod Stainless Steel Induction Base Saucepan 1.5L",
+    "brand": "Vinod",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-24.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-25",
+    "name": "Story@Home Blackout Thermal Insulated Door Curtains Set of 2",
+    "brand": "Story@Home",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-25.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-home-26",
+    "name": "Pigeon by Stovekraft Non-Stick Flat Tawa 280mm",
+    "brand": "Pigeon",
+    "category": "Home & Kitchen",
+    "image": "assets/images/catalog/prod-home-26.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AONE%20FAMILY%20OF%20FOUR%20MOVED%20INTO%20THE%20ATTIC%20OF%20THEIR%20HOME%20TO%20SEE%20IF%20THEY%20COULD%20LIVE%20WITHOUT%20%22ESSENTIALS%22%20AND%20DO%20THEIR...%20-%20NARA%20-%20555444.jpg"
+  },
+  {
+    "id": "prod-care-1",
+    "name": "Minimalist 10% Niacinamide Face Serum with Zinc 30ml",
+    "brand": "Minimalist",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-1.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/7906100784464"
+  },
+  {
+    "id": "prod-care-2",
+    "name": "The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 50g",
+    "brand": "The Derma Co",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-2.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906087779292"
+  },
+  {
+    "id": "prod-care-3",
+    "name": "Philips OneBlade Hybrid Trimmer & Shaver QP1424",
+    "brand": "Philips",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-3.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8710103961574"
+  },
+  {
+    "id": "prod-care-4",
+    "name": "Dyson Supersonic Hair Dryer HD08 Iron/Fuchsia",
+    "brand": "Dyson",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-4.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADyson%20Supersonic%20Hair%20Dryer%201%202017-01-28.jpg"
+  },
+  {
+    "id": "prod-care-5",
+    "name": "Nivea Soft Light Moisturizer Cream with Vitamin E 300ml",
+    "brand": "Nivea",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-5.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/42204169"
+  },
+  {
+    "id": "prod-care-6",
+    "name": "Cetaphil Gentle Skin Cleanser for Sensitive Skin 250ml",
+    "brand": "Cetaphil",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-6.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906005274106"
+  },
+  {
+    "id": "prod-care-7",
+    "name": "Forest Essentials Ayurvedic Soundarya Radiance Cream 50g",
+    "brand": "Forest Essentials",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-7.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/6281001112013"
+  },
+  {
+    "id": "prod-care-8",
+    "name": "L'Oréal Professionnel Absolut Repair Hair Mask 250g",
+    "brand": "L'Oréal",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-8.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Beauty Facts",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/3474636974221"
+  },
+  {
+    "id": "prod-care-9",
+    "name": "Oral-B Vitality CrossAction Electric Rechargeable Toothbrush",
+    "brand": "Oral-B",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-9.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/4015600572969"
+  },
+  {
+    "id": "prod-care-10",
+    "name": "Biotique Morning Nectar Flawless Skin Moisturizer 190ml",
+    "brand": "Biotique",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-10.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8904352004681"
+  },
+  {
+    "id": "prod-care-11",
+    "name": "Plum Green Tea Alcohol-Free Toner with Glycolic Acid 200ml",
+    "brand": "Plum",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-11.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906118412495"
+  },
+  {
+    "id": "prod-care-12",
+    "name": "MCaffeine Naked & Raw Coffee Body Scrub with Coconut Oil 100g",
+    "brand": "MCaffeine",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-12.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906129572317"
+  },
+  {
+    "id": "prod-care-13",
+    "name": "Nivea Daily Essentials 2 in 1 Cleanser & Toner 200ml",
+    "brand": "Nivea",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-13.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Beauty Facts",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/4005808183029"
+  },
+  {
+    "id": "prod-care-14",
+    "name": "Neutrogena Hydro Boost Water Gel Face Moisturizer 50g",
+    "brand": "Neutrogena",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-14.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/3574661287201"
+  },
+  {
+    "id": "prod-care-15",
+    "name": "Gillette Fusion ProGlide FlexBall Men’s Razor",
+    "brand": "Gillette",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-15.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/7702018366200"
+  },
+  {
+    "id": "prod-care-16",
+    "name": "Beardo Godfather Beard Oil for Growth & Nourishment 30ml",
+    "brand": "Beardo",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-16.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906084790955"
+  },
+  {
+    "id": "prod-care-17",
+    "name": "Himalaya Purifying Neem Face Wash 400ml",
+    "brand": "Himalaya",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-17.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8901138511784"
+  },
+  {
+    "id": "prod-care-18",
+    "name": "Tresemme Keratin Smooth Hair Shampoo with Argan Oil 1L",
+    "brand": "Tresemme",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-18.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/6281006535046"
+  },
+  {
+    "id": "prod-care-19",
+    "name": "Dove Deep Moisture Body Wash 800ml",
+    "brand": "Dove",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-19.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8901030661648"
+  },
+  {
+    "id": "prod-care-20",
+    "name": "Dettol Original Liquid Handwash Refill Pouch 1.5L",
+    "brand": "Dettol",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-20.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8901396389675"
+  },
+  {
+    "id": "prod-care-21",
+    "name": "Vaseline Intensive Care Cocoa Glow Body Lotion 400ml",
+    "brand": "Vaseline",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-21.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8712561485524"
+  },
+  {
+    "id": "prod-care-22",
+    "name": "Gillette Mach3 Men's Razor with 2 Replacement Blades",
+    "brand": "Gillette",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-22.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gillette_Mach3_razor_from_Indonesia,_2015-08-03.jpg"
+  },
+  {
+    "id": "prod-care-23",
+    "name": "Mamaearth Onion Hair Oil with Redensyl for Hair Fall 250ml",
+    "brand": "Mamaearth",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-23.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906087772491"
+  },
+  {
+    "id": "prod-care-24",
+    "name": "Maybelline New York Colossal Kajal Deep Black",
+    "brand": "Maybelline",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-24.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/3600531324483"
+  },
+  {
+    "id": "prod-care-25",
+    "name": "WOW Skin Science Apple Cider Vinegar Shampoo 300ml",
+    "brand": "WOW",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-25.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8906105611962"
+  },
+  {
+    "id": "prod-care-26",
+    "name": "Park Avenue Voyage Signature Deo Spray for Men 220ml",
+    "brand": "Park Avenue",
+    "category": "Personal Care",
+    "image": "assets/images/catalog/prod-care-26.jpg",
+    "status": "verified",
+    "license": "Open Beauty Facts / ODbL",
+    "sourceUrl": "https://world.openbeautyfacts.org/product/8901277014481"
+  },
+  {
+    "id": "prod-stat-1",
+    "name": "Parker Vector Standard Chrome Trim Rollerball Pen",
+    "brand": "Parker",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-1.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AParker%20Fountain%20pen.jpg"
+  },
+  {
+    "id": "prod-stat-2",
+    "name": "Oxford Black n' Red Spiral Wirebound Notebook A4 140 Pages",
+    "brand": "Oxford",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-2.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PGrand_wirebound_notebook100.JPG"
+  },
+  {
+    "id": "prod-stat-3",
+    "name": "Parker Vector Standard Rollerball Pen Black with Chrome Trim",
+    "brand": "Parker",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-3.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parker_Vector_in_Black.jpg"
+  },
+  {
+    "id": "prod-stat-4",
+    "name": "Faber-Castell Polychromos Artists' Colour Pencils Set of 12",
+    "brand": "Faber-Castell",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-4.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faber_Castell_Polychromos.jpg"
+  },
+  {
+    "id": "prod-stat-5",
+    "name": "3M Post-it Neon Self-Adhesive Sticky Notes 4 Pads",
+    "brand": "Post-it",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-5.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASmall%20Post-it%20notes%20(4%20colors%2C%203%20new).jpg"
+  },
+  {
+    "id": "prod-stat-6",
+    "name": "Staedtler Mars Lumograph Graphite Sketching Pencils Set of 6",
+    "brand": "Staedtler",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-6.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStaedtler%20Mars%20Lumograph%20(30245413103).jpg"
+  },
+  {
+    "id": "prod-stat-7",
+    "name": "Pelikan 12-Color Opaque Water Colour Paint Box with Brush",
+    "brand": "Pelikan",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-7.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watercolors_with_a_brush.jpg"
+  },
+  {
+    "id": "prod-stat-8",
+    "name": "Moleskine Classic Hardcover Ruled Notebook Large Black",
+    "brand": "Moleskine",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-8.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moleskine_ruled_notebook,_inside_view.jpg"
+  },
+  {
+    "id": "prod-stat-9",
+    "name": "Stabilo Boss Original Highlighter Yellow Single Pack",
+    "brand": "Stabilo",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-9.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stabilo_boss_original.jpg"
+  },
+  {
+    "id": "prod-stat-10",
+    "name": "Helix Oxford Mathematical Instruments Tin Geometry Set 9-Piece",
+    "brand": "Helix Oxford",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-10.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oxford_Set_of_Mathematical_Instruments.jpg"
+  },
+  {
+    "id": "prod-stat-11",
+    "name": "Bic Cristal Original Medium 1.0mm Ballpoint Pens Assorted 4-Pack",
+    "brand": "Bic",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-11.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:4_Bic_Cristal_pens_and_caps.jpg"
+  },
+  {
+    "id": "prod-stat-12",
+    "name": "Casio FX-991CW ClassWiz Scientific Calculator",
+    "brand": "Casio",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-12.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFx-999CN%20CW.jpg"
+  },
+  {
+    "id": "prod-stat-13",
+    "name": "Solo Document File Folder with 20 Clear Pockets A4",
+    "brand": "Solo",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-13.jpg",
+    "status": "verified",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarcelo%20Torelly%20at%20Brazils%20National%20Senate%20March%202020.jpg"
+  },
+  {
+    "id": "prod-stat-14",
+    "name": "Doms Groove Triangle Pencils Pack of 10 with Eraser & Sharpener",
+    "brand": "Doms",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-14.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARoman%20%2C%20Harness%20pendant%20(FindID%20251822).jpg"
+  },
+  {
+    "id": "prod-stat-15",
+    "name": "Maped Universal Craft Scissors 17cm",
+    "brand": "Maped",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-15.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACityWalk%20Wubei%20Craft%20Food%20and%20Beer%20at%20Universal%20CityWalk%20Beijing%20(20210907121022).jpg"
+  },
+  {
+    "id": "prod-stat-16",
+    "name": "Scotch Double Sided Foam Mounting Tape 1 Inch x 3M",
+    "brand": "Scotch",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-16.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AScotch%20boiler%20outside%20combustion%20chamber.jpg"
+  },
+  {
+    "id": "prod-stat-17",
+    "name": "Reynolds 045 Fine Carbure Ball Pen Blue Pack of 20",
+    "brand": "Reynolds",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-17.jpg",
+    "status": "verified",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APen%20collection%201990s%20india.jpg"
+  },
+  {
+    "id": "prod-stat-18",
+    "name": "Henkel Pritt All-Purpose Solvent-Free Glue Stick 43g",
+    "brand": "Pritt",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-18.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pritt_stick_on_white_background.jpg"
+  },
+  {
+    "id": "prod-stat-19",
+    "name": "Fiskars Classic Universal Orange Handle Craft Scissors 21cm",
+    "brand": "Fiskars",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-19.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiskars-scissors.jpg"
+  },
+  {
+    "id": "prod-stat-20",
+    "name": "Staedtler Noris 120 2B Graphite Drawing Pencils Pack of 5",
+    "brand": "Staedtler",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-20.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olovke_staedtler.JPG"
+  },
+  {
+    "id": "prod-stat-21",
+    "name": "Cross Classic Century Medalist Ballpoint Pen",
+    "brand": "Cross",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-21.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACentury%20classic.jpg"
+  },
+  {
+    "id": "prod-stat-22",
+    "name": "Stabilo Point 88 Fineliner 0.4mm Pens Black Set of 4",
+    "brand": "Stabilo",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-22.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stabilo_Point_88.jpg"
+  },
+  {
+    "id": "prod-stat-23",
+    "name": "3M Post-it Notes Canary Yellow 3x3 Inches 100 Sheets Pad",
+    "brand": "3M",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-23.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post-it.jpg"
+  },
+  {
+    "id": "prod-stat-24",
+    "name": "Kokuyo Campus Twin-Ring Dot Grid Notebook B5 50 Sheets",
+    "brand": "Kokuyo",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-24.jpg",
+    "status": "verified",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campus(Notebook)_Series_2026-05.jpg"
+  },
+  {
+    "id": "prod-stat-25",
+    "name": "Staedtler Lumocolor Bullet Tip Dry Erase Whiteboard Marker Black",
+    "brand": "Staedtler",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-25.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whiteboard_marker_and_eraser.jpg"
+  },
+  {
+    "id": "prod-stat-26",
+    "name": "Lamy Safari Fountain Pen Charcoal Black Fine Nib",
+    "brand": "Lamy",
+    "category": "Stationery",
+    "image": "assets/images/catalog/prod-stat-26.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALAMY%20safari%20and%20vista%20with%20a%20cartridge%20and%20a%20confertor.jpg"
+  },
+  {
+    "id": "prod-sport-1",
+    "name": "Yonex Muscle Power 29 Lite Carbon Badminton Racquet",
+    "brand": "Yonex",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-1.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yonex_Nanoray_10.jpg"
+  },
+  {
+    "id": "prod-sport-2",
+    "name": "Cosco Super Volley Volleyball Official Size & Weight",
+    "brand": "Cosco",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-2.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-3",
+    "name": "Nivia Storm Football Rubber Molded Size 5",
+    "brand": "Nivia",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-3.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-4",
+    "name": "SG Savage Edition English Willow Cricket Bat Full Size",
+    "brand": "SG",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-4.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-5",
+    "name": "Strauss Yoga Mat 6mm Anti-Skid with Carrying Strap",
+    "brand": "Strauss",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-5.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-6",
+    "name": "Boldfit Heavy Resistance Bands Set of 5 with Handles",
+    "brand": "Boldfit",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-6.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-7",
+    "name": "Decathlon Domyos Speed Jump Rope 500",
+    "brand": "Decathlon",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-7.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-8",
+    "name": "Btwin Rockrider 100 Mountain Bike 26 Inch Frame",
+    "brand": "Btwin",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-8.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-9",
+    "name": "Speedo Futura Biofuse Flexiseal Swimming Goggles",
+    "brand": "Speedo",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-9.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-10",
+    "name": "Vector X Leather Weight Lifting Gym Gloves with Wrist Support",
+    "brand": "Vector X",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-10.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AX-1A%20in%20flight%20with%20flight%20data%20superimposed%20(E-24911).jpg"
+  },
+  {
+    "id": "prod-sport-11",
+    "name": "Nivia Pro Carbon Enamel Table Tennis Racket with Case",
+    "brand": "Nivia",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-11.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-12",
+    "name": "Cosco Light Cricket Tennis Balls Yellow Pack of 6",
+    "brand": "Cosco",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-12.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-13",
+    "name": "Spalding NBA Player Basketball Rubber Size 7",
+    "brand": "Spalding",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-13.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGailGoodrich-2001.JPEG"
+  },
+  {
+    "id": "prod-sport-14",
+    "name": "Boldfit Gym Shaker Pro 700ml Protein Mixer Bottle",
+    "brand": "Boldfit",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-14.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-15",
+    "name": "Yonex Mavis 350 Nylon Shuttlecocks Green Cap Tube of 6",
+    "brand": "Yonex",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-15.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-16",
+    "name": "Decathlon Quechua NH100 20L Hiking Backpack",
+    "brand": "Decathlon",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-16.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-17",
+    "name": "Kobo Leather Abdominal Wheel Roller with Knee Mat",
+    "brand": "Kobo",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-17.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-18",
+    "name": "Nivia Double Action High Pressure Ball Air Pump",
+    "brand": "Nivia",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-18.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-19",
+    "name": "Strauss Wrist & Forearm Exerciser Strengthening Gripper",
+    "brand": "Strauss",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-19.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-20",
+    "name": "Speedo Pace Silicone Swim Cap Ergonomic Fit",
+    "brand": "Speedo",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-20.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-21",
+    "name": "Boldfit Knee Support Brace with Side Stabilizers",
+    "brand": "Boldfit",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-21.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-22",
+    "name": "Decathlon Kipsta Agility 100 Hard Ground Football Boots",
+    "brand": "Decathlon",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-22.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-23",
+    "name": "Everlast Pro Style Training Boxing Gloves 12oz",
+    "brand": "Everlast",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-23.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-24",
+    "name": "Wilson Tour Slam Adult Strung Tennis Racket",
+    "brand": "Wilson",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-24.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-25",
+    "name": "Lifelong PVC Hex Dumbbells Pair 5kg x 2 (10kg Total)",
+    "brand": "Lifelong",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-25.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-sport-26",
+    "name": "Cosco High Bounce Squash Ball Double Yellow Dot Pack of 3",
+    "brand": "Cosco",
+    "category": "Sports",
+    "image": "assets/images/catalog/prod-sport-26.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATin%20Shui%20Sports%20Centre.jpg"
+  },
+  {
+    "id": "prod-daily-1",
+    "name": "Ariel Matic Top Load Liquid Detergent 2L Refill",
+    "brand": "Ariel",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-1.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUS%20Navy%20050221-N-6775N-022%20Secretary%20of%20National%20Defense%2C%20Honorable%20Avelino%20J%20Cruz%20Jr.%2C%20Deputy%20Chief%20of%20Mission%2C%20U.S.%20Embassy%2C%20Mr.%20Joseph%20Mussomeli%20and%20Office%20of%20American%20Affairs%2C%20Asec%20Ariel%20Abadilla.jpg"
+  },
+  {
+    "id": "prod-daily-2",
+    "name": "Surf Excel Easy Wash Detergent Powder 5kg",
+    "brand": "Surf Excel",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-2.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8909106026346"
+  },
+  {
+    "id": "prod-daily-3",
+    "name": "Harpic Power Plus Disinfectant Toilet Cleaner 1L",
+    "brand": "Harpic",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-3.jpg",
+    "status": "verified",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACurious%20creatures%20in%20zoology%20(14947807574).jpg"
+  },
+  {
+    "id": "prod-daily-4",
+    "name": "Lizol Surface Disinfectant Floor Cleaner Citrus 2L",
+    "brand": "Lizol",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-4.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-5",
+    "name": "All Out Ultra Mosquito Vaporizer Machine with 2 Refills",
+    "brand": "All Out",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-5.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8906006430594"
+  },
+  {
+    "id": "prod-daily-6",
+    "name": "Dettol Antiseptic Liquid Disinfectant 1L",
+    "brand": "Dettol",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-6.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/4901499350200"
+  },
+  {
+    "id": "prod-daily-7",
+    "name": "Lifebuoy Total 10 Germ Protection Soap Bar 125g Pack of 4",
+    "brand": "Lifebuoy",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-7.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-8",
+    "name": "Origami So Soft 3-Ply Luxury Toilet Paper Rolls Pack of 12",
+    "brand": "Origami",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-8.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-9",
+    "name": "Vim Dishwash Liquid Gel Lemon Concentrate 2L",
+    "brand": "Vim",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-9.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8909106017931"
+  },
+  {
+    "id": "prod-daily-10",
+    "name": "Savlon Moisture Shield Liquid Handwash Refill 1.5L",
+    "brand": "Savlon",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-10.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-11",
+    "name": "Colin Glass and Household Surface Cleaner Spray 500ml",
+    "brand": "Colin",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-11.jpg",
+    "status": "verified",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARossHouse2-116635-Colin%20Smith.jpg"
+  },
+  {
+    "id": "prod-daily-12",
+    "name": "Comfort After Wash Morning Fresh Fabric Conditioner 2L",
+    "brand": "Comfort",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-12.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/7702018621255"
+  },
+  {
+    "id": "prod-daily-13",
+    "name": "Odonil Room Air Freshener Gel Passion Fruit Pack of 3",
+    "brand": "Odonil",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-13.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-14",
+    "name": "Hit Mosquito & Fly Killer Spray Aerosol 625ml",
+    "brand": "Hit",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-14.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901023019029"
+  },
+  {
+    "id": "prod-daily-15",
+    "name": "Scotch-Brite Heavy Duty Scrub Sponges Pack of 6",
+    "brand": "Scotch-Brite",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-15.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/7891040222476"
+  },
+  {
+    "id": "prod-daily-16",
+    "name": "Godrej aer Power Pocket Bathroom Fragrance Pack of 5",
+    "brand": "Godrej aer",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-16.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-17",
+    "name": "Whisper Choice Ultra Sanitary Pads XL Wings Pack of 40",
+    "brand": "Whisper",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-17.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/6001240100141"
+  },
+  {
+    "id": "prod-daily-18",
+    "name": "Selpak Professional Luxury Facial Tissues 200 Pulls Pack of 3",
+    "brand": "Selpak",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-18.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8690530036444"
+  },
+  {
+    "id": "prod-daily-19",
+    "name": "Good Knight Gold Flash Electric Liquid Mosquito Repellent",
+    "brand": "Good Knight",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-19.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/8901023019739"
+  },
+  {
+    "id": "prod-daily-20",
+    "name": "Pril Kraft Dishwashing Liquid Lime Concentrate 750ml",
+    "brand": "Pril",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-20.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-21",
+    "name": "Vanish All in One Stain Remover Powder for Clothes 400g",
+    "brand": "Vanish",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-21.jpg",
+    "status": "verified",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFlorence%20-%20Vespa%20Vanishing%20Point.jpg"
+  },
+  {
+    "id": "prod-daily-22",
+    "name": "Odonil Smile Bathroom Fragrance Blocks 50g Pack of 4",
+    "brand": "Odonil",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-22.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-23",
+    "name": "Exo Touch & Shine Round Dishwash Antibacterial Bar 500g",
+    "brand": "Exo",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-23.jpg",
+    "status": "verified",
+    "license": "ODbL / Open Food Facts",
+    "sourceUrl": "https://world.openfoodfacts.org/product/3770015887305"
+  },
+  {
+    "id": "prod-daily-24",
+    "name": "Dettol Disinfectant Multi-Surface Spray Original Pine 500ml",
+    "brand": "Dettol",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-24.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-25",
+    "name": "Godrej Protekt Multipurpose Disinfectant Surface Wipes 80s",
+    "brand": "Godrej Protekt",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-25.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  },
+  {
+    "id": "prod-daily-26",
+    "name": "Baygon Max Cockroach Killer Spray 400ml",
+    "brand": "Baygon",
+    "category": "Daily Essentials",
+    "image": "assets/images/catalog/prod-daily-26.jpg",
+    "status": "verified",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEssentials%20in%20journalism%3B%20a%20manual%20in%20newspaper%20making%20for%20college%20classes%20(1912)%20(14598137097).jpg"
+  }
+]

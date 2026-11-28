@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create an Account — Cartora</title>
+  <meta name="description" content="Register for Cartora collaborative shopping management platform.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .auth-page-wrapper {
+      min-height: calc(100vh - 6rem);
+      display: flex;
+    }
+    .auth-form-side {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 3rem 2rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+    .auth-visual-side {
+      flex: 1;
+      background: linear-gradient(135deg, #080808 0%, #121218 50%, #1A1A24 100%);
+      border-left: 1px solid rgba(197, 165, 114, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 4rem;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+    .auth-visual-side::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(197, 165, 114, 0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .auth-visual-side::after {
+      content: '';
+      position: absolute;
+      bottom: -80px;
+      left: -80px;
+      width: 260px;
+      height: 260px;
+      background: radial-gradient(circle, rgba(197, 165, 114, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .password-strength-meter {
+      height: 4px;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+      background-color: var(--border-color);
+      margin-top: 6px;
+    }
+    .password-strength-meter.weak { background-color: #EF4444; width: 33%; }
+    .password-strength-meter.medium { background-color: #F59E0B; width: 66%; }
+    .password-strength-meter.strong { background-color: #10B981; width: 100%; }
+    @media (max-width: 992px) {
+      .auth-visual-side {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="auth-split-wrapper">
+    <!-- Visual Brand Hero Side (Desktop) -->
+    <div class="auth-brand-side">
+      <div>
+        <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none mb-4">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="40" height="40">
+          <span class="luxury-brand-title fs-3">CARTORA</span>
+        </a>
+        <div class="mb-3">
+          <span class="cartora-badge badge-gold">Shared Living Commerce</span>
+        </div>
+        <h1 class="display-6 fw-bold mb-3">Stop Asking "Who Got The Eggs?"</h1>
+        <p class="text-secondary" style="font-size: 1.05rem; max-width: 440px; line-height: 1.6;">
+          Cartora is built for living together. Centralize cart additions, track spending against strict budget goals, and prevent duplicate orders.
+        </p>
+      </div>
+
+      <div class="row g-3 my-3" style="max-width: 500px;">
+        <div class="col-6">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border">
+            <i data-lucide="shield-check" class="w-5 h-5 text-gold-gradient mb-2"></i>
+            <h6 class="fw-bold mb-1">Approval Mode</h6>
+            <small class="text-muted">Host authorizes items before purchase to keep budget strict.</small>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border">
+            <i data-lucide="wallet" class="w-5 h-5 text-gold-gradient mb-2"></i>
+            <h6 class="fw-bold mb-1">Split Expenses</h6>
+            <small class="text-muted">Fair personal vs shared cost allocation with zero spreadsheets.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center text-muted small">
+        <span>© 2026 Cartora Inc.</span>
+        <span>Champagne Gold Edition</span>
+      </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="auth-form-side">
+      <div class="auth-card-luxury">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none d-lg-none">
+            <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+            <span class="luxury-brand-title">CARTORA</span>
+          </a>
+          <div class="d-flex align-items-center gap-2 ms-auto">
+            <span class="supabase-status-pill"></span>
+            <button type="button" class="btn-icon-cartora theme-toggle-btn" aria-label="Toggle theme">
+              <span class="theme-icon-container"><i data-lucide="moon" class="w-4 h-4"></i></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <h2 class="fw-bold mb-1">Create Your Account</h2>
+          <p class="text-secondary small">Start collaborating on shopping carts and managing group budgets.</p>
+        </div>
+
+        <div id="registerAlert" class="alert d-none mb-3" role="alert"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="mb-3">
+            <label for="regFullName" class="form-label-luxury">Full Name *</label>
+            <input type="text" class="form-control-luxury w-100" id="regFullName" placeholder="e.g. Alex Rivera" value="" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="regEmail" class="form-label-luxury">Email Address *</label>
+            <input type="email" class="form-control-luxury w-100" id="regEmail" placeholder="alex.rivera@example.com" value="" required>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <label for="regPassword" class="form-label-luxury">Password *</label>
+              <div class="password-input-wrapper">
+                <input type="password" class="form-control-luxury w-100" id="regPassword" placeholder="Minimum 6 characters" value="" required>
+                <button class="btn-password-inside password-toggle-btn" type="button" data-target="regPassword" aria-label="Toggle password visibility">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="password-strength-meter" id="regPasswordStrength"></div>
+              <div id="passwordHelpText" class="form-text" style="font-size: 0.72rem;">Enter at least 6 characters.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="regConfirmPassword" class="form-label-luxury">Confirm Password *</label>
+              <div class="password-input-wrapper">
+                <input type="password" class="form-control-luxury w-100" id="regConfirmPassword" placeholder="Confirm password" value="" required>
+                <button class="btn-password-inside password-toggle-btn" type="button" data-target="regConfirmPassword" aria-label="Toggle password visibility">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <label for="regCurrency" class="form-label-luxury">Preferred Currency</label>
+              <select class="form-select-luxury w-100" id="regCurrency">
+                <option value="INR" selected>INR — ₹ (Indian Rupee)</option>
+                <option value="USD">USD — $ (US Dollar)</option>
+                <option value="EUR">EUR — € (Euro)</option>
+                <option value="GBP">GBP — £ (British Pound)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="regRole" class="form-label-luxury">Primary Use Case</label>
+              <select class="form-select-luxury w-100" id="regRole">
+                <option value="roommates" selected>Roommates / Flatmates</option>
+                <option value="family">Family Household</option>
+                <option value="team">Office Team / Coworkers</option>
+                <option value="event">Event / Trip Coordinator</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label class="d-flex align-items-start gap-2 cursor-pointer mb-0">
+              <input type="checkbox" id="regAgreeTerms" checked style="accent-color: var(--gold-primary); margin-top: 4px;">
+              <span class="small text-secondary">
+                I agree to Cartora's <a href="terms.html" class="text-gold-gradient text-decoration-none fw-semibold">Terms of Service</a> and <a href="privacy.html" class="text-gold-gradient text-decoration-none fw-semibold">Privacy Policy</a>.
+              </span>
+            </label>
+          </div>
+
+          <div class="d-grid gap-2 mb-3">
+            <button type="submit" id="btnSubmitRegister" class="btn-gold-luxury py-2 px-3 justify-content-center">
+              <span id="btnRegisterText">Create Account &amp; Enter</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <button type="button" id="btnGuestRegister" class="btn-cartora btn-secondary-cartora justify-content-center">
+              <i data-lucide="user-check" class="w-4 h-4"></i> Continue as Anonymous Guest
+            </button>
+          </div>
+        </form>
+
+        <div class="text-center mt-3 pt-3 border-top border-subtle">
+          <span class="small text-secondary">Already have an account? </span>
+          <a href="login.html" class="small fw-bold text-gold-gradient text-decoration-none">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+            <div class="h4 fw-bold mb-1" style="color:#10B981;">100%</div>
+            <small style="color:#94A3B8;">Cart Transparency</small>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 rounded-3" style="background-color: rgba(255,255,255,0.06); border: 1px solid rgba(197, 165, 114, 0.3);">
+            <div class="h4 fw-bold mb-1" style="color:var(--gold-primary);">0</div>
+            <small style="color:#94A3B8;">Duplicate Purchases</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center text-muted" style="font-size: 0.8125rem; color: #94A3B8 !important;">
+        <span>Cartora SaaS Platform</span>
+        <span>Secure Collaborative Commerce</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email Verification Notice Modal -->
+  <div class="modal fade" id="emailVerificationModal" tabindex="-1" aria-labelledby="emailVerificationModalLabel" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="stat-icon success" style="width: 36px; height: 36px;">
+              <i data-lucide="mail-check" class="w-5 h-5"></i>
+            </div>
+            <h5 class="modal-title fw-bold mb-0" id="emailVerificationModalLabel">Check Your Inbox</h5>
+          </div>
+        </div>
+        <div class="modal-body modal-body-cartora">
+          <p class="text-secondary" style="font-size: 0.9375rem;">
+            A confirmation email has been dispatched to <strong id="verificationEmailTarget" class="text-primary"></strong>.
+          </p>
+          <p class="text-secondary" style="font-size: 0.875rem;">
+            Please open the confirmation link in your email to activate your account and access your shared carts.
+          </p>
+          <div class="p-3 rounded-3 border" style="background-color: var(--bg-subtle);">
+            <div class="d-flex align-items-start gap-2">
+              <i data-lucide="info" class="w-4 h-4 text-cartora-primary mt-1"></i>
+              <small class="text-secondary">
+                If Supabase email confirmation is disabled on your project, you can proceed directly to sign in.
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer modal-footer-cartora">
+          <a href="login.html?verified=pending" class="btn-cartora btn-primary-cartora">
+            Proceed to Sign In <i data-lucide="arrow-right" class="w-4 h-4 ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle & Lucide -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Supabase JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Cartora Core JS -->
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/repository.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons();
+
+      const form = document.getElementById('registerForm');
+      const nameInput = document.getElementById('regFullName');
+      const emailInput = document.getElementById('regEmail');
+      const passInput = document.getElementById('regPassword');
+      const confirmPassInput = document.getElementById('regConfirmPassword');
+      const currencyInput = document.getElementById('regCurrency');
+      const agreeCheckbox = document.getElementById('regAgreeTerms');
+      const submitBtn = document.getElementById('btnSubmitRegister');
+      const guestBtn = document.getElementById('btnGuestRegister');
+      const alertBox = document.getElementById('registerAlert');
+      const strengthMeter = document.getElementById('regPasswordStrength');
+      const helpText = document.getElementById('passwordHelpText');
+
+      // Update banner based on configuration
+      function updateModeBanner() {
+        const isLive = window.CartoraSupabase && window.CartoraSupabase.isConfigured() && window.CartoraSupabase.getMode() === 'supabase';
+        const modeTitle = document.getElementById('regModeTitle');
+        const modeDesc = document.getElementById('regModeDesc');
+        const btnText = document.getElementById('btnRegisterText');
+
+        if (isLive) {
+          if (modeTitle) modeTitle.textContent = 'Storage Mode: Live Supabase Backend';
+          if (modeDesc) modeDesc.textContent = 'Creating a real account in Supabase auth.users & public.profiles with Row Level Security.';
+          if (btnText) btnText.textContent = 'Create Supabase Account';
+        } else {
+          if (modeTitle) modeTitle.textContent = 'Storage Mode: Demo Mode (LocalStorage)';
+          if (modeDesc) modeDesc.textContent = 'Supabase credentials not detected. Account creation will run in interactive local demo mode.';
+          if (btnText) btnText.textContent = 'Create Account & Enter Demo';
+        }
+      }
+
+      updateModeBanner();
+      window.addEventListener('cartora:connection-changed', updateModeBanner);
+
+      // Password Strength Live Calculation
+      passInput.addEventListener('input', () => {
+        const val = passInput.value;
+        if (!val) {
+          strengthMeter.className = 'password-strength-meter';
+          helpText.textContent = 'Enter at least 6 characters.';
+          return;
+        }
+
+        let score = 0;
+        if (val.length >= 6) score++;
+        if (val.length >= 10) score++;
+        if (/[A-Z]/.test(val) && /[0-9]/.test(val)) score++;
+        if (/[^A-Za-z0-9]/.test(val)) score++;
+
+        if (score <= 1) {
+          strengthMeter.className = 'password-strength-meter weak';
+          helpText.textContent = 'Weak password. Add numbers, symbols, or uppercase characters.';
+        } else if (score === 2 || score === 3) {
+          strengthMeter.className = 'password-strength-meter medium';
+          helpText.textContent = 'Good password. Mix in special characters for higher security.';
+        } else {
+          strengthMeter.className = 'password-strength-meter strong';
+          helpText.textContent = 'Strong password.';
+        }
+      });
+
+      // Password Toggle Visibility
+      document.querySelectorAll('.password-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-target');
+          const input = document.getElementById(targetId);
+          if (input) {
+            const isPassword = input.type === 'password';
+            input.type = isPassword ? 'text' : 'password';
+            btn.innerHTML = `<i data-lucide="${isPassword ? 'eye-off' : 'eye'}" class="w-4 h-4"></i>`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        });
+      });
+
+      // Guest Sign-in
+      guestBtn.addEventListener('click', async () => {
+        guestBtn.disabled = true;
+        guestBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-1" role="status"></span> Preparing Guest Session...';
+        try {
+          await window.CartoraAuth.signInAnonymously();
+          Utils.showToast('Guest Session Started', 'Entering Cartora as Guest Shopper...', 'info');
+          setTimeout(() => { window.location.href = 'dashboard.html'; }, 600);
+        } catch (err) {
+          alertBox.className = 'alert alert-danger d-block mb-3';
+          alertBox.textContent = `Guest access error: ${err.message}`;
+          guestBtn.disabled = false;
+          guestBtn.innerHTML = '<i data-lucide="user-check" class="w-4 h-4"></i> Continue as Anonymous Guest';
+          if (window.lucide) window.lucide.createIcons();
+        }
+      });
+
+      // Registration Form Submission
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        alertBox.className = 'alert d-none mb-3';
+
+        const name = nameInput.value.trim();
+        const email = emailInput.value.trim();
+        const pass = passInput.value;
+        const confirmPass = confirmPassInput.value;
+        const currency = currencyInput.value || 'INR';
+
+        let valid = true;
+        if (!Validation.isRequired(name) || name.length < 2) {
+          Validation.setFieldState(nameInput, false, 'Please enter your full name (minimum 2 letters).');
+          valid = false;
+        } else {
+          Validation.setFieldState(nameInput, true);
+        }
+
+        if (!Validation.isEmail(email)) {
+          Validation.setFieldState(emailInput, false, 'Please enter a valid email address.');
+          valid = false;
+        } else {
+          Validation.setFieldState(emailInput, true);
+        }
+
+        if (!pass || pass.length < 6) {
+          Validation.setFieldState(passInput, false, 'Password must be at least 6 characters.');
+          valid = false;
+        } else {
+          Validation.setFieldState(passInput, true);
+        }
+
+        if (pass !== confirmPass) {
+          Validation.setFieldState(confirmPassInput, false, 'Passwords do not match.');
+          valid = false;
+        } else {
+          Validation.setFieldState(confirmPassInput, true);
+        }
+
+        if (!agreeCheckbox.checked) {
+          alertBox.className = 'alert alert-danger d-block mb-3';
+          alertBox.textContent = 'Please accept the Terms of Service to continue.';
+          valid = false;
+        }
+
+        if (!valid) return;
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Creating Account...';
+
+        try {
+          const res = await window.CartoraAuth.signUp({
+            email,
+            password: pass,
+            fullName: name,
+            preferredCurrency: currency
+          });
+
+          // Set preferred currency locally as well
+          Utils.setPreferredCurrency(currency);
+
+          if (res.requiresEmailVerification) {
+            document.getElementById('verificationEmailTarget').textContent = email;
+            const modal = new bootstrap.Modal(document.getElementById('emailVerificationModal'));
+            modal.show();
+          } else {
+            Utils.showToast('Account Created!', res.isDemo ? 'Welcome to Cartora Demo!' : 'Welcome to Cartora!', 'success');
+            setTimeout(() => {
+              window.location.href = 'dashboard.html';
+            }, 600);
+          }
+        } catch (err) {
+          alertBox.className = 'alert alert-danger d-block mb-3';
+          alertBox.textContent = err.message || 'Registration failed. Please try again.';
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = `<span>Create Account & Enter</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>`;
+          if (window.lucide) window.lucide.createIcons();
+        }
+      });
+    });
+  </script>
+  <!-- Cartora Universal UI -->
+  <script src="js/cartora-ui.js"></script>
+</body>
+</html>

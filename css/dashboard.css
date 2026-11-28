@@ -1,0 +1,535 @@
+/* ==========================================================================
+   CARTORA DESIGN SYSTEM — DASHBOARD STYLES (PHASE 3.6.1)
+   Premium SaaS Dashboard Layout & Components
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Desktop App Shell Layout (Fixed 250px Sidebar + Main Content Beside)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  .dashboard-layout,
+  .app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    position: relative;
+    width: 100%;
+  }
+
+  .dashboard-sidebar,
+  .cartora-sidebar {
+    width: 250px !important;
+    min-width: 250px !important;
+    max-width: 250px !important;
+    height: 100vh !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 1030;
+    background: var(--bg-surface) !important;
+    border-right: 1px solid var(--border-color) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .dashboard-wrapper,
+  .app-main {
+    margin-left: 250px !important;
+    width: calc(100% - 250px) !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 100vh !important;
+    background-color: var(--bg-page) !important;
+  }
+
+  .dashboard-topbar,
+  .cartora-topbar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1020;
+    height: 68px !important;
+    background: var(--bg-surface) !important;
+    backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    padding: 0 2rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  .dashboard-content,
+  .dashboard-main {
+    flex: 1 0 auto;
+    padding: 2rem 2.5rem 6.5rem 2.5rem !important;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .sidebar-backdrop {
+    display: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile App Shell Layout (< 992px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .dashboard-layout,
+  .app-layout {
+    display: block !important;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    width: 100%;
+  }
+
+  .dashboard-sidebar,
+  .cartora-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: -280px !important;
+    width: 280px !important;
+    height: 100vh !important;
+    z-index: 1060 !important;
+    background: var(--bg-surface) !important;
+    border-right: 1px solid var(--border-color) !important;
+    transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow-y: auto !important;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5) !important;
+  }
+
+  .dashboard-sidebar.show,
+  .cartora-sidebar.show {
+    left: 0 !important;
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 1050;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .sidebar-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .dashboard-wrapper,
+  .app-main {
+    margin-left: 0 !important;
+    width: 100% !important;
+    min-height: 100vh;
+  }
+
+  .dashboard-topbar,
+  .cartora-topbar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1020;
+    height: 64px !important;
+    background: var(--bg-surface) !important;
+    backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    padding: 0 1rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  .dashboard-content,
+  .dashboard-main {
+    padding: 1.25rem 1rem 7.5rem 1rem !important;
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar Components (Header, Nav Items, Badges, Footer)
+   -------------------------------------------------------------------------- */
+.sidebar-header {
+  height: 68px;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  font-family: var(--font-family-sans);
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sidebar-nav {
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex-grow: 1;
+}
+
+.sidebar-section-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-primary);
+  opacity: 0.85;
+  padding: 0.85rem 0.75rem 0.35rem 0.75rem;
+  margin: 0;
+}
+
+.sidebar-nav-item,
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.85rem;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.sidebar-nav-item:hover,
+.sidebar-link:hover {
+  background-color: rgba(197, 165, 114, 0.08);
+  color: var(--text-primary);
+}
+
+.sidebar-nav-item.active,
+.sidebar-link.active {
+  background: var(--gold-gradient-soft);
+  color: var(--gold-primary) !important;
+  border: 1px solid var(--gold-border);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(197, 165, 114, 0.15);
+}
+
+.sidebar-footer {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-surface-elevated);
+  flex-shrink: 0;
+  margin-top: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Topbar Search & Actions
+   -------------------------------------------------------------------------- */
+.topbar-search {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+}
+
+.topbar-search input {
+  padding-left: 2.5rem;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  height: 40px;
+  transition: all var(--transition-fast);
+}
+
+.topbar-search input:focus {
+  background-color: var(--bg-surface);
+  border-color: var(--gold-primary);
+  box-shadow: 0 0 0 3px rgba(197, 165, 114, 0.2);
+  outline: none;
+}
+
+.topbar-search .search-icon {
+  position: absolute;
+  left: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold-primary);
+  pointer-events: none;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+/* --------------------------------------------------------------------------
+   Stats Grid (4 Metric Cards)
+   -------------------------------------------------------------------------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+.stat-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1), 0 0 15px rgba(197, 165, 114, 0.18);
+}
+
+.stat-card .stat-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.stat-card .stat-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.stat-card .stat-value {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.stat-card .stat-meta {
+  font-size: 0.78rem;
+  margin-top: 0.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.stat-card .stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--gold-gradient-soft);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-primary);
+}
+
+.stat-card .stat-icon.success {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #10B981;
+}
+
+.stat-card .stat-icon.warning {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.3);
+  color: #F59E0B;
+}
+
+.stat-card .stat-icon.info {
+  background: rgba(197, 165, 114, 0.15);
+  border-color: var(--gold-border);
+  color: var(--gold-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Rooms Grid (Responsive Card Grid)
+   -------------------------------------------------------------------------- */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 576px) {
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+.room-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  transition: all var(--transition-normal);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+}
+
+.room-card:hover {
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12), 0 0 16px rgba(197, 165, 114, 0.2);
+}
+
+/* --------------------------------------------------------------------------
+   Notifications Flyout & Menus
+   -------------------------------------------------------------------------- */
+.notifications-dropdown-menu {
+  width: 360px;
+  max-width: 90vw;
+  padding: 0;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+}
+
+.notifications-header {
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-surface-elevated);
+}
+
+.notifications-list {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.notification-item {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  transition: background var(--transition-fast);
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.notification-item:hover {
+  background: rgba(197, 165, 114, 0.06);
+}
+
+.notification-item.unread {
+  background: rgba(197, 165, 114, 0.1);
+}
+
+/* --------------------------------------------------------------------------
+   Cartora Buttons & Component Overrides
+   -------------------------------------------------------------------------- */
+.btn-primary-cartora,
+.btn-gold-luxury {
+  background: var(--gold-gradient) !important;
+  color: #080808 !important;
+  border: 1px solid var(--gold-border) !important;
+  font-weight: 700 !important;
+  padding: 0.55rem 1.25rem;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.btn-primary-cartora:hover,
+.btn-gold-luxury:hover {
+  background: linear-gradient(135deg, #D4BA8C 0%, #F5E8D0 45%, #B3925F 100%) !important;
+  box-shadow: 0 0 16px rgba(197, 165, 114, 0.35);
+  color: #080808 !important;
+  transform: translateY(-1px);
+}
+
+.btn-secondary-cartora {
+  background: var(--bg-surface-elevated) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+  font-weight: 600 !important;
+  padding: 0.55rem 1.25rem;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.btn-secondary-cartora:hover {
+  border-color: var(--gold-primary) !important;
+  color: var(--gold-primary) !important;
+  background: rgba(197, 165, 114, 0.08) !important;
+}
+
+.btn-icon-cartora {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.btn-icon-cartora:hover {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+  background: rgba(197, 165, 114, 0.1);
+}

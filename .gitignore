@@ -1,0 +1,26 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node / Dependency caches
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Build / Output / Scratch
+dist/
+build/
+*.tmp
+*.log
+
+# Local environment
+.env
+.env.local
+
+assets_backup/
+image_list.csv
+optimize_images.ps1

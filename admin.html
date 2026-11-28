@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Administration — Cartora</title>
+  <meta name="description" content="Dedicated Room Admin Dashboard. Manage member permissions, pending item approvals, room mode, strict/flexible budget limits, and audit logs.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Universal Luxury Header -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html" class="luxury-brand-logo text-decoration-none">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+          <span class="luxury-brand-title text-gold-gradient">CARTORA</span>
+        </a>
+        <div class="vr mx-2 d-none d-md-block opacity-25"></div>
+        <a href="dashboard.html" class="btn-gold-outline py-1 px-2 d-none d-sm-inline-flex" style="font-size: 0.8rem;">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Dashboard
+        </a>
+      </div>
+
+      <div class="luxury-header-actions">
+        <!-- Supabase Status Pill -->
+        <span class="supabase-status-pill badge px-2 py-1 me-1 d-none d-xl-inline-flex" title="Database Connection"></span>
+
+        <!-- Theme Switcher -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme" onclick="window.CartoraUI.toggleTheme()">
+          <span class="theme-icon-container"><i data-lucide="sun" class="w-4 h-4 text-warning"></i></span>
+        </button>
+
+        <!-- Notifications -->
+        <a href="notifications.html" class="luxury-header-icon-btn" title="Notifications">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse">3</span>
+        </a>
+
+        <!-- User Profile Pill -->
+        <div class="dropdown">
+          <button class="btn-icon-cartora p-0 border-0" type="button" id="adminUserMenu" data-bs-toggle="dropdown" aria-expanded="false">
+            <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end shadow-lg" aria-labelledby="adminUserMenu" style="background: var(--bg-surface); border: 1px solid var(--border-color);">
+            <li class="px-3 py-2 border-bottom border-subtle">
+              <div class="fw-bold text-white user-display-name">Alex Rivera</div>
+              <div class="text-muted small">Host Administrator</div>
+            </li>
+            <li><a class="dropdown-item py-2" href="dashboard.html"><i data-lucide="layout-dashboard" class="w-4 h-4 me-2"></i> Dashboard</a></li>
+            <li><a class="dropdown-item py-2" href="cart.html"><i data-lucide="shopping-bag" class="w-4 h-4 me-2"></i> Shared Cart</a></li>
+            <li><a class="dropdown-item py-2" href="profile.html"><i data-lucide="settings" class="w-4 h-4 me-2"></i> Settings</a></li>
+            <li><hr class="dropdown-divider border-subtle"></li>
+            <li><a class="dropdown-item py-2 text-danger" href="#" onclick="window.CartoraUI.confirmSignOut(); return false;"><i data-lucide="log-out" class="w-4 h-4 me-2"></i> Sign Out</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="page-luxury-wrapper">
+    <div class="container">
+
+      <!-- Admin Overview Banner -->
+      <div class="page-banner-luxury glass-panel-luxury illuminated-border">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="cartora-badge badge-gold"><i data-lucide="shield" class="w-3.5 h-3.5"></i> Room Administration</span>
+              <span class="cartora-badge badge-approval" id="adminRoomModeBadge"><i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Approval Mode</span>
+              <span class="cartora-badge badge-demo">Host Privileges Active</span>
+              <span class="cartora-realtime-indicator"></span>
+              <div id="adminOnlinePresenceContainer" class="d-inline-flex align-items-center gap-1 ms-2"></div>
+            </div>
+            <h1 class="page-banner-title" id="adminRoomTitle">Apartment 4B Weekly Groceries</h1>
+            <p class="page-banner-desc">
+              Manage member roles, approve pending cart additions, enforce strict budget ceilings, and review the room audit log.
+            </p>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <button type="button" class="btn-gold-luxury py-2 px-3" id="btnToggleRoomLock" onclick="toggleRoomLock()">
+              <i data-lucide="unlock" class="w-4 h-4" id="lockIcon"></i>
+              <span id="lockBtnText">Lock Cart</span>
+            </button>
+            <a href="room.html?code=CART-4092" class="btn-gold-outline py-2 px-3">
+              <i data-lucide="external-link" class="w-4 h-4"></i> Enter Room Workspace
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats Row -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Pending Approvals</div>
+              <div class="stat-value text-warning" id="adminPendingCount">3</div>
+            </div>
+            <p class="stat-subtext"><i data-lucide="clock" class="w-3.5 h-3.5 text-warning"></i> Items awaiting host review</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Total Room Budget</div>
+              <div class="stat-value stat-value-gold" id="adminBudgetVal">₹5,000.00</div>
+            </div>
+            <p class="stat-subtext"><i data-lucide="shield-alert" class="w-3.5 h-3.5 text-danger"></i> Strict ceiling mode</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Approved Spending</div>
+              <div class="stat-value text-white" id="adminSpentVal">₹3,426.00</div>
+            </div>
+            <p class="stat-subtext"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-success"></i> 68.5% utilized</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Active Members</div>
+              <div class="stat-value text-white" id="adminMembersCount">4 / 6</div>
+            </div>
+            <p class="stat-subtext"><i data-lucide="users" class="w-3.5 h-3.5 text-gold-gradient"></i> 1 pending join request</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Tabs Navigation -->
+      <div class="d-flex flex-wrap gap-2 mb-4 border-bottom border-subtle pb-3">
+        <button class="nav-pill-item active" id="tabApprovalsBtn" onclick="switchAdminTab('approvals')">
+          <i data-lucide="check-square" class="w-4 h-4"></i> Product Approvals <span class="badge bg-warning text-dark rounded-pill ms-1">3</span>
+        </button>
+        <button class="nav-pill-item" id="tabMembersBtn" onclick="switchAdminTab('members')">
+          <i data-lucide="users" class="w-4 h-4"></i> Members &amp; Permissions
+        </button>
+        <button class="nav-pill-item" id="tabBudgetBtn" onclick="switchAdminTab('budget')">
+          <i data-lucide="wallet" class="w-4 h-4"></i> Budget &amp; Mode Settings
+        </button>
+        <button class="nav-pill-item" id="tabLogsBtn" onclick="switchAdminTab('logs')">
+          <i data-lucide="history" class="w-4 h-4"></i> Audit &amp; Activity Log
+        </button>
+      </div>
+
+      <!-- 1. PRODUCT APPROVALS TAB -->
+      <section id="sectionApprovals" class="admin-tab-section">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <h4 class="fw-bold mb-1 text-white">Pending Product Approvals</h4>
+            <p class="text-muted small mb-0">Items added by room members awaiting your authorization before entering the shared cart.</p>
+          </div>
+          <button class="btn-gold-outline btn-sm py-1 px-3" onclick="approveAllPending()">
+            <i data-lucide="check-check" class="w-4 h-4"></i> Approve All (3)
+          </button>
+        </div>
+
+        <div class="row g-3" id="pendingApprovalCards">
+          <!-- Item 1 -->
+          <div class="col-md-6 col-lg-4" id="approvalCard-item-5">
+            <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex gap-3 align-items-center mb-2">
+                  <img src="assets/images/catalog/prod-groc-5.jpg" alt="Cold Pressed Extra Virgin Olive Oil" class="rounded-3" style="width: 60px; height: 60px; object-fit: cover;">
+                  <div>
+                    <span class="cartora-badge badge-pending mb-1">Awaiting Approval</span>
+                    <h6 class="fw-bold mb-0 text-white">Cold Pressed Extra Virgin Olive Oil (1L)</h6>
+                    <span class="text-gold-gradient fw-bold">₹1,249.00</span>
+                  </div>
+                </div>
+                <div class="small text-muted mb-2">
+                  <span>Added by: <strong>Marcus Vance</strong></span> • <span class="text-secondary">Pantry essentials</span>
+                </div>
+                <p class="small text-secondary mb-3 fst-italic">"Needed for weekend pasta cooking."</p>
+              </div>
+              <div class="d-flex gap-2 pt-2 border-top border-subtle">
+                <button class="btn-gold-luxury btn-sm flex-fill" onclick="resolveApproval('item-5', true, 'Cold Pressed Olive Oil')">
+                  <i data-lucide="check" class="w-4 h-4"></i> Approve
+                </button>
+                <button class="btn-gold-outline btn-sm flex-fill text-danger border-danger" onclick="resolveApproval('item-5', false, 'Cold Pressed Olive Oil')">
+                  <i data-lucide="x" class="w-4 h-4"></i> Reject
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="col-md-6 col-lg-4" id="approvalCard-item-6">
+            <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex gap-3 align-items-center mb-2">
+                  <img src="assets/images/catalog/prod-groc-6.jpg" alt="Artisanal Honey & Almond Granola" class="rounded-3" style="width: 60px; height: 60px; object-fit: cover;">
+                  <div>
+                    <span class="cartora-badge badge-pending mb-1">Awaiting Approval</span>
+                    <h6 class="fw-bold mb-0 text-white">Honey &amp; Almond Granola (500g)</h6>
+                    <span class="text-gold-gradient fw-bold">₹549.00</span>
+                  </div>
+                </div>
+                <div class="small text-muted mb-2">
+                  <span>Added by: <strong>Sarah Lin</strong></span> • <span class="text-secondary">Breakfast</span>
+                </div>
+                <p class="small text-secondary mb-3 fst-italic">"Shared breakfast cereal restock."</p>
+              </div>
+              <div class="d-flex gap-2 pt-2 border-top border-subtle">
+                <button class="btn-gold-luxury btn-sm flex-fill" onclick="resolveApproval('item-6', true, 'Honey & Almond Granola')">
+                  <i data-lucide="check" class="w-4 h-4"></i> Approve
+                </button>
+                <button class="btn-gold-outline btn-sm flex-fill text-danger border-danger" onclick="resolveApproval('item-6', false, 'Honey & Almond Granola')">
+                  <i data-lucide="x" class="w-4 h-4"></i> Reject
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="col-md-6 col-lg-4" id="approvalCard-item-7">
+            <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex gap-3 align-items-center mb-2">
+                  <img src="assets/images/catalog/prod-daily-2.jpg" alt="Eco Bamboo Kitchen Towels" class="rounded-3" style="width: 60px; height: 60px; object-fit: cover;">
+                  <div>
+                    <span class="cartora-badge badge-pending mb-1">Awaiting Approval</span>
+                    <h6 class="fw-bold mb-0 text-white">Bamboo Paper Towels (4-Pack)</h6>
+                    <span class="text-gold-gradient fw-bold">₹399.00</span>
+                  </div>
+                </div>
+                <div class="small text-muted mb-2">
+                  <span>Added by: <strong>Elena Rostova</strong></span> • <span class="text-secondary">Cleaning</span>
+                </div>
+                <p class="small text-secondary mb-3 fst-italic">"Kitchen roll is completely out."</p>
+              </div>
+              <div class="d-flex gap-2 pt-2 border-top border-subtle">
+                <button class="btn-gold-luxury btn-sm flex-fill" onclick="resolveApproval('item-7', true, 'Bamboo Towels')">
+                  <i data-lucide="check" class="w-4 h-4"></i> Approve
+                </button>
+                <button class="btn-gold-outline btn-sm flex-fill text-danger border-danger" onclick="resolveApproval('item-7', false, 'Bamboo Towels')">
+                  <i data-lucide="x" class="w-4 h-4"></i> Reject
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MEMBERS & PERMISSIONS TAB -->
+      <section id="sectionMembers" class="admin-tab-section d-none">
+        <!-- Pending Join Requests Queue -->
+        <div class="glass-panel-luxury p-4 rounded-4 mb-4 border border-warning">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="d-flex align-items-center gap-2">
+              <i data-lucide="user-plus" class="w-5 h-5 text-warning"></i>
+              <h5 class="fw-bold mb-0 text-white">Pending Room Join Requests (1)</h5>
+            </div>
+            <span class="cartora-badge badge-approval">Action Needed</span>
+          </div>
+          <div class="table-responsive">
+            <table class="table-luxury">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Email</th>
+                  <th>Requested On</th>
+                  <th>Notes</th>
+                  <th class="text-end">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="joinRequestRow-1">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="avatar avatar-sm bg-primary text-white">JD</div>
+                      <strong>Jordan Diaz</strong>
+                    </div>
+                  </td>
+                  <td>jordan.diaz@example.com</td>
+                  <td>Today, 2:15 PM</td>
+                  <td>"Hi Alex! Moving into Room 4B next month."</td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-success py-1 px-2" onclick="resolveJoinRequest(1, true)">Approve</button>
+                    <button class="btn btn-sm btn-outline-danger py-1 px-2" onclick="resolveJoinRequest(1, false)">Reject</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Active Room Member Roster -->
+        <div class="table-luxury-wrapper">
+          <div class="p-3 border-bottom border-subtle d-flex justify-content-between align-items-center">
+            <h5 class="fw-bold mb-0 text-white">Active Room Members (4)</h5>
+            <button class="btn-gold-outline btn-sm" onclick="showInviteModal()"><i data-lucide="share-2" class="w-4 h-4"></i> Invite Link &amp; QR</button>
+          </div>
+          <div class="table-responsive">
+            <table class="table-luxury">
+              <thead>
+                <tr>
+                  <th>Member</th>
+                  <th>Current Role</th>
+                  <th>Items Added</th>
+                  <th>Spending</th>
+                  <th>Permissions</th>
+                  <th class="text-end">Controls</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+                      <div>
+                        <strong>Alex Rivera</strong> <span class="badge bg-warning text-dark">You</span>
+                        <div class="small text-muted">alex.rivera@cartora.demo</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="cartora-badge badge-gold">Host Admin</span></td>
+                  <td>4 items</td>
+                  <td>₹1,450.00</td>
+                  <td><small class="text-success">Full System Access</small></td>
+                  <td class="text-end"><span class="text-muted small">Cannot Remove Host</span></td>
+                </tr>
+                <tr id="memberRow-sarah">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="avatar avatar-sm bg-secondary text-white">SL</div>
+                      <div>
+                        <strong>Sarah Lin</strong>
+                        <div class="small text-muted">sarah.lin@example.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="cartora-badge badge-gold">Co-Admin</span></td>
+                  <td>3 items</td>
+                  <td>₹890.00</td>
+                  <td><small class="text-secondary">Can Approve Items</small></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-secondary py-1 px-2 me-1" onclick="changeRole('sarah', 'member')">Demote to Member</button>
+                    <button class="btn btn-sm btn-outline-danger py-1 px-2" onclick="removeMember('sarah', 'Sarah Lin')">Remove</button>
+                  </td>
+                </tr>
+                <tr id="memberRow-marcus">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="avatar avatar-sm bg-secondary text-white">MV</div>
+                      <div>
+                        <strong>Marcus Vance</strong>
+                        <div class="small text-muted">marcus.v@example.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="cartora-badge badge-open">Member</span></td>
+                  <td>2 items</td>
+                  <td>₹625.00</td>
+                  <td><small class="text-secondary">Add / Edit Own</small></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-secondary py-1 px-2 me-1" onclick="changeRole('marcus', 'admin')">Promote Co-Admin</button>
+                    <button class="btn btn-sm btn-outline-danger py-1 px-2" onclick="removeMember('marcus', 'Marcus Vance')">Remove</button>
+                  </td>
+                </tr>
+                <tr id="memberRow-elena">
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="avatar avatar-sm bg-secondary text-white">ER</div>
+                      <div>
+                        <strong>Elena Rostova</strong>
+                        <div class="small text-muted">elena.r@example.com</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="cartora-badge badge-open">Member</span></td>
+                  <td>1 item</td>
+                  <td>₹461.00</td>
+                  <td><small class="text-secondary">Add / Edit Own</small></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-secondary py-1 px-2 me-1" onclick="changeRole('elena', 'admin')">Promote Co-Admin</button>
+                    <button class="btn btn-sm btn-outline-danger py-1 px-2" onclick="removeMember('elena', 'Elena Rostova')">Remove</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. BUDGET & MODE SETTINGS TAB -->
+      <section id="sectionBudget" class="admin-tab-section d-none">
+        <div class="glass-panel-luxury p-4 rounded-4 illuminated-border">
+          <h5 class="fw-bold text-white mb-3">Room Policy &amp; Budget Controls</h5>
+
+          <form id="adminSettingsForm" onsubmit="saveAdminSettings(event)">
+            <div class="row g-4 mb-4">
+              <!-- Mode Selection -->
+              <div class="col-md-6">
+                <label class="form-label-luxury">Cart Operation Mode</label>
+                <div class="d-flex flex-column gap-2">
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="adminSettingsRoomMode" value="approval" checked style="accent-color: var(--gold-primary);">
+                    <div>
+                      <strong class="text-white d-block">Approval Mode (Recommended)</strong>
+                      <small class="text-muted">Host or Co-Admin must authorize every added item before checkout.</small>
+                    </div>
+                  </label>
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="adminSettingsRoomMode" value="open" style="accent-color: var(--gold-primary);">
+                    <div>
+                      <strong class="text-white d-block">Open Mode</strong>
+                      <small class="text-muted">Any member can add items directly into the approved cart without review.</small>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Budget Mode Selection -->
+              <div class="col-md-6">
+                <label class="form-label-luxury">Budget Enforcement Strategy</label>
+                <div class="d-flex flex-column gap-2">
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="adminSettingsBudgetMode" value="strict" checked style="accent-color: var(--gold-primary);">
+                    <div>
+                      <strong class="text-white d-block">Strict Budget Ceiling</strong>
+                      <small class="text-muted">Blocks item additions that would push approved total above limit.</small>
+                    </div>
+                  </label>
+                  <label class="p-3 rounded-3 border d-flex align-items-center gap-3 cursor-pointer" style="background: var(--bg-surface-elevated); border-color: var(--border-color);">
+                    <input type="radio" name="adminSettingsBudgetMode" value="flexible" style="accent-color: var(--gold-primary);">
+                    <div>
+                      <strong class="text-white d-block">Flexible Budget Warning</strong>
+                      <small class="text-muted">Allows exceeding the limit with prominent visual warning toasts.</small>
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-4">
+              <div class="col-md-4">
+                <label for="adminInputBudget" class="form-label-luxury">Total Room Budget (INR ₹)</label>
+                <input type="number" class="form-control-luxury" id="adminInputBudget" value="5000" min="100" step="100">
+              </div>
+              <div class="col-md-4">
+                <label for="adminInputMemberBudget" class="form-label-luxury">Per-Member Spending Cap (INR ₹)</label>
+                <input type="number" class="form-control-luxury" id="adminInputMemberBudget" value="1500" min="50" step="50">
+              </div>
+              <div class="col-md-4">
+                <label for="adminInputThreshold" class="form-label-luxury">Free Delivery Threshold (INR ₹)</label>
+                <input type="number" class="form-control-luxury" id="adminInputThreshold" value="500" min="0" step="50">
+              </div>
+            </div>
+
+            <!-- Notifications Preferences -->
+            <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+              <h6 class="fw-bold text-white mb-2">Automated Host Alerts</h6>
+              <div class="d-flex flex-wrap gap-4">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="alert80" checked style="accent-color: var(--gold-primary);">
+                  <span class="small text-secondary">Notify when 80% budget is consumed</span>
+                </label>
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="alert100" checked style="accent-color: var(--gold-primary);">
+                  <span class="small text-secondary">Notify when 100% budget ceiling is reached</span>
+                </label>
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="alertJoin" checked style="accent-color: var(--gold-primary);">
+                  <span class="small text-secondary">Notify on new member join request</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-gold-luxury py-2 px-4">
+              <i data-lucide="save" class="w-4 h-4"></i> Save Policy Settings
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 4. AUDIT & ACTIVITY LOGS TAB -->
+      <section id="sectionLogs" class="admin-tab-section d-none">
+        <div class="glass-panel-luxury p-4 rounded-4 illuminated-border">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 class="fw-bold text-white mb-0">Room Audit Trail</h5>
+            <span class="text-muted small">Real-time log of administrative actions</span>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table-luxury">
+              <thead>
+                <tr>
+                  <th>Timestamp</th>
+                  <th>Action</th>
+                  <th>Actor</th>
+                  <th>Details</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="adminAuditLogBody">
+                <tr>
+                  <td class="text-muted small">Today, 3:45 PM</td>
+                  <td><strong>Item Added</strong></td>
+                  <td>Marcus Vance</td>
+                  <td>Added Cold Pressed Extra Virgin Olive Oil (₹1,249.00)</td>
+                  <td><span class="cartora-badge badge-pending">Pending</span></td>
+                </tr>
+                <tr>
+                  <td class="text-muted small">Today, 2:15 PM</td>
+                  <td><strong>Join Request</strong></td>
+                  <td>Jordan Diaz</td>
+                  <td>Requested access to CART-4092</td>
+                  <td><span class="cartora-badge badge-pending">Pending</span></td>
+                </tr>
+                <tr>
+                  <td class="text-muted small">Today, 11:30 AM</td>
+                  <td><strong>Budget Alert</strong></td>
+                  <td>System Engine</td>
+                  <td>Approved spending crossed 60% of ₹5,000 ceiling</td>
+                  <td><span class="cartora-badge badge-gold">Notified</span></td>
+                </tr>
+                <tr>
+                  <td class="text-muted small">Yesterday</td>
+                  <td><strong>Role Promoted</strong></td>
+                  <td>Alex Rivera</td>
+                  <td>Promoted Sarah Lin to Co-Admin</td>
+                  <td><span class="cartora-badge badge-approved">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item active" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/repository.js"></script>
+  <script src="js/permissions.js"></script>
+  <script src="js/room-service.js"></script>
+  <script src="js/invitation-service.js"></script>
+  <script src="js/membership-service.js"></script>
+  <script src="js/realtime-service.js"></script>
+  <script src="js/cart-service.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/cartora-ui.js"></script>
+
+  <script>
+    // Backward-compatible bridges for HTML inline onclick handlers
+    function resolveApproval(itemId, isApproved, itemName) {
+      if (window.CartoraAdmin) {
+        if (isApproved) window.CartoraAdmin.approveItem(itemId, itemName);
+        else window.openRejectModal(itemId, false);
+      }
+    }
+
+    function resolveJoinRequest(requestId, isAccepted) {
+      if (window.CartoraAdmin) {
+        window.CartoraAdmin.resolveJoin(requestId, isAccepted);
+      }
+    }
+
+    function changeRole(userId, newRole) {
+      if (window.CartoraAdmin) {
+        const action = (newRole === 'admin' || newRole === 'co-admin') ? 'promote_co_admin' : 'demote_member';
+        window.CartoraAdmin.changeRole(userId, action, userId);
+      }
+    }
+
+    function removeMember(userId, name) {
+      if (window.CartoraAdmin) {
+        window.CartoraAdmin.removeMember(userId, name);
+      }
+    }
+
+    function showInviteModal() {
+      if (window.CartoraInvitationService && typeof window.CartoraInvitationService.openModal === 'function') {
+        const code = new URLSearchParams(window.location.search).get('code') || 'CART-4092';
+        window.CartoraInvitationService.openModal(code);
+      } else {
+        alert('Room Invitation: Share room code with your roommates.');
+      }
+    }
+  </script>
+</body>
+</html>

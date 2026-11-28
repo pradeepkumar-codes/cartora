@@ -1,0 +1,238 @@
+/* ==========================================================================
+   CARTORA DESIGN SYSTEM — RESPONSIVE STYLES
+   Breakpoints: 360px, 390px, 768px, 1024px, 1440px, 1920px
+   ========================================================================== */
+
+/* 1920px (Ultra-wide Displays) */
+@media (min-width: 1920px) {
+  .dashboard-content,
+  .room-tab-content-area,
+  .workspace-header {
+    max-width: 1800px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cart-items-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 1440px (Standard Desktop) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .rooms-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cart-items-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 1024px (Laptops & Small Desktops) */
+@media (max-width: 1024px) {
+  .workspace-metrics-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .metric-panel:last-child {
+    grid-column: span 2;
+  }
+
+  .cartora-sidebar {
+    width: var(--sidebar-collapsed-width);
+  }
+
+  .cartora-sidebar .sidebar-header .brand-text,
+  .cartora-sidebar .nav-text,
+  .cartora-sidebar .sidebar-section-title,
+  .cartora-sidebar .sidebar-badge {
+    display: none !important;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 768px (Tablets & Large Phones) */
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .cartora-sidebar {
+    position: fixed;
+    top: 0;
+    left: -280px;
+    height: 100vh;
+    width: 270px !important;
+    box-shadow: var(--shadow-xl);
+    transition: left var(--transition-normal);
+  }
+
+  .cartora-sidebar.mobile-open {
+    left: 0;
+  }
+
+  .cartora-sidebar .sidebar-header .brand-text,
+  .cartora-sidebar .nav-text,
+  .cartora-sidebar .sidebar-section-title,
+  .cartora-sidebar .sidebar-badge {
+    display: block !important;
+  }
+
+  /* Backdrop for Mobile Sidebar */
+  .sidebar-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: var(--modal-backdrop);
+    backdrop-filter: blur(2px);
+    z-index: 995;
+    display: none;
+  }
+
+  .sidebar-backdrop.active {
+    display: block;
+  }
+
+  .cartora-topbar {
+    padding: 0 var(--space-4);
+  }
+
+  .topbar-search-box {
+    display: none; /* Collapsed search on tablets */
+  }
+
+  .workspace-header {
+    padding: var(--space-4);
+  }
+
+  .workspace-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .workspace-metrics-bar {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .metric-panel:last-child {
+    grid-column: span 1;
+  }
+
+  .dashboard-content,
+  .room-tab-content-area {
+    padding: var(--space-4);
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mode-card-selector {
+    grid-template-columns: 1fr;
+  }
+
+  .notification-panel {
+    width: calc(100vw - 32px);
+    right: -60px;
+  }
+}
+
+/* 390px (Standard Modern Mobile) */
+@media (max-width: 480px) {
+  html {
+    font-size: 15px;
+  }
+
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.4rem; }
+  h3 { font-size: 1.2rem; }
+
+  .cartora-topbar {
+    padding: 0 var(--space-3);
+  }
+
+  .btn-cartora {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rooms-grid,
+  .cart-items-grid,
+  .members-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cart-filter-group {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .cartora-modal-header,
+  .cartora-modal-body,
+  .cartora-modal-footer {
+    padding: var(--space-4);
+  }
+
+  .notification-panel {
+    width: calc(100vw - 24px);
+    right: -80px;
+  }
+
+  .cartora-toast-container {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: 100%;
+  }
+}
+
+/* 360px (Compact Mobile Screen) */
+@media (max-width: 360px) {
+  .room-title-heading {
+    font-size: 1.3rem;
+  }
+
+  .room-code-badge {
+    font-size: 0.75rem;
+  }
+
+  .workspace-header,
+  .dashboard-content,
+  .room-tab-content-area {
+    padding: var(--space-3);
+  }
+
+  .topbar-right {
+    gap: var(--space-2);
+  }
+
+  .notification-panel {
+    width: calc(100vw - 16px);
+    right: -95px;
+  }
+
+  .btn-cartora-lg {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
+  }
+}
