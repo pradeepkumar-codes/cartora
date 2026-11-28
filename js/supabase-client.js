@@ -149,6 +149,19 @@
   });
 
   window.CartoraSupabase = {
+  getClient: () => client,
+  getStatus: () => ({ ...connectionState }),
+  testConnection: testConnection,
+  reconnect: initClient,
+  /**
+   * Returns the current mode: 'supabase' if configured, otherwise 'demo'.
+   */
+  getMode: () => connectionState.isConfigured ? 'supabase' : 'demo',
+  /**
+   * Returns true if Supabase is configured (credentials present).
+   */
+  isConfigured: () => connectionState.isConfigured
+};
     getClient: () => client,
     getStatus: () => ({ ...connectionState }),
     testConnection: testConnection,

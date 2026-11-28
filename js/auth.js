@@ -146,6 +146,15 @@
      * Check if currently in Demo Mode
      */
     isDemoMode() {
+      const hostname = window.location.hostname;
+      // Disable Demo Mode on production deployment (Vercel domain)
+      if (hostname && hostname.includes('vercel.app')) {
+        return false;
+      }
+      if (!window.CartoraSupabase) return true;
+      return window.CartoraSupabase.getMode() === 'demo' || !window.CartoraSupabase.isConfigured();
+    }
+
       if (!window.CartoraSupabase) return true;
       return window.CartoraSupabase.getMode() === 'demo' || !window.CartoraSupabase.isConfigured();
     }
