@@ -1,5 +1,5 @@
 /**
- * Cartora â€” Authentication Service Module
+ * Cartora Ã¢â‚¬â€ Authentication Service Module
  * Phase 2: Authentication & Database Foundation
  * 
  * Handles real Supabase authentication:
@@ -144,11 +144,7 @@
     }
 
     isDemoMode() {
-      const hostname = window.location?.hostname;
-      // Disable Demo Mode on production deployment (Vercel domain)
-      if (hostname && hostname.includes('vercel.app')) {
-        return false;
-      }
+      // Allow local demo mode on hosted website.
       if (!window.CartoraSupabase) return true;
       return window.CartoraSupabase.getMode() === 'demo' || !window.CartoraSupabase.isConfigured();
     }
@@ -220,12 +216,12 @@
           created_at: demoUser.created_at
         };
 
-        // Persist demo user keyed by email for future logins (tabâ€‘specific via localStorage)
+        // Persist demo user keyed by email for future logins (tabÃ¢â‚¬â€˜specific via localStorage)
         try {
           localStorage.setItem('cartora_demo_user_' + email.trim(), JSON.stringify(demoUser));
         } catch (e) { console.warn('[CartoraAuth] Demo user persistence failed:', e); }
 
-        // Remember which email is active in this tab (sessionStorage for tabâ€‘specific session)
+        // Remember which email is active in this tab (sessionStorage for tabÃ¢â‚¬â€˜specific session)
         sessionStorage.removeItem('cartora_demo_guest');
         sessionStorage.setItem('cartora_demo_current_email', email.trim());
         localStorage.setItem('cartora_demo_logged_in', 'true');
@@ -297,14 +293,14 @@
             is_guest: false,
             created_at: demoUser.created_at
           };
-          // Save tabâ€‘specific session info
+          // Save tabÃ¢â‚¬â€˜specific session info
           sessionStorage.removeItem('cartora_demo_guest');
         sessionStorage.setItem('cartora_demo_current_email', email.trim());
           localStorage.setItem('cartora_demo_logged_in', 'true');
           this._notifyListeners('SIGNED_IN');
           return { success: true, user: demoUser, isDemo: true };
         } else {
-          // No stored user â€“ fall back to creating a new demo user (signUp behavior)
+          // No stored user Ã¢â‚¬â€œ fall back to creating a new demo user (signUp behavior)
           return this.signUp({ email, password: '', fullName: email.split('@')[0] });
         }
       }
