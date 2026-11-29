@@ -397,6 +397,22 @@ const Storage = {
 
     // Cross-tab synchronization
     window.addEventListener('storage', (event) => {
+      if (event.storageArea === localStorage) {
+        if (event.key === STORAGE_KEYS.ITEMS) {
+          window.dispatchEvent(new CustomEvent('cartora:items-updated'));
+        }
+
+        if (event.key === STORAGE_KEYS.ROOMS) {
+          window.dispatchEvent(new CustomEvent('cartora:rooms-updated'));
+        }
+
+        if (event.key && (
+          event.key.startsWith('cartora_demo_members_') ||
+          event.key.startsWith('cartora_demo_pending_members_')
+        )) {
+          window.dispatchEvent(new CustomEvent('cartora:items-updated'));
+        }
+      }
       window.dispatchEvent(new CustomEvent('cartora:storage-synced', {
         detail: { key: event.key, newValue: event.newValue }
       }));
