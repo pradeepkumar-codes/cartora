@@ -45,9 +45,9 @@
       // Demo fallback
       return {
         id: user.id,
-        full_name: user.user_metadata?.full_name || 'Alex Rivera',
-        email: user.email || 'alex.rivera@cartora.demo',
-        avatar_initials: user.user_metadata?.avatar_initials || 'AR',
+        full_name: user.user_metadata?.full_name || 'User',
+        email: user.email || '',
+        avatar_initials: user.user_metadata?.avatar_initials || 'US',
         preferred_currency: user.user_metadata?.preferred_currency || 'INR',
         theme_preference: user.user_metadata?.theme_preference || 'light',
         notification_preferences: {
@@ -159,27 +159,27 @@
      */
     syncUI() {
       const user = window.CartoraAuth ? window.CartoraAuth.getUser() : null;
-      const profile = this.currentProfile || (user ? {
-        full_name: user.user_metadata?.full_name || 'Alex Rivera',
-        email: user.email || 'alex.rivera@cartora.demo',
-        avatar_initials: user.user_metadata?.avatar_initials || 'AR'
+      const profile = (user && this.currentProfile?.id === user.id ? this.currentProfile : null) || (user ? {
+        full_name: user.user_metadata?.full_name || 'User',
+        email: user.email || '',
+        avatar_initials: user.user_metadata?.avatar_initials || 'US'
       } : null);
 
       if (!profile) return;
 
       // Update avatars
-      document.querySelectorAll('.user-avatar-initials, .user-avatar').forEach(el => {
-        el.textContent = profile.avatar_initials || 'AR';
+      document.querySelectorAll('.user-avatar-initials, .user-avatar, .nav-user-avatar').forEach(el => {
+        el.textContent = profile.avatar_initials || 'US';
       });
 
       // Update user names
       document.querySelectorAll('.user-display-name, .nav-user-name').forEach(el => {
-        el.textContent = profile.full_name || 'Alex Rivera';
+        el.textContent = profile.full_name || 'User';
       });
 
       // Update user emails
       document.querySelectorAll('.user-display-email, .nav-user-email').forEach(el => {
-        el.textContent = profile.email || 'alex.rivera@cartora.demo';
+        el.textContent = profile.email || '';
       });
     }
 
@@ -326,8 +326,8 @@
       const isDemo = window.CartoraAuth ? window.CartoraAuth.isDemoMode() : true;
 
       // Populate fields
-      modalEl.querySelector('#profileModalAvatarInitials').textContent = profile.avatar_initials || 'AR';
-      modalEl.querySelector('#profileUserId').value = profile.id || user?.id || 'demo-user-alex-rivera';
+      modalEl.querySelector('#profileModalAvatarInitials').textContent = profile.avatar_initials || 'US';
+      modalEl.querySelector('#profileUserId').value = profile.id || user?.id || '';
       modalEl.querySelector('#profileFullName').value = profile.full_name || '';
       modalEl.querySelector('#profileEmail').value = profile.email || '';
       modalEl.querySelector('#profileCurrency').value = profile.preferred_currency || (window.getPreferredCurrency ? window.getPreferredCurrency() : 'INR');
@@ -429,6 +429,11 @@
   }
 
   window.CartoraProfile = new CartoraProfileService();
+
+  window.addEventListener('cartora:auth-changed', () => {
+    window.CartoraProfile.currentProfile = null;
+    window.CartoraProfile.syncUI();
+  });
 
   // Attach auto-sync on load
   document.addEventListener('DOMContentLoaded', () => {

@@ -163,9 +163,21 @@
               <input type="checkbox" id="rememberMe" checked style="accent-color: var(--gold-primary);">
               <span class="small text-secondary">Remember session</span>
             </label>
-            <button type="button" id="btnFillDemoCreds" class="btn btn-link p-0 text-decoration-none small text-gold-gradient fw-semibold">
-              âš¡ Fill Demo Credentials
-            </button>
+            <div id="recommendedDemoAccounts" class="d-flex flex-column gap-2">
+  <span class="small text-secondary">Recommended Demo Accounts</span>
+
+  <button type="button" id="btnFillDemoCreds"
+    class="btn btn-outline-secondary btn-sm text-start">
+    <strong class="text-gold-gradient">AR - Alex Rivera</strong>
+    <span class="d-block small">Demo Account 01</span>
+  </button>
+
+  <button type="button" id="btnFillSarahDemo"
+    class="btn btn-outline-secondary btn-sm text-start">
+    <strong class="text-gold-gradient">SW - Sarah Wilson</strong>
+    <span class="d-block small">Demo Account 02</span>
+  </button>
+</div>
           </div>
 
           <div class="d-grid gap-2 mb-3">
@@ -280,6 +292,21 @@
           emailInput.value = 'alex.rivera@cartora.demo';
           passInput.value = 'demo1234';
           Utils.showToast('Demo Credentials Filled', 'Alex Rivera demo credentials populated.', 'info');
+        });
+      }
+
+      const sarahDemoBtn = document.getElementById('btnFillSarahDemo');
+      const demoAccounts = document.getElementById('recommendedDemoAccounts');
+
+      if (demoAccounts && !window.CartoraAuth?.isDemoMode()) {
+        demoAccounts.classList.add('d-none');
+      }
+
+      if (sarahDemoBtn) {
+        sarahDemoBtn.addEventListener('click', () => {
+          emailInput.value = 'sarah.wilson@cartora.demo';
+          passInput.value = 'demo5678';
+          Utils.showToast('Demo Credentials Filled', 'Sarah Wilson demo credentials populated.', 'info');
         });
       }
 

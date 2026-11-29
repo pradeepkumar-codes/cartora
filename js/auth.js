@@ -301,7 +301,18 @@
           return { success: true, user: demoUser, isDemo: true };
         } else {
           // No stored user Ã¢â‚¬â€œ fall back to creating a new demo user (signUp behavior)
-          return this.signUp({ email, password: '', fullName: email.split('@')[0] });
+          const demoNames = {
+  'alex.rivera@cartora.demo': 'Alex Rivera',
+  'sarah.wilson@cartora.demo': 'Sarah Wilson'
+};
+
+const demoName = demoNames[email.trim().toLowerCase()] || email.split('@')[0];
+
+return this.signUp({
+  email,
+  password: '',
+  fullName: demoName
+});
         }
       }
 
