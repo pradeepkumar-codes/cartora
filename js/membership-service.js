@@ -11,7 +11,7 @@
      * Get members and pending join requests for a room
      */
     async getRoomMembers(roomCode) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.getRoomMembers(roomCode);
       }
 
@@ -39,7 +39,7 @@
     async joinRoom(roomCode, password = null) {
       if (!roomCode) throw new Error('Room code is required.');
 
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.joinRoom(roomCode, password);
       }
 
@@ -103,7 +103,7 @@
     async joinViaInvitation(inviteToken, password = null) {
       if (!inviteToken) throw new Error('Invitation token is required.');
 
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.joinViaInvitation(inviteToken, password);
       }
 
@@ -118,7 +118,7 @@
      * Approve or Decline a pending joining request
      */
     async respondToJoinRequest(roomCode, userId, approve) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.respondToJoinRequest(roomCode, userId, approve);
       }
 
@@ -146,7 +146,7 @@
      * Promote a member to Co-Admin (owner only)
      */
     async promoteCoAdmin(roomCode, userId) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.manageRoomMember(roomCode, userId, 'promote_co_admin');
       }
       return { success: true, message: 'Member promoted to Co-Admin.' };
@@ -160,7 +160,7 @@
      * Demote a Co-Admin to standard Member (owner only)
      */
     async demoteToMember(roomCode, userId) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.manageRoomMember(roomCode, userId, 'demote_member');
       }
       return { success: true, message: 'Co-Admin demoted to standard member.' };
@@ -170,7 +170,7 @@
      * Remove member from room (admin only)
      */
     async removeMember(roomCode, userId) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.manageRoomMember(roomCode, userId, 'remove_member');
       }
       if (window.StorageManager) {
@@ -196,7 +196,7 @@
      * Leave room (with owner transfer rule enforcement)
      */
     async leaveRoom(roomCode) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.manageRoomMember(roomCode, null, 'leave_room');
       }
       return { success: true, message: 'You have left the room.' };
@@ -206,7 +206,7 @@
      * Transfer Room Ownership (owner only)
      */
     async transferOwnership(roomCode, newOwnerId) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.transferRoomOwnership(roomCode, newOwnerId);
       }
       return { success: true, message: 'Room ownership transferred successfully.' };
