@@ -671,3 +671,58 @@ body {
   .product-card, .order-card, .room-selector { max-width: 100% !important; }
   .quantity-control, .delete-item-btn { min-width: 24px; }
 }
+
+/* Mobile Header Layout Fix */
+@media (max-width: 767px) {
+
+    .luxury-header > .container {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+        padding: 12px 16px !important;
+    }
+
+    .luxury-header .luxury-brand-logo {
+        display: inline-flex !important;
+        align-items: center !important;
+        flex-shrink: 0 !important;
+        width: auto !important;
+        gap: 8px !important;
+        white-space: nowrap !important;
+    }
+
+    .luxury-brand-logo svg {
+        width: 28px !important;
+        height: 28px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .luxury-brand-title {
+        white-space: nowrap !important;
+        word-break: normal !important;
+        overflow-wrap: normal !important;
+        font-size: 1.15rem !important;
+        flex-shrink: 0 !important;
+    }
+
+    .luxury-header-actions {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        gap: 6px !important;
+        min-width: 0 !important;
+    }
+
+    .luxury-header-icon-btn {
+        width: 32px !important;
+        height: 32px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .luxury-header .supabase-status-pill {
+        font-size: 10px !important;
+        white-space: nowrap !important;
+    }
+}
