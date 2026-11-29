@@ -1,0 +1,51 @@
+/* Cartora: page-specific responsive layout. Loaded after mobile-fix.css. */
+@media screen and (max-width: 767.98px) {
+  body.cartora-cart-page, body.cartora-orders-page { width:100%; min-width:0; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-luxury-wrapper { width:100%; min-width:0; padding-bottom:calc(7rem + env(safe-area-inset-bottom,0px)); }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-luxury-wrapper > .container { width:100%; max-width:100%; padding-inline:12px; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-header { width:100%; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-header > .container { width:100%; max-width:100%; flex-wrap:wrap !important; gap:8px !important; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-header > .container > div:first-child { min-width:0; flex-wrap:wrap; gap:6px !important; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-brand-title { font-size:clamp(.95rem,4vw,1.2rem); letter-spacing:.04em; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-brand-logo img { width:26px; height:26px; flex:none; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-header-actions { gap:6px !important; flex-shrink:0; }
+  :is(.cartora-cart-page,.cartora-orders-page) .luxury-header-icon-btn { width:36px !important; height:36px !important; flex:none; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-luxury { padding:16px !important; width:100%; overflow:visible; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-luxury::before { inset:0; width:100%; height:100%; border-radius:inherit; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-luxury > .d-flex > div { min-width:0; max-width:100%; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-title { font-size:clamp(1.25rem,5.5vw,1.65rem); white-space:normal !important; overflow-wrap:anywhere; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-desc { white-space:normal !important; overflow-wrap:anywhere; }
+  :is(.cartora-cart-page,.cartora-orders-page) .cartora-badge { white-space:normal !important; max-width:100%; overflow-wrap:anywhere; font-size:.72rem; padding:.3rem .55rem; }
+  :is(.cartora-cart-page,.cartora-orders-page) .cartora-badge svg { flex:none; }
+  :is(.cartora-cart-page,.cartora-orders-page) .page-banner-luxury .d-flex { flex-wrap:wrap; min-width:0; }
+  .cartora-cart-page .luxury-header > .container > div:first-child { display:contents !important; }
+  .cartora-cart-page .luxury-header .dropdown { display:block !important; order:3; width:100%; }
+  .cartora-cart-page #roomSelectorDropdown { width:100%; white-space:normal; justify-content:center; }
+  .cartora-cart-page .luxury-header .dropdown-menu { max-width:100%; min-width:0; }
+  .cartora-cart-page .luxury-header .dropdown-item { white-space:normal; overflow-wrap:anywhere; }
+  .cartora-cart-page .cart-item-card { width:100%; min-width:0; max-width:100%; overflow:visible; padding:12px !important; }
+  .cartora-cart-page .cart-item-card > .d-flex.align-items-start { display:grid !important; grid-template-columns:20px 56px minmax(0,1fr); gap:8px !important; }
+  .cartora-cart-page .cart-item-card > .d-flex.align-items-start > .form-check { padding-left:0; margin:0; }
+  .cartora-cart-page .cart-item-card > .d-flex.align-items-start > .form-check > input { float:none; margin:0; }
+  .cartora-cart-page .cart-item-card .cart-item-photo { width:56px !important; height:56px !important; object-fit:cover; }
+  .cartora-cart-page .cart-item-card .flex-grow-1 { min-width:0; width:100%; }
+  .cartora-cart-page .cart-item-card .flex-grow-1 > .d-flex > div { min-width:0; max-width:100%; }
+  .cartora-cart-page .cart-item-card h5, .cartora-cart-page .cart-item-card h6 { white-space:normal !important; overflow:visible !important; text-overflow:clip !important; overflow-wrap:anywhere; font-size:1rem; }
+  .cartora-cart-page .cart-item-card .small { overflow-wrap:anywhere; }
+  .cartora-cart-page .cart-item-card .text-end { text-align:left !important; }
+  .cartora-cart-page .cart-item-card .border-top > .d-flex:last-child { width:100%; flex-wrap:wrap; gap:8px !important; }
+  .cartora-cart-page .cart-item-card .qty-control-btn { width:30px !important; height:32px !important; }
+  .cartora-cart-page .cart-item-card :is(.btn-item-priority,.btn-item-type,.btn-item-remove) { min-width:32px; min-height:32px; }
+  .cartora-cart-page .cart-item-card .qty-number { width:30px !important; }
+  .cartora-cart-page .sticky-top { position:static !important; }
+  .cartora-orders-page .page-banner-luxury > .d-flex > div, .cartora-orders-page .session-card > .d-flex:first-child > div { width:100%; }
+  .cartora-orders-page .page-banner-luxury > .d-flex > .d-flex, .cartora-orders-page .session-card .ms-auto.d-flex { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; gap:8px !important; }
+  .cartora-orders-page :is(.page-banner-luxury,.session-card) :is(.btn-gold-luxury,.btn-gold-outline) { width:100%; min-width:0; white-space:normal !important; overflow-wrap:anywhere; padding:10px 8px !important; justify-content:center; font-size:.8rem; }
+  .cartora-orders-page .session-card { padding:14px !important; min-width:0; width:100%; overflow:visible; }
+  .cartora-orders-page .session-card .d-flex { flex-wrap:wrap; min-width:0; max-width:100%; }
+  .cartora-orders-page .session-card h4 { white-space:normal !important; overflow-wrap:anywhere; font-size:1.1rem; }
+  .cartora-orders-page .session-card .text-end { text-align:left !important; }
+  .cartora-orders-page .session-card .badge { white-space:normal; max-width:100%; }
+  .cartora-orders-page .session-card p { overflow-wrap:anywhere; }
+  .cartora-orders-page .form-select-luxury { max-width:100%; min-width:0; }
+}

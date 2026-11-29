@@ -1,5 +1,5 @@
 /**
- * Cartora — Authentication Service Module
+ * Cartora â€” Authentication Service Module
  * Phase 2: Authentication & Database Foundation
  * 
  * Handles real Supabase authentication:
@@ -73,7 +73,7 @@
             console.error('[CartoraAuth] Session restoration failed:', err);
           }
         }
-      } else {
+      } else if (this.isDemoMode()) {
         // In Demo Mode: check if user is in demo mode session
         this._initDemoSession();
       }
@@ -83,23 +83,17 @@
     }
 
     _initDemoSession() {
-      const isDemoLoggedIn = localStorage.getItem('cartora_demo_logged_in') !== 'false';
-      if (isDemoLoggedIn) {
-        this.currentUser = DEMO_USER;
-        this.currentProfile = {
-          id: DEMO_USER.id,
-          full_name: DEMO_USER.user_metadata.full_name,
-          email: DEMO_USER.email,
-          avatar_initials: DEMO_USER.user_metadata.avatar_initials,
-          preferred_currency: DEMO_USER.user_metadata.preferred_currency,
-          theme_preference: DEMO_USER.user_metadata.theme_preference,
-          is_guest: false,
-          created_at: DEMO_USER.created_at
-        };
-      } else {
-        this.currentUser = null;
-        this.currentProfile = null;
-      }
+      this.currentSession = null;
+      this.currentUser = null;
+      this.currentProfile = null;
+      try {
+        const email = sessionStorage.getItem('cartora_demo_current_email');
+        const raw = email && localStorage.getItem('cartora_demo_user_' + email);
+        const user = raw ? JSON.parse(raw) : JSON.parse(sessionStorage.getItem('cartora_demo_guest') || 'null');
+        if (!user || !user.id) return;
+        this.currentUser = user;
+        this.currentProfile = { id: user.id, email: user.email, ...user.user_metadata, is_guest: !!user.is_guest, created_at: user.created_at };
+      } catch (err) { console.warn('[CartoraAuth] Demo session restoration failed:', err); }
     }
 
     /**
@@ -145,8 +139,12 @@
     /**
      * Check if currently in Demo Mode
      */
+    getMode() {
+      return this.isDemoMode() ? 'demo' : 'supabase';
+    }
+
     isDemoMode() {
-      const hostname = window.location.hostname;
+      const hostname = window.location?.hostname;
       // Disable Demo Mode on production deployment (Vercel domain)
       if (hostname && hostname.includes('vercel.app')) {
         return false;
@@ -155,9 +153,6 @@
       return window.CartoraSupabase.getMode() === 'demo' || !window.CartoraSupabase.isConfigured();
     }
 
-      if (!window.CartoraSupabase) return true;
-      return window.CartoraSupabase.getMode() === 'demo' || !window.CartoraSupabase.isConfigured();
-    }
 
     /**
      * Check if a user is authenticated (either in Supabase or active in Demo)
@@ -195,13 +190,13 @@
      */
     async signUp({ email, password, fullName, preferredCurrency = 'INR', theme = 'light' }) {
       if (this.isDemoMode()) {
-        // Demo sign up simulation
+        // Demo sign up simulation with per-email persistence
         const initials = fullName
           ? fullName.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase()
           : 'US';
 
         const demoUser = {
-          id: 'demo-user-' + Date.now(),
+          id: 'demo-user-' + (window.crypto?.randomUUID?.() || Date.now() + '-' + Math.random().toString(36).slice(2)),
           email: email.trim(),
           user_metadata: {
             full_name: fullName.trim(),
@@ -225,6 +220,14 @@
           created_at: demoUser.created_at
         };
 
+        // Persist demo user keyed by email for future logins (tabâ€‘specific via localStorage)
+        try {
+          localStorage.setItem('cartora_demo_user_' + email.trim(), JSON.stringify(demoUser));
+        } catch (e) { console.warn('[CartoraAuth] Demo user persistence failed:', e); }
+
+        // Remember which email is active in this tab (sessionStorage for tabâ€‘specific session)
+        sessionStorage.removeItem('cartora_demo_guest');
+        sessionStorage.setItem('cartora_demo_current_email', email.trim());
         localStorage.setItem('cartora_demo_logged_in', 'true');
         this._notifyListeners('SIGNED_IN');
         return { success: true, user: demoUser, session: null, message: 'Signed up in Demo Mode' };
@@ -278,10 +281,32 @@
      */
     async signIn({ email, password, remember = true }) {
       if (this.isDemoMode()) {
-        localStorage.setItem('cartora_demo_logged_in', 'true');
-        this._initDemoSession();
-        this._notifyListeners('SIGNED_IN');
-        return { success: true, user: this.currentUser, isDemo: true };
+        // Attempt to load persisted demo user for this email
+        const stored = localStorage.getItem('cartora_demo_user_' + email.trim());
+        if (stored) {
+          const demoUser = JSON.parse(stored);
+          this.currentUser = demoUser;
+          // Optionally fetch profile (same as demoUser data)
+          this.currentProfile = {
+            id: demoUser.id,
+            full_name: demoUser.user_metadata.full_name,
+            email: demoUser.email,
+            avatar_initials: demoUser.user_metadata.avatar_initials,
+            preferred_currency: demoUser.user_metadata.preferred_currency,
+            theme_preference: demoUser.user_metadata.theme_preference,
+            is_guest: false,
+            created_at: demoUser.created_at
+          };
+          // Save tabâ€‘specific session info
+          sessionStorage.removeItem('cartora_demo_guest');
+        sessionStorage.setItem('cartora_demo_current_email', email.trim());
+          localStorage.setItem('cartora_demo_logged_in', 'true');
+          this._notifyListeners('SIGNED_IN');
+          return { success: true, user: demoUser, isDemo: true };
+        } else {
+          // No stored user â€“ fall back to creating a new demo user (signUp behavior)
+          return this.signUp({ email, password: '', fullName: email.split('@')[0] });
+        }
       }
 
       const client = window.CartoraSupabase.getClient();
@@ -337,7 +362,8 @@
           created_at: guestUser.created_at
         };
 
-        localStorage.setItem('cartora_demo_logged_in', 'true');
+        sessionStorage.removeItem('cartora_demo_current_email');
+        sessionStorage.setItem('cartora_demo_guest', JSON.stringify(guestUser));
         this._notifyListeners('SIGNED_IN');
         return { success: true, user: guestUser, isGuest: true };
       }
@@ -466,7 +492,9 @@
      */
     async signOut() {
       if (this.isDemoMode()) {
-        localStorage.removeItem('cartora_demo_logged_in');
+        sessionStorage.removeItem('cartora_demo_current_email');
+        sessionStorage.removeItem('cartora_demo_guest');
+        this.currentSession = null;
         this.currentUser = null;
         this.currentProfile = null;
         this._notifyListeners('SIGNED_OUT');
@@ -495,17 +523,6 @@
      * Call this at the start of protected pages (dashboard.html, room.html)
      */
     requireAuth(options = {}) {
-      const mode = window.CartoraSupabase ? window.CartoraSupabase.getMode() : 'demo';
-
-      // If user is in Demo Mode, ensure demo session exists
-      if (mode === 'demo') {
-        if (!this.currentUser) {
-          this._initDemoSession();
-        }
-        return true;
-      }
-
-      // If in Supabase mode, check for valid session
       if (!this.isAuthenticated()) {
         const currentUrl = encodeURIComponent(window.location.pathname + window.location.search);
         const redirectTarget = options.redirectTo || `login.html?redirect=${currentUrl}`;

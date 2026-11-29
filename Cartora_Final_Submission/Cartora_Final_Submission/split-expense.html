@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget & Expense Splitting — Cartora</title>
+  <meta name="description" content="Collaborative budget and expense splitting. Equal and custom splits, personal vs shared items, and automated settlement summaries.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Universal Luxury Header -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html" class="luxury-brand-logo text-decoration-none">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+          <span class="luxury-brand-title text-gold-gradient">CARTORA</span>
+        </a>
+        <div class="vr mx-2 d-none d-md-block opacity-25"></div>
+        <a href="cart.html" class="btn-gold-outline py-1 px-3 d-none d-sm-inline-flex" style="font-size: 0.85rem;">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Shared Cart
+        </a>
+      </div>
+
+      <div class="luxury-header-actions">
+        <!-- Theme Switcher -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme" onclick="window.CartoraUI.toggleTheme()">
+          <span class="theme-icon-container"><i data-lucide="sun" class="w-4 h-4 text-warning"></i></span>
+        </button>
+
+        <!-- Cart -->
+        <a href="cart.html" class="luxury-header-icon-btn" title="Shared Cart">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse luxury-cart-count">3</span>
+        </a>
+
+        <!-- Notifications -->
+        <a href="notifications.html" class="luxury-header-icon-btn" title="Notifications">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse">3</span>
+        </a>
+
+        <!-- Profile -->
+        <a href="profile.html" class="d-flex align-items-center text-decoration-none">
+          <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="page-luxury-wrapper">
+    <div class="container">
+
+      <!-- Banner -->
+      <div class="page-banner-luxury glass-panel-luxury illuminated-border">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div>
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="cartora-badge badge-gold"><i data-lucide="split" class="w-3.5 h-3.5"></i> Automated Expense Splitting</span>
+              <span class="cartora-badge badge-demo">Simulated Settlements</span>
+            </div>
+            <h1 class="page-banner-title">Room Expense Splitting &amp; Settlement</h1>
+            <p class="page-banner-desc">
+              Transparent, automated cost distribution for Apartment 4B Weekly Groceries (CART-4092). Zero calculator friction.
+            </p>
+          </div>
+          <div class="d-flex gap-2">
+            <button class="btn-gold-luxury py-2 px-3" onclick="exportSettlementSummary()">
+              <i data-lucide="download" class="w-4 h-4"></i> Export Summary
+            </button>
+            <a href="orders.html" class="btn-gold-outline py-2 px-3">
+              <i data-lucide="receipt" class="w-4 h-4"></i> View Receipt
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Metrics Row -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Total Room Budget</div>
+              <div class="stat-value stat-value-gold">₹5,000.00</div>
+            </div>
+            <p class="stat-subtext text-muted">Strict host ceiling</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Approved Spending</div>
+              <div class="stat-value text-white">₹3,426.00</div>
+            </div>
+            <p class="stat-subtext text-success"><i data-lucide="check" class="w-3.5 h-3.5"></i> 68.5% of total budget</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Remaining Balance</div>
+              <div class="stat-value text-success">₹1,574.00</div>
+            </div>
+            <p class="stat-subtext text-muted">Available room headroom</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card-luxury">
+            <div>
+              <div class="stat-label">Average Share / Member</div>
+              <div class="stat-value text-gold-gradient">₹856.50</div>
+            </div>
+            <p class="stat-subtext text-muted">Divided across 4 members</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Splitting Strategy Mode Switcher -->
+      <div class="glass-panel-luxury p-3 rounded-4 illuminated-border mb-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div class="d-flex align-items-center gap-2">
+          <i data-lucide="sliders" class="w-5 h-5 text-gold-gradient"></i>
+          <span class="fw-bold text-white">Calculation Strategy:</span>
+        </div>
+        <div class="nav-pills-luxury mb-0">
+          <button class="nav-pill-item active" id="btnModeEqual" onclick="switchSplitMode('equal')">
+            <i data-lucide="pie-chart" class="w-4 h-4"></i> Equal Split (25% each)
+          </button>
+          <button class="nav-pill-item" id="btnModePersonal" onclick="switchSplitMode('personal')">
+            <i data-lucide="user-check" class="w-4 h-4"></i> Shared vs Personal Items
+          </button>
+          <button class="nav-pill-item" id="btnModeCustom" onclick="switchSplitMode('custom')">
+            <i data-lucide="edit-3" class="w-4 h-4"></i> Custom Proportions
+          </button>
+        </div>
+      </div>
+
+      <!-- Members Breakdown Grid -->
+      <div class="row g-4 mb-5">
+        <!-- Alex Rivera -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+                  <div>
+                    <strong class="text-white d-block">Alex Rivera</strong>
+                    <span class="badge bg-warning text-dark" style="font-size: 0.65rem;">Host</span>
+                  </div>
+                </div>
+                <span class="badge bg-success rounded-pill text-uppercase" style="font-size: 0.68rem;">Net Creditor</span>
+              </div>
+              <div class="my-3 p-2 rounded-3 text-center" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+                <div class="small text-muted mb-1">Paid Upfront</div>
+                <div class="fs-4 fw-bold text-gold-gradient">₹1,450.00</div>
+                <div class="small text-muted mt-1">Calculated Share: <strong class="text-white">₹856.50</strong></div>
+              </div>
+            </div>
+            <div class="pt-2 border-top border-subtle d-flex justify-content-between align-items-center">
+              <span class="small text-success fw-bold">To Receive:</span>
+              <strong class="fs-6 text-success">+₹593.50</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sarah Lin -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="avatar avatar-sm bg-secondary text-white">SL</div>
+                  <div>
+                    <strong class="text-white d-block">Sarah Lin</strong>
+                    <span class="text-muted small">Co-Admin</span>
+                  </div>
+                </div>
+                <span class="badge bg-success rounded-pill text-uppercase" style="font-size: 0.68rem;">Net Creditor</span>
+              </div>
+              <div class="my-3 p-2 rounded-3 text-center" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+                <div class="small text-muted mb-1">Paid Upfront</div>
+                <div class="fs-4 fw-bold text-white">₹890.00</div>
+                <div class="small text-muted mt-1">Calculated Share: <strong class="text-white">₹856.50</strong></div>
+              </div>
+            </div>
+            <div class="pt-2 border-top border-subtle d-flex justify-content-between align-items-center">
+              <span class="small text-success fw-bold">To Receive:</span>
+              <strong class="fs-6 text-success">+₹33.50</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marcus Vance -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="avatar avatar-sm bg-secondary text-white">MV</div>
+                  <div>
+                    <strong class="text-white d-block">Marcus Vance</strong>
+                    <span class="text-muted small">Member</span>
+                  </div>
+                </div>
+                <span class="badge bg-danger rounded-pill text-uppercase" style="font-size: 0.68rem;">Owes Room</span>
+              </div>
+              <div class="my-3 p-2 rounded-3 text-center" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+                <div class="small text-muted mb-1">Paid Upfront</div>
+                <div class="fs-4 fw-bold text-white">₹625.00</div>
+                <div class="small text-muted mt-1">Calculated Share: <strong class="text-white">₹856.50</strong></div>
+              </div>
+            </div>
+            <div class="pt-2 border-top border-subtle d-flex justify-content-between align-items-center">
+              <span class="small text-danger fw-bold">To Pay:</span>
+              <strong class="fs-6 text-danger">-₹231.50</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elena Rostova -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-panel-luxury p-3 rounded-4 illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="avatar avatar-sm bg-secondary text-white">ER</div>
+                  <div>
+                    <strong class="text-white d-block">Elena Rostova</strong>
+                    <span class="text-muted small">Member</span>
+                  </div>
+                </div>
+                <span class="badge bg-danger rounded-pill text-uppercase" style="font-size: 0.68rem;">Owes Room</span>
+              </div>
+              <div class="my-3 p-2 rounded-3 text-center" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-color);">
+                <div class="small text-muted mb-1">Paid Upfront</div>
+                <div class="fs-4 fw-bold text-white">₹461.00</div>
+                <div class="small text-muted mt-1">Calculated Share: <strong class="text-white">₹856.50</strong></div>
+              </div>
+            </div>
+            <div class="pt-2 border-top border-subtle d-flex justify-content-between align-items-center">
+              <span class="small text-danger fw-bold">To Pay:</span>
+              <strong class="fs-6 text-danger">-₹395.50</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settlement Matrix ("Who Owes Whom") -->
+      <div class="glass-panel-luxury p-4 rounded-4 illuminated-border mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <h4 class="fw-bold text-white mb-1">Optimized Settlement Matrix</h4>
+            <p class="text-muted small mb-0">Minimum transaction path calculated to balance room accounts in 3 steps.</p>
+          </div>
+          <span class="cartora-badge badge-gold"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Math Balanced</span>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table-luxury">
+            <thead>
+              <tr>
+                <th>From (Debtor)</th>
+                <th>To (Creditor)</th>
+                <th>Transfer Amount</th>
+                <th>Method</th>
+                <th>Payment Status</th>
+                <th class="text-end">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Transfer 1 -->
+              <tr id="settleRow-1">
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs bg-secondary text-white">MV</div>
+                    <strong>Marcus Vance</strong>
+                  </div>
+                </td>
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs" style="background: var(--gold-gradient); color: #080808;">AR</div>
+                    <strong>Alex Rivera</strong>
+                  </div>
+                </td>
+                <td class="fw-bold text-gold-gradient fs-6">₹231.50</td>
+                <td><span class="badge bg-secondary text-light">UPI / GPay / PhonePe</span></td>
+                <td><span class="cartora-badge badge-pending" id="statusBadge-1">Unpaid</span></td>
+                <td class="text-end">
+                  <button type="button" class="btn btn-sm btn-outline-success py-1 px-3" onclick="togglePaid(1)">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i> Mark Paid
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Transfer 2 -->
+              <tr id="settleRow-2">
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs bg-secondary text-white">ER</div>
+                    <strong>Elena Rostova</strong>
+                  </div>
+                </td>
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs" style="background: var(--gold-gradient); color: #080808;">AR</div>
+                    <strong>Alex Rivera</strong>
+                  </div>
+                </td>
+                <td class="fw-bold text-gold-gradient fs-6">₹362.00</td>
+                <td><span class="badge bg-secondary text-light">UPI / Net Banking</span></td>
+                <td><span class="cartora-badge badge-approved" id="statusBadge-2">Settled (Demo)</span></td>
+                <td class="text-end">
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-1 px-3" disabled>
+                    <i data-lucide="check-check" class="w-3.5 h-3.5 text-success"></i> Confirmed
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Transfer 3 -->
+              <tr id="settleRow-3">
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs bg-secondary text-white">ER</div>
+                    <strong>Elena Rostova</strong>
+                  </div>
+                </td>
+                <td>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="avatar avatar-xs bg-secondary text-white">SL</div>
+                    <strong>Sarah Lin</strong>
+                  </div>
+                </td>
+                <td class="fw-bold text-gold-gradient fs-6">₹33.50</td>
+                <td><span class="badge bg-secondary text-light">Instant UPI Transfer</span></td>
+                <td><span class="cartora-badge badge-pending" id="statusBadge-3">Unpaid</span></td>
+                <td class="text-end">
+                  <button type="button" class="btn btn-sm btn-outline-success py-1 px-3" onclick="togglePaid(3)">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i> Mark Paid
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cartora-ui.js"></script>
+
+  <script>
+    function switchSplitMode(mode) {
+      document.querySelectorAll('#btnModeEqual, #btnModePersonal, #btnModeCustom').forEach(b => b.classList.remove('active'));
+      if (mode === 'equal') {
+        document.getElementById('btnModeEqual').classList.add('active');
+        window.CartoraUI.showToast('Mode: Equal Split', 'Every active roommate covers 25% of the total cart.', 'info');
+      } else if (mode === 'personal') {
+        document.getElementById('btnModePersonal').classList.add('active');
+        window.CartoraUI.showToast('Mode: Personal vs Shared', 'Personal items are allocated 100% to purchaser.', 'info');
+      } else {
+        document.getElementById('btnModeCustom').classList.add('active');
+        window.CartoraUI.showToast('Mode: Custom Split', 'Custom percentage weighting enabled.', 'info');
+      }
+    }
+
+    function togglePaid(transferId) {
+      const badge = document.getElementById(`statusBadge-${transferId}`);
+      if (badge) {
+        badge.className = 'cartora-badge badge-approved';
+        badge.textContent = 'Paid (Demo Verified)';
+        window.CartoraUI.showToast('Settlement Updated', `Transfer #${transferId} recorded as settled.`, 'success');
+      }
+    }
+
+    function exportSettlementSummary() {
+      window.print();
+    }
+  </script>
+</body>
+</html>

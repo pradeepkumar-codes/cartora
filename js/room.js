@@ -445,7 +445,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             <p style="color: var(--text-secondary); max-width: 360px; margin: 0 auto var(--space-3);">
               No approved items match your filters. Add an item or review pending requests.
             </p>
-            <button class="btn-cartora btn-primary-cartora btn-sm-cartora" data-bs-toggle="modal" data-bs-target="#addItemModal">
+            <button class="btn-cartora btn-cartora-primary btn-cartora-sm" data-bs-toggle="modal" data-bs-target="#addItemModal">
               <i data-lucide="plus" class="w-4 h-4"></i> Add New Item
             </button>
           </td>
@@ -633,10 +633,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         </div>
 
         <div class="approval-actions d-flex align-items-center gap-2">
-          <button class="btn-cartora btn-outline-cartora btn-sm-cartora btn-reject-item" data-id="${item.id}" data-name="${item.name}">
+          <button class="btn-cartora btn-cartora-outline btn-cartora-sm btn-reject-item" data-id="${item.id}" data-name="${item.name}">
             <i data-lucide="x" class="w-3 h-3"></i> Reject...
           </button>
-          <button class="btn-cartora btn-primary-cartora btn-sm-cartora btn-approve-item" data-id="${item.id}" data-name="${item.name}">
+          <button class="btn-cartora btn-cartora-primary btn-cartora-sm btn-approve-item" data-id="${item.id}" data-name="${item.name}">
             <i data-lucide="check" class="w-3 h-3"></i> Approve
           </button>
         </div>
@@ -869,10 +869,10 @@ document.addEventListener('DOMContentLoaded', async () => {
               </div>
             </div>
             <div class="d-flex align-items-center gap-2">
-              <button class="btn-cartora btn-outline-cartora btn-sm-cartora btn-decline-join" data-request-id="${req.id}" data-name="${req.name || req.email}">
+              <button class="btn-cartora btn-cartora-outline btn-cartora-sm btn-decline-join" data-request-id="${req.id}" data-name="${req.name || req.email}">
                 <i data-lucide="x" class="w-3 h-3"></i> Decline
               </button>
-              <button class="btn-cartora btn-primary-cartora btn-sm-cartora btn-approve-join" data-request-id="${req.id}" data-name="${req.name || req.email}">
+              <button class="btn-cartora btn-cartora-primary btn-cartora-sm btn-approve-join" data-request-id="${req.id}" data-name="${req.name || req.email}">
                 <i data-lucide="check" class="w-3 h-3"></i> Approve
               </button>
             </div>

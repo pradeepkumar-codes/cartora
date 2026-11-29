@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Cartora — Shop smarter. Together.</title>
+  <meta name="description" content="Discover Cartora's mission: reinventing group shopping with shared room carts, host approval gates, and automated expense splitting.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Universal Luxury Header -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html" class="luxury-brand-logo text-decoration-none">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+          <span class="luxury-brand-title text-gold-gradient">CARTORA</span>
+        </a>
+      </div>
+
+      <div class="luxury-header-actions">
+        <!-- Theme Switcher -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme" onclick="window.CartoraUI.toggleTheme()">
+          <span class="theme-icon-container"><i data-lucide="sun" class="w-4 h-4 text-warning"></i></span>
+        </button>
+
+        <a href="login.html" class="btn-gold-outline py-1 px-3" style="font-size: 0.85rem;">
+          Sign In
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="page-luxury-wrapper">
+    <div class="container">
+
+      <!-- Hero Banner -->
+      <div class="page-banner-luxury glass-panel-luxury illuminated-border text-center py-5 mb-5">
+        <span class="cartora-badge badge-gold mb-3">Our Mission &amp; Heritage</span>
+        <h1 class="display-5 fw-bold text-white mb-3">
+          Shop smarter. <span class="text-gold-gradient">Together.</span>
+        </h1>
+        <p class="page-banner-desc mx-auto" style="max-width: 720px; font-size: 1.1rem; line-height: 1.7;">
+          Group shopping used to be chaotic: duplicate milk cartons, lost receipts, and awkward settlement math. Cartora transforms collaborative shopping into an effortless, transparent, and beautifully unified experience.
+        </p>
+      </div>
+
+      <!-- 3 Pillars Grid -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="glass-panel-luxury p-4 rounded-4 illuminated-border h-100">
+            <div class="stat-icon-box mb-3 text-gold-gradient">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+            <h4 class="fw-bold text-white mb-2">One Room. One Cart.</h4>
+            <p class="text-secondary small mb-0">
+              Roommates, families, and coworkers pool items in real time. Instead of four separate delivery fees, members consolidate orders into a single delivery run.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="glass-panel-luxury p-4 rounded-4 illuminated-border h-100">
+            <div class="stat-icon-box mb-3 text-warning">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <h4 class="fw-bold text-white mb-2">Host Control &amp; Approvals</h4>
+            <p class="text-secondary small mb-0">
+              Keep spending disciplined with Approval Mode. The room host or co-admin inspects candidate items and spending caps before items enter checkout.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="glass-panel-luxury p-4 rounded-4 illuminated-border h-100">
+            <div class="stat-icon-box mb-3 text-success">
+              <i data-lucide="split" class="w-6 h-6"></i>
+            </div>
+            <h4 class="fw-bold text-white mb-2">Automated Cost Splitting</h4>
+            <p class="text-secondary small mb-0">
+              No more manual calculators. Personal items are isolated while shared staples are divided equally, yielding an exact "who owes whom" settlement matrix.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platform Features Card -->
+      <div class="glass-panel-luxury p-5 rounded-4 illuminated-border mb-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="cartora-badge badge-gold mb-2">Verified Real-World Catalog</span>
+            <h3 class="fw-bold text-white mb-3">208 Verified Products Across 8 Categories</h3>
+            <p class="text-secondary mb-4" style="line-height: 1.7;">
+              From daily groceries on Blinkit and Zepto to electronics and fashion on Amazon India and Flipkart, Cartora integrates authentic product photography, INR pricing, and specs for instant room coordination.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="index.html" class="btn-gold-luxury py-2 px-4">Explore Landing Page</a>
+              <a href="dashboard.html" class="btn-gold-outline py-2 px-4">Open Dashboard</a>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <div class="p-4 rounded-4" style="background: rgba(197, 165, 114, 0.08); border: 1px solid rgba(197, 165, 114, 0.3);">
+              <i data-lucide="sparkles" class="w-12 h-12 text-gold-gradient mb-3"></i>
+              <h5 class="fw-bold text-white mb-1">Champagne Gold Design System</h5>
+              <p class="text-muted small mb-0">Handcrafted with liquid glass, illuminated borders, and high-contrast typography in dark and light themes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/cartora-ui.js"></script>
+</body>
+</html>

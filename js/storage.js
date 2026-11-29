@@ -426,6 +426,10 @@ const Storage = {
   },
 
   createRoom(roomData) {
+    const owner = window.CartoraAuth?.getUser?.();
+    const profile = window.CartoraAuth?.getProfile?.();
+    const ownerId = owner?.id || 'user-alex';
+    const ownerName = profile?.full_name || owner?.user_metadata?.full_name || owner?.email || 'Alex Rivera (You)';
     const rooms = this.getRooms();
     const newRoom = {
       id: `room-${Date.now()}-${Math.floor(Math.random() * 10000)}`,
@@ -433,8 +437,8 @@ const Storage = {
       status: 'active',
       spent: 0.00,
       membersCount: 1,
-      adminId: 'user-alex',
-      adminName: 'Alex Rivera (You)',
+      adminId: ownerId,
+      adminName: ownerName,
       isLocked: false,
       budgetEnabled: roomData.budgetEnabled !== undefined ? Boolean(roomData.budgetEnabled) : true,
       budgetMode: roomData.budgetMode === 'strict' ? 'strict' : 'flexible',
@@ -446,6 +450,29 @@ const Storage = {
       createdAt: new Date().toISOString().split('T')[0],
       ...roomData
     };
+    newRoom.adminId = ownerId;
+    newRoom.adminName = ownerName;
+
+    const ownerMember = {
+      id: ownerId,
+      name: ownerName,
+      email: owner?.email || 'alex.rivera@cartora.demo',
+      role: 'owner',
+      status: 'approved',
+      avatar: ownerName.slice(0, 2).toUpperCase(),
+      canAddItems: true,
+      canApproveItems: true,
+      canInvite: true,
+      customSpendingLimit: 0,
+      spendingContribution: 0,
+      joinedAt: new Date().toISOString().split('T')[0]
+    };
+
+    localStorage.setItem(
+      'cartora_demo_members_' + newRoom.code.toUpperCase(),
+      JSON.stringify([ownerMember])
+    );
+
     rooms.unshift(newRoom);
     this.saveRooms(rooms);
     return newRoom;
@@ -1274,6 +1301,18 @@ const Storage = {
     });
 
     return updated;
+  },
+
+  deleteRoom(roomCode) {
+    const room = this.getRoomByCode(roomCode);
+    const user = window.CartoraAuth?.getUser?.();
+
+    if (!room) throw new Error('Room not found.');
+    if (!user || user.id !== room.adminId) {
+      throw new Error('Only the room owner can delete this room.');
+    }
+
+    return this.setRoomLifecycle(roomCode, 'deleted');
   },
 
   setRoomLifecycle(roomCode, status) {

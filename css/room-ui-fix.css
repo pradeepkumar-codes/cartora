@@ -1,0 +1,21 @@
+/* Room-only compatibility layer; uses existing Cartora theme tokens. */
+#roomWorkspaceContainer { min-width: 0; padding-bottom: 110px; }
+#roomWorkspaceContainer .workspace-topbar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:12px clamp(16px,3vw,48px); background:var(--bg-surface); border-bottom:1px solid var(--border-color); }
+.workspace-topbar > div { min-width:0; flex-wrap:wrap; }
+.workspace-hero { padding-top:24px; }
+.workspace-tabs-bar { margin-top:16px; }
+.workspace-tabs-nav { scrollbar-width:thin; scrollbar-color:var(--gold-primary) transparent; }
+.workspace-tabs-nav > li { flex:0 0 auto; }
+.workspace-tab-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; white-space:nowrap; padding:10px 14px; border:1px solid var(--border-color); border-radius:var(--radius-md); background:var(--bg-surface); color:var(--text-secondary); font:inherit; font-size:.875rem; font-weight:600; cursor:pointer; transition:var(--transition-fast); }
+.workspace-tab-btn:hover { background:var(--bg-hover); color:var(--text-primary); }
+.workspace-tab-btn.active { background:var(--gold-gradient-soft); color:var(--text-primary); border-color:var(--gold-primary); }
+#roomWorkspaceContainer .btn-icon-cartora { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; flex-shrink:0; padding:0; border:1px solid var(--border-color); border-radius:var(--radius-md); background:var(--bg-surface); color:var(--text-primary); cursor:pointer; }
+#roomWorkspaceContainer .btn-icon-cartora:hover { background:var(--bg-hover); border-color:var(--primary); }
+#roomWorkspaceContainer .table { --bs-table-bg:var(--bg-surface); --bs-table-color:var(--text-primary); --bs-table-border-color:var(--border-subtle); --bs-table-hover-bg:var(--bg-hover); --bs-table-hover-color:var(--text-primary); --bs-table-striped-bg:var(--bg-subtle); --bs-table-striped-color:var(--text-primary); color:var(--text-primary); }
+#roomWorkspaceContainer .table thead th { --bs-table-bg:var(--bg-subtle); color:var(--text-secondary); }
+#roomWorkspaceContainer .table-responsive { max-width:100%; overflow-x:auto; }
+#cartItemsTable { min-width:760px; }
+#roomWorkspaceContainer .dropdown-menu { --bs-dropdown-bg:var(--bg-surface); --bs-dropdown-color:var(--text-primary); --bs-dropdown-link-color:var(--text-primary); --bs-dropdown-link-hover-bg:var(--bg-hover); --bs-dropdown-link-hover-color:var(--text-primary); --bs-dropdown-border-color:var(--border-color); }
+#roomWorkspaceContainer button:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+@media(max-width:768px) { #roomWorkspaceContainer .workspace-topbar { padding:12px 16px; } .workspace-topbar > div:last-child { flex:1 1 auto; justify-content:flex-end; } .workspace-hero { padding-top:16px; } .workspace-tab-btn { padding:9px 12px; } #roomWorkspaceContainer .workspace-main-content { min-width:0; } #roomWorkspaceContainer .workspace-main-content .position-relative { max-width:100%; } }
+@media(max-width:480px) { #roomWorkspaceContainer .workspace-topbar > div:last-child { flex-basis:100%; justify-content:flex-start; } }

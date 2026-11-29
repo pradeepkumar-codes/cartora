@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity Log - Cartora</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    body {font-family: Arial, sans-serif; margin: 20px;}
+    .log-entry {border-bottom: 1px solid #ddd; padding: 8px 0;}
+    .log-time {color: #666; font-size: 0.9em;}
+    .log-action {font-weight: bold;}
+  </style>
+</head>
+<body>
+  <h1>Activity Log</h1>
+  <div id="activityLog"></div>
+
+  <script src="js/activity-service.js"></script>
+  <script>
+    // Render activity entries from localStorage
+    function renderLog() {
+      const container = document.getElementById('activityLog');
+      container.innerHTML = '';
+      const logs = JSON.parse(localStorage.getItem('activity_log') || '[]');
+      // Sort newest first
+      logs.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+      logs.forEach(entry => {
+        const div = document.createElement('div');
+        div.className = 'log-entry';
+        const time = new Date(entry.timestamp).toLocaleString();
+        div.innerHTML = `<div class="log-time">${time}</div>` +
+                        `<div class="log-action">${entry.action}</div>` +
+                        (entry.details ? `<div class="log-details">${entry.details}</div>` : '');
+        container.appendChild(div);
+      });
+    }
+
+    // Initial render
+    renderLog();
+
+    // Listen for updates from other tabs/windows
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'activity_log') {
+        renderLog();
+      }
+    });
+
+    // Also listen for custom event dispatched by activity-service.js
+    document.addEventListener('cartora:activity-updated', renderLog);
+  </script>
+</body>
+</html>

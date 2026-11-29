@@ -22,6 +22,8 @@
   <link rel="stylesheet" href="css/cartora-ui.css">
   <link rel="stylesheet" href="css/room.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mobile-fix.css">
+  <link rel="stylesheet" href="css/room-ui-fix.css">
 </head>
 <body>
 
@@ -29,7 +31,7 @@
     <!-- Workspace Sticky Top Navigation -->
     <header class="workspace-topbar">
       <div class="d-flex align-items-center gap-3">
-        <a href="dashboard.html" class="btn-cartora btn-secondary-cartora btn-sm-cartora" title="Return to Dashboard">
+        <a href="dashboard.html" class="btn-cartora btn-cartora-secondary btn-cartora-sm" title="Return to Dashboard">
           <i data-lucide="arrow-left" class="w-4 h-4"></i>
           <span class="d-none d-sm-inline">Dashboard</span>
         </a>
@@ -42,19 +44,19 @@
 
       <div class="d-flex align-items-center gap-2">
         <!-- Quick Action: Catalog Search -->
-        <button class="btn-cartora btn-outline-cartora btn-sm-cartora d-none d-md-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.openDrawer();" title="Search 200+ Branded Products">
+        <button class="btn-cartora btn-cartora-outline btn-cartora-sm d-none d-md-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.openDrawer();" title="Search 200+ Branded Products">
           <i data-lucide="search" class="w-4 h-4 text-gold-gradient"></i>
           <span>Catalog</span>
         </button>
 
         <!-- Quick Action: Import via URL -->
-        <button class="btn-cartora btn-outline-cartora btn-sm-cartora d-none d-sm-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.showUrlImportModal();" title="Import item via external product link">
+        <button class="btn-cartora btn-cartora-outline btn-cartora-sm d-none d-sm-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.showUrlImportModal();" title="Import item via external product link">
           <i data-lucide="link" class="w-4 h-4 text-gold-gradient"></i>
           <span>Import URL</span>
         </button>
 
         <!-- Quick Action: Add Item -->
-        <button class="btn-cartora btn-primary-cartora btn-sm-cartora" data-bs-toggle="modal" data-bs-target="#addItemModal">
+        <button class="btn-cartora btn-cartora-primary btn-cartora-sm" data-bs-toggle="modal" data-bs-target="#addItemModal">
           <i data-lucide="plus" class="w-4 h-4"></i>
           <span>Add Item</span>
         </button>
@@ -155,7 +157,7 @@
               <div class="avatar" title="Marcus Vance">MV</div>
               <div class="avatar" title="Elena Rostova">ER</div>
             </div>
-            <button class="btn-cartora btn-primary-cartora btn-sm-cartora" id="btnHeaderInvite">
+            <button class="btn-cartora btn-cartora-primary btn-cartora-sm" id="btnHeaderInvite">
               <i data-lucide="share-2" class="w-4 h-4"></i>
               <span>Invite</span>
             </button>
@@ -342,7 +344,7 @@
             </div>
 
             <div class="d-flex align-items-center gap-2">
-              <button class="btn-cartora btn-primary-cartora" data-bs-toggle="modal" data-bs-target="#addItemModal">
+              <button class="btn-cartora btn-cartora-primary" data-bs-toggle="modal" data-bs-target="#addItemModal">
                 <i data-lucide="plus" class="w-4 h-4"></i> Add Item
               </button>
             </div>
@@ -433,7 +435,7 @@
               <p class="text-secondary mb-0">Manage roles, promote co-administrators, and review membership requests.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
-              <button class="btn-cartora btn-primary-cartora btn-sm-cartora" id="btnPaneInvite">
+              <button class="btn-cartora btn-cartora-primary btn-cartora-sm" id="btnPaneInvite">
                 <i data-lucide="share-2" class="w-4 h-4"></i> Invite / Share
               </button>
             </div>
@@ -524,7 +526,7 @@
 
                 <div class="chat-input-area">
                   <input type="text" class="chat-input" id="chatMessageInput" placeholder="Type a message or discuss product alternatives...">
-                  <button type="button" class="btn-cartora btn-primary-cartora" id="btnSendChatMessage">
+                  <button type="button" class="btn-cartora btn-cartora-primary" id="btnSendChatMessage">
                     <i data-lucide="send" class="w-4 h-4"></i>
                   </button>
                 </div>
@@ -542,7 +544,7 @@
               <h4 class="fw-bold mb-1">Expense Allocation & Splitting</h4>
               <p class="text-secondary mb-0">Automated breakdown separating equal shared contributions from personal items.</p>
             </div>
-            <button class="btn-cartora btn-outline-cartora btn-sm-cartora" data-future-feature="Export Expense Summary" data-future-phase="Future Update">
+            <button class="btn-cartora btn-cartora-outline btn-cartora-sm" data-future-feature="Export Expense Summary" data-future-phase="Future Update">
               <i data-lucide="download" class="w-4 h-4"></i> Export Breakdown
             </button>
           </div>
@@ -597,7 +599,7 @@
               <h4 class="fw-bold mb-1">Receipts & Proof of Purchase</h4>
               <p class="text-secondary mb-0">Upload paper slips, supermarket receipts, and digital delivery invoices.</p>
             </div>
-            <button class="btn-cartora btn-primary-cartora btn-sm-cartora" data-future-feature="OCR Receipt Scanner" data-future-phase="Future Update">
+            <button class="btn-cartora btn-cartora-primary btn-cartora-sm" data-future-feature="OCR Receipt Scanner" data-future-phase="Future Update">
               <i data-lucide="upload" class="w-4 h-4"></i> Upload Receipt
             </button>
           </div>
@@ -618,7 +620,7 @@
                   <span class="text-muted">Uploaded by Alex Rivera</span>
                   <span class="cartora-badge badge-open-mode">Reimbursed</span>
                 </div>
-                <button class="btn-cartora btn-secondary-cartora btn-sm-cartora w-100" data-future-feature="Receipt Image Viewer" data-future-phase="Future Update">
+                <button class="btn-cartora btn-cartora-secondary btn-cartora-sm w-100" data-future-feature="Receipt Image Viewer" data-future-phase="Future Update">
                   <i data-lucide="eye" class="w-3 h-3"></i> View Digital Scan
                 </button>
               </div>
@@ -762,7 +764,7 @@
 
                   <!-- Submit Settings -->
                   <div class="d-flex justify-content-end gap-2 mb-4">
-                    <button type="submit" class="btn-cartora btn-primary-cartora" id="saveRoomSettingsBtn">
+                    <button type="submit" class="btn-cartora btn-cartora-primary" id="saveRoomSettingsBtn">
                       <i data-lucide="save" class="w-4 h-4"></i> Save Settings
                     </button>
                   </div>
@@ -774,13 +776,13 @@
                   <p class="text-secondary small mb-3">Administrative controls for ownership delegation, archiving, and deletion.</p>
                   
                   <div class="d-flex flex-wrap gap-2">
-                    <button type="button" class="btn-cartora btn-outline-cartora btn-sm-cartora" id="btnTransferOwnershipOpen" data-bs-toggle="modal" data-bs-target="#transferOwnershipModal">
+                    <button type="button" class="btn-cartora btn-cartora-outline btn-cartora-sm" id="btnTransferOwnershipOpen" data-bs-toggle="modal" data-bs-target="#transferOwnershipModal">
                       <i data-lucide="crown" class="w-4 h-4 text-warning"></i> Transfer Room Ownership...
                     </button>
-                    <button type="button" class="btn-cartora btn-outline-cartora btn-sm-cartora" id="btnArchiveRoom">
+                    <button type="button" class="btn-cartora btn-cartora-outline btn-cartora-sm" id="btnArchiveRoom">
                       <i data-lucide="archive" class="w-4 h-4"></i> Archive Room
                     </button>
-                    <button type="button" class="btn-cartora btn-danger-cartora btn-sm-cartora" id="btnDeleteRoom">
+                    <button type="button" class="btn-cartora btn-cartora-danger btn-cartora-sm" id="btnDeleteRoom">
                       <i data-lucide="trash-2" class="w-4 h-4"></i> Delete Room
                     </button>
                   </div>
@@ -802,7 +804,7 @@
   <!-- Add Item Modal -->
   <div class="modal fade" id="addItemModal" tabindex="-1" aria-labelledby="addItemModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content modal-content-cartora">
+      <div class="modal-content modal-content-cartora cartora-modal-content">
         <div class="modal-header modal-header-cartora">
           <div class="d-flex align-items-center gap-2">
             <div class="stat-icon primary" style="width: 36px; height: 36px;">
@@ -889,8 +891,8 @@
           </div>
 
           <div class="modal-footer modal-footer-cartora">
-            <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
-            <button type="submit" class="btn-cartora btn-primary-cartora">
+            <button type="button" class="btn-cartora btn-cartora-secondary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn-cartora btn-cartora-primary">
               <i data-lucide="check" class="w-4 h-4"></i> Add to Cart
             </button>
           </div>
@@ -902,7 +904,7 @@
   <!-- Rejection Reason Modal -->
   <div class="modal fade" id="rejectReasonModal" tabindex="-1" aria-labelledby="rejectModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content modal-content-cartora">
+      <div class="modal-content modal-content-cartora cartora-modal-content">
         <div class="modal-header modal-header-cartora">
           <div class="d-flex align-items-center gap-2">
             <div class="stat-icon warning" style="width: 36px; height: 36px;">
@@ -939,8 +941,8 @@
         </div>
 
         <div class="modal-footer modal-footer-cartora">
-          <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
-          <button type="button" class="btn-cartora btn-danger-cartora" id="btnConfirmRejectItem">
+          <button type="button" class="btn-cartora btn-cartora-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn-cartora btn-cartora-danger" id="btnConfirmRejectItem">
             Confirm Rejection
           </button>
         </div>
@@ -951,7 +953,7 @@
   <!-- Transfer Ownership Modal -->
   <div class="modal fade" id="transferOwnershipModal" tabindex="-1" aria-labelledby="transferModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content modal-content-cartora">
+      <div class="modal-content modal-content-cartora cartora-modal-content">
         <div class="modal-header modal-header-cartora">
           <div class="d-flex align-items-center gap-2">
             <div class="stat-icon info" style="width: 36px; height: 36px;">
@@ -980,8 +982,8 @@
         </div>
 
         <div class="modal-footer modal-footer-cartora">
-          <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
-          <button type="button" id="btnConfirmTransferOwnership" class="btn-cartora btn-primary-cartora">
+          <button type="button" class="btn-cartora btn-cartora-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" id="btnConfirmTransferOwnership" class="btn-cartora btn-cartora-primary">
             Transfer Ownership
           </button>
         </div>

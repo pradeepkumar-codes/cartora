@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Workspace — Cartora</title>
+  <meta name="description" content="Cartora Room Shopping Workspace. Shared cart, pending approvals, budget tracking, member permissions, and admin dashboard.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/room.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="workspace-page-wrapper" id="roomWorkspaceContainer">
+    <!-- Workspace Sticky Top Navigation -->
+    <header class="workspace-topbar">
+      <div class="d-flex align-items-center gap-3">
+        <a href="dashboard.html" class="btn-cartora btn-secondary-cartora btn-sm-cartora" title="Return to Dashboard">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span class="d-none d-sm-inline">Dashboard</span>
+        </a>
+        <div class="vr mx-1 d-none d-sm-block"></div>
+        <div class="d-flex align-items-center gap-2">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="28" height="28">
+          <span class="luxury-brand-title text-gold-gradient d-none d-md-inline">CARTORA</span>
+        </div>
+      </div>
+
+      <div class="d-flex align-items-center gap-2">
+        <!-- Quick Action: Catalog Search -->
+        <button class="btn-cartora btn-outline-cartora btn-sm-cartora d-none d-md-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.openDrawer();" title="Search 200+ Branded Products">
+          <i data-lucide="search" class="w-4 h-4 text-gold-gradient"></i>
+          <span>Catalog</span>
+        </button>
+
+        <!-- Quick Action: Import via URL -->
+        <button class="btn-cartora btn-outline-cartora btn-sm-cartora d-none d-sm-inline-flex" onclick="if (window.CartoraSearch) window.CartoraSearch.showUrlImportModal();" title="Import item via external product link">
+          <i data-lucide="link" class="w-4 h-4 text-gold-gradient"></i>
+          <span>Import URL</span>
+        </button>
+
+        <!-- Quick Action: Add Item -->
+        <button class="btn-cartora btn-primary-cartora btn-sm-cartora" data-bs-toggle="modal" data-bs-target="#addItemModal">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Add Item</span>
+        </button>
+
+        <!-- Supabase Connection Status Pill -->
+        <span class="supabase-status-pill badge px-2 py-1 me-1" title="Click to view Supabase connection status"></span>
+
+        <!-- Theme Switcher -->
+        <button type="button" class="btn-icon-cartora theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+          <span class="theme-icon-container"><i data-lucide="moon" class="w-5 h-5"></i></span>
+        </button>
+
+        <!-- User Profile Dropdown -->
+        <div class="dropdown">
+          <button class="btn-icon-cartora p-0 border-0" type="button" id="workspaceUserMenu" data-bs-toggle="dropdown" aria-expanded="false" aria-label="User profile menu">
+            <div class="avatar avatar-sm nav-user-avatar">AR</div>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end shadow-sm" aria-labelledby="workspaceUserMenu">
+            <li class="px-3 py-2 border-bottom">
+              <div class="fw-bold nav-user-name user-display-name">Alex Rivera</div>
+              <div class="text-muted user-display-email" style="font-size: 0.75rem;">alex.rivera@cartora.demo</div>
+            </li>
+            <li><a class="dropdown-item" href="dashboard.html"><i data-lucide="layout-dashboard" class="w-4 h-4 me-2"></i> Dashboard</a></li>
+            <li>
+              <a class="dropdown-item" href="#" onclick="window.CartoraProfile.openProfileModal(); return false;">
+                <i data-lucide="user-cog" class="w-4 h-4 me-2"></i> Profile & Preferences
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="#" onclick="window.CartoraSupabase.openConfigModal(); return false;">
+                <i data-lucide="database" class="w-4 h-4 me-2"></i> Supabase / Database
+              </a>
+            </li>
+            <li><hr class="dropdown-divider"></li>
+            <li>
+              <a class="dropdown-item text-danger" href="#" onclick="window.CartoraAuth.signOut(); return false;">
+                <i data-lucide="log-out" class="w-4 h-4 me-2"></i> Sign Out
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Workspace Hero & Room Information Header -->
+    <div class="workspace-hero">
+      <div class="container-fluid px-lg-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-3">
+          <div>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <h2 class="room-title" id="roomHeaderTitle">Apartment 4B Weekly Groceries</h2>
+              
+              <!-- Room Code Copyable Badge -->
+              <span class="room-code-badge" id="roomHeaderCodeBadge" role="button" title="Click to copy room code" data-copy="CART-4092">
+                <i data-lucide="hash" class="w-3 h-3"></i>
+                <span>CART-4092</span>
+                <i data-lucide="copy" class="w-3 h-3 ms-1 text-muted"></i>
+              </span>
+
+              <!-- Mode Badge -->
+              <span id="roomHeaderModeBadge">
+                <span class="cartora-badge badge-approval-mode">
+                  <i data-lucide="shield-check" class="w-3 h-3"></i> Approval Mode
+                </span>
+              </span>
+
+              <!-- Lock Badge -->
+              <span id="roomHeaderLockBadge">
+                <span class="cartora-badge" style="background-color: var(--bg-subtle); color: var(--text-secondary);">
+                  <i data-lucide="unlock" class="w-3 h-3"></i> Cart Open
+                </span>
+              </span>
+            </div>
+
+            <p class="room-desc mb-2" id="roomHeaderDesc">
+              Shared grocery and pantry replenishment list for Apartment 4B roommates.
+            </p>
+
+            <div class="d-flex align-items-center gap-3 text-muted" style="font-size: 0.8125rem;">
+              <div class="d-flex align-items-center gap-1">
+                <i data-lucide="crown" class="w-3 h-3 text-cartora-warning"></i>
+                <span>Admin: <strong>Alex Rivera</strong></span>
+              </div>
+              <span>•</span>
+              <div class="d-flex align-items-center gap-1">
+                <i data-lucide="calendar" class="w-3 h-3"></i>
+                <span>Deadline: <strong>Nov 30, 2026</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Member Avatar Stack & Share Action -->
+          <div class="d-flex align-items-center gap-3">
+            <span class="cartora-realtime-indicator"></span>
+            <div class="avatar-stack" id="roomHeaderAvatarStack">
+              <div class="avatar" title="Alex Rivera (Owner)">AR</div>
+              <div class="avatar" title="Sarah Lin (Co-Admin)">SL</div>
+              <div class="avatar" title="Marcus Vance">MV</div>
+              <div class="avatar" title="Elena Rostova">ER</div>
+            </div>
+            <button class="btn-cartora btn-primary-cartora btn-sm-cartora" id="btnHeaderInvite">
+              <i data-lucide="share-2" class="w-4 h-4"></i>
+              <span>Invite</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Financial & Budget Progress Bar Banner -->
+        <div class="budget-tracker-banner p-3 p-md-4 rounded-4 mb-4" style="background: var(--bg-surface); border: 1px solid var(--border-subtle); box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
+          <!-- Top Row: 5 Core Budget Metrics Overview Grid -->
+          <div class="row g-3 mb-3">
+            <div class="col-6 col-md-3">
+              <div class="p-2 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Total Budget</span>
+                  <span id="budgetModeBadge" class="cartora-badge badge-admin" style="font-size: 0.65rem;">Strict</span>
+                </div>
+                <div class="fw-bold fs-6" id="metricTotalBudget" style="font-family: var(--font-family-mono); color: var(--text-primary);">₹500.00</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="p-2 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Used (Approved)</span>
+                  <i data-lucide="check-circle-2" class="w-3 h-3 text-cartora-success"></i>
+                </div>
+                <div class="fw-bold fs-6 text-gold-gradient" id="metricUsedBudget" style="font-family: var(--font-family-mono);">₹342.60</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="p-2 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Remaining</span>
+                  <i data-lucide="wallet" class="w-3 h-3 text-primary"></i>
+                </div>
+                <div class="fw-bold fs-6" id="metricRemainingBudget" style="font-family: var(--font-family-mono); color: var(--text-primary);">₹157.40</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="p-2 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Pending Value</span>
+                  <span class="badge bg-warning text-dark rounded-pill" id="metricPendingCountBadge" style="font-size: 0.65rem;">3</span>
+                </div>
+                <div class="fw-bold fs-6 text-warning" id="metricPendingValue" style="font-family: var(--font-family-mono);">₹53.48</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Progress Bars (Room Budget & Free Delivery) -->
+          <div class="row g-4 align-items-center">
+            <!-- Room Budget Gauge -->
+            <div class="col-md-6 col-lg-7 border-end-md">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <span style="font-size: 0.8125rem; font-weight: 600; color: var(--text-secondary);">
+                  <i data-lucide="pie-chart" class="w-4 h-4 text-cartora-primary me-1"></i> Budget Utilization
+                </span>
+                <span id="budgetBarSpentLabel" style="font-size: 0.8125rem; font-family: var(--font-family-mono);">
+                  <strong>₹342.60</strong> / ₹500.00
+                </span>
+              </div>
+              <div class="cartora-progress mb-1">
+                <div class="cartora-progress-bar bg-progress-normal" id="budgetBarProgressBar" style="width: 68%;"></div>
+              </div>
+              <div class="d-flex justify-content-between text-muted" style="font-size: 0.75rem;">
+                <span id="budgetBarPercentLabel">68% budget used</span>
+                <span id="budgetBarStatusNotice">Normal (&lt;80%)</span>
+              </div>
+            </div>
+
+            <!-- Free Delivery Progress Gauge -->
+            <div class="col-md-6 col-lg-5">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <span style="font-size: 0.8125rem; font-weight: 600; color: var(--text-secondary);">
+                  <i data-lucide="truck" class="w-4 h-4 text-cartora-success me-1"></i> Free Supermarket Delivery
+                </span>
+                <span style="font-size: 0.8125rem; color: var(--text-muted);" id="freeDeliveryGoalLabel">₹400.00 Goal</span>
+              </div>
+              <div class="cartora-progress mb-1">
+                <div class="cartora-progress-bar bg-progress-normal" id="freeDeliveryProgressBar" style="width: 86%;"></div>
+              </div>
+              <div class="d-flex justify-content-between text-muted" style="font-size: 0.75rem;">
+                <span id="freeDeliveryProgressLabel">Add <strong>₹57.40</strong> for Free Delivery</span>
+                <span>Tier: Super Saver</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Workspace Tab Navigation Bar -->
+    <div class="workspace-tabs-bar">
+      <div class="container-fluid px-lg-5">
+        <ul class="workspace-tabs-nav list-unstyled d-flex gap-2 mb-0 overflow-auto py-2">
+          <li>
+            <button class="workspace-tab-btn active" data-tab="cart">
+              <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              <span>Shared Cart</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="approvals">
+              <i data-lucide="shield-alert" class="w-4 h-4"></i>
+              <span>Pending Approvals</span>
+              <span class="badge bg-warning text-dark rounded-pill ms-1" id="tabPendingApprovalsBadge">3</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="members">
+              <i data-lucide="users" class="w-4 h-4"></i>
+              <span>Members (4)</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="history">
+              <i data-lucide="history" class="w-4 h-4"></i>
+              <span>Activity History</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="chat">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              <span>Group Chat</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="expenses">
+              <i data-lucide="pie-chart" class="w-4 h-4"></i>
+              <span>Expenses & Splitting</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="receipts">
+              <i data-lucide="receipt" class="w-4 h-4"></i>
+              <span>Receipts</span>
+            </button>
+          </li>
+          <li>
+            <button class="workspace-tab-btn" data-tab="settings">
+              <i data-lucide="settings" class="w-4 h-4"></i>
+              <span>Room Settings & Admin</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Workspace Main Body & Panes Container -->
+    <main class="workspace-main-content">
+      <div class="container-fluid px-lg-5 py-4">
+
+        <!-- ====================================================================
+             1. TAB PANE: SHARED CART
+             ==================================================================== -->
+        <section class="workspace-section-pane" id="pane-cart">
+          <!-- Filters & Action Bar -->
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <!-- Search item -->
+              <div class="position-relative" style="width: 260px;">
+                <i data-lucide="search" class="w-4 h-4 position-absolute text-muted" style="top: 11px; left: 12px;"></i>
+                <input type="text" class="form-control-cartora ps-5" id="cartItemSearchInput" placeholder="Filter items...">
+              </div>
+
+              <!-- Category filter -->
+              <select class="form-select-cartora" id="cartCategoryFilterSelect" style="width: auto;">
+                <option value="all" selected>All Categories</option>
+                <option value="Groceries">Groceries</option>
+                <option value="Beverages">Beverages</option>
+                <option value="Snacks">Snacks</option>
+                <option value="Household">Household</option>
+                <option value="Tech & Office">Tech & Office</option>
+              </select>
+
+              <!-- Priority filter -->
+              <select class="form-select-cartora" id="cartPriorityFilterSelect" style="width: auto;">
+                <option value="all" selected>All Priorities</option>
+                <option value="urgent">Urgent</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+
+            <div class="d-flex align-items-center gap-2">
+              <button class="btn-cartora btn-primary-cartora" data-bs-toggle="modal" data-bs-target="#addItemModal">
+                <i data-lucide="plus" class="w-4 h-4"></i> Add Item
+              </button>
+            </div>
+          </div>
+
+          <!-- Cart Products Table -->
+          <div class="cartora-card p-0 mb-4 overflow-hidden">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0" id="cartItemsTable">
+                <thead>
+                  <tr style="background-color: var(--bg-subtle); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);">
+                    <th class="ps-4 py-3">Product Item</th>
+                    <th class="py-3">Category</th>
+                    <th class="py-3">Priority</th>
+                    <th class="py-3">Unit Price</th>
+                    <th class="py-3 text-center">Qty</th>
+                    <th class="py-3">Total</th>
+                    <th class="py-3">Added By</th>
+                    <th class="pe-4 py-3 text-end">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="cartTableBody">
+                  <!-- Populated dynamically via room.js -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Cart Financial Totals Footer -->
+            <div class="cart-financial-footer p-4 border-top">
+              <div class="row g-4 justify-content-between align-items-center">
+                <div class="col-md-6">
+                  <div class="d-flex align-items-center gap-2 text-muted" style="font-size: 0.8125rem;">
+                    <i data-lucide="info" class="w-4 h-4 text-cartora-primary"></i>
+                    <span>In <strong>Approval Mode</strong>, new items requested by members are staged in the Pending Approvals tab until authorized by the admin.</span>
+                  </div>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                  <div class="d-flex flex-column gap-2" style="font-size: 0.875rem;">
+                    <div class="d-flex justify-content-between">
+                      <span class="text-secondary">Approved Subtotal:</span>
+                      <strong id="cartSummarySubtotal">₹342.60</strong>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <span class="text-secondary">Estimated Tax (8.25%):</span>
+                      <span id="cartSummaryTax" class="text-muted">₹28.26</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <span class="text-secondary">Supermarket Delivery:</span>
+                      <span id="cartSummaryDelivery" class="text-cartora-success fw-bold">FREE (₹400 goal met)</span>
+                    </div>
+                    <div class="d-flex justify-content-between pt-2 border-top" style="font-size: 1.1rem;">
+                      <span class="fw-bold">Estimated Grand Total:</span>
+                      <strong class="text-primary" id="cartSummaryGrandTotal">₹370.86</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             2. TAB PANE: PENDING APPROVALS
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-approvals">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h4 class="fw-bold mb-1">Administrative Approvals Queue</h4>
+              <p class="text-secondary mb-0">Review product requests submitted by room members before they enter the final cart.</p>
+            </div>
+            <span class="cartora-badge badge-approval-mode">
+              <i data-lucide="shield-check" class="w-3 h-3"></i> Admin Gate Active
+            </span>
+          </div>
+
+          <div class="approvals-list d-flex flex-column gap-3" id="approvalsListContainer">
+            <!-- Dynamically populated by room.js -->
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             3. TAB PANE: MEMBERS
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-members">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h4 class="fw-bold mb-1">Room Members & Roster</h4>
+              <p class="text-secondary mb-0">Manage roles, promote co-administrators, and review membership requests.</p>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <button class="btn-cartora btn-primary-cartora btn-sm-cartora" id="btnPaneInvite">
+                <i data-lucide="share-2" class="w-4 h-4"></i> Invite / Share
+              </button>
+            </div>
+          </div>
+
+          <!-- Pending Join Requests (Gatekeeper for Admins) -->
+          <div id="pendingJoinRequestsSection" class="mb-4 d-none">
+            <div class="cartora-card p-4 border-warning" style="background: rgba(245, 158, 11, 0.03);">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="cartora-badge badge-priority-urgent"><i data-lucide="shield-alert" class="w-3 h-3"></i> Approval Required</span>
+                  <h6 class="fw-bold mb-0">Pending Join Requests (<span id="pendingRequestsCountBadge">0</span>)</h6>
+                </div>
+                <small class="text-muted">Review users requesting to join this private room</small>
+              </div>
+              <div class="d-flex flex-column gap-2" id="pendingRequestsListContainer">
+                <!-- Dynamically populated by room.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Approved Active Members -->
+          <div class="cartora-card p-4">
+            <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+              <h6 class="fw-bold mb-0">Active Members Roster</h6>
+              <span class="badge" style="background:var(--bg-subtle); color:var(--text-secondary);" id="activeMembersCountBadge">4 Members</span>
+            </div>
+            <div class="members-list" id="membersListContainer">
+              <!-- Dynamically populated by room.js -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             4. TAB PANE: ACTIVITY HISTORY
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-history">
+          <div class="mb-4">
+            <h4 class="fw-bold mb-1">Room Audit Trail</h4>
+            <p class="text-secondary mb-0">Chronological history of additions, modifications, approvals, and budget events.</p>
+          </div>
+
+          <div class="cartora-card p-4">
+            <div id="historyTimelineContainer">
+              <!-- Dynamically populated by room.js -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             5. TAB PANE: GROUP CHAT
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-chat">
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <div class="chat-container">
+                <div class="chat-header">
+                  <div class="d-flex align-items-center gap-2">
+                    <i data-lucide="message-square" class="w-5 h-5 text-cartora-primary"></i>
+                    <div>
+                      <h6 class="fw-bold mb-0">Room 4B Discussion</h6>
+                      <small class="text-muted">4 members online • Live multi-user room sync</small>
+                    </div>
+                  </div>
+                  <span class="phase-badge phase-badge-active">Interactive Chat</span>
+                </div>
+
+                <div class="chat-messages" id="chatMessagesContainer">
+                  <!-- Default message bubbles -->
+                  <div class="chat-bubble received">
+                    <div style="font-size: 0.75rem; font-weight: 700; opacity: 0.9; margin-bottom: 2px;">Sarah Lin</div>
+                    <div>Hey everyone! I just added Organic Sourdough Bread and Oat Milk. Please check the brand!</div>
+                    <div style="font-size: 0.6875rem; opacity: 0.75; text-align: right; margin-top: 2px;">10:14 AM</div>
+                  </div>
+
+                  <div class="chat-bubble received">
+                    <div style="font-size: 0.75rem; font-weight: 700; opacity: 0.9; margin-bottom: 2px;">Marcus Vance</div>
+                    <div>Added the Cold Brew Concentrate as a personal item for my desk. That shouldn't split to shared pool, right?</div>
+                    <div style="font-size: 0.6875rem; opacity: 0.75; text-align: right; margin-top: 2px;">10:32 AM</div>
+                  </div>
+
+                  <div class="chat-bubble sent">
+                    <div style="font-size: 0.75rem; font-weight: 700; opacity: 0.9; margin-bottom: 2px;">Alex Rivera (You)</div>
+                    <div>Exactly Marcus, it's flagged as personal so only your split will be charged for that! I'm reviewing Elena's request next.</div>
+                    <div style="font-size: 0.6875rem; opacity: 0.75; text-align: right; margin-top: 2px;">10:45 AM</div>
+                  </div>
+                </div>
+
+                <div class="chat-input-area">
+                  <input type="text" class="chat-input" id="chatMessageInput" placeholder="Type a message or discuss product alternatives...">
+                  <button type="button" class="btn-cartora btn-primary-cartora" id="btnSendChatMessage">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             6. TAB PANE: EXPENSES & SPLITTING
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-expenses">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h4 class="fw-bold mb-1">Expense Allocation & Splitting</h4>
+              <p class="text-secondary mb-0">Automated breakdown separating equal shared contributions from personal items.</p>
+            </div>
+            <button class="btn-cartora btn-outline-cartora btn-sm-cartora" data-future-feature="Export Expense Summary" data-future-phase="Future Update">
+              <i data-lucide="download" class="w-4 h-4"></i> Export Breakdown
+            </button>
+          </div>
+
+          <div class="row g-4 mb-4">
+            <div class="col-md-4">
+              <div class="stat-card">
+                <div class="stat-info">
+                  <div class="stat-label">Total Approved Cart</div>
+                  <div class="stat-value text-primary">₹342.60</div>
+                  <div class="stat-meta text-muted">Excludes pending requests</div>
+                </div>
+                <div class="stat-icon primary"><i data-lucide="shopping-bag" class="w-6 h-6"></i></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="stat-card">
+                <div class="stat-info">
+                  <div class="stat-label">Shared Pool Total</div>
+                  <div class="stat-value text-cartora-success">₹301.60</div>
+                  <div class="stat-meta text-cartora-success">Split 4 ways (₹75.40/ea)</div>
+                </div>
+                <div class="stat-icon success"><i data-lucide="pie-chart" class="w-6 h-6"></i></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="stat-card">
+                <div class="stat-info">
+                  <div class="stat-label">Personal Splurges</div>
+                  <div class="stat-value text-cartora-warning">₹41.00</div>
+                  <div class="stat-meta text-muted">Assigned to individual members</div>
+                </div>
+                <div class="stat-icon warning"><i data-lucide="user-check" class="w-6 h-6"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartora-card p-4">
+            <h5 class="fw-bold mb-3">Individual Member Share Breakdown</h5>
+            <div id="expensesBreakdownContainer">
+              <!-- Populated by room.js -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             7. TAB PANE: RECEIPTS
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-receipts">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h4 class="fw-bold mb-1">Receipts & Proof of Purchase</h4>
+              <p class="text-secondary mb-0">Upload paper slips, supermarket receipts, and digital delivery invoices.</p>
+            </div>
+            <button class="btn-cartora btn-primary-cartora btn-sm-cartora" data-future-feature="OCR Receipt Scanner" data-future-phase="Future Update">
+              <i data-lucide="upload" class="w-4 h-4"></i> Upload Receipt
+            </button>
+          </div>
+
+          <div class="row g-4" id="receiptsGridContainer">
+            <div class="col-md-6 col-lg-4">
+              <div class="cartora-card p-3">
+                <div class="p-4 rounded-3 text-center mb-3" style="background-color: var(--bg-subtle);">
+                  <i data-lucide="receipt" class="w-12 h-12 text-muted mb-2"></i>
+                  <div class="fw-bold">Trader Joe's Supermarket</div>
+                  <small class="text-muted">Order #TJ-88192 • Nov 18, 2026</small>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="text-secondary">Amount Verified:</span>
+                  <strong class="text-cartora-success">₹284.15</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-3" style="font-size: 0.8125rem;">
+                  <span class="text-muted">Uploaded by Alex Rivera</span>
+                  <span class="cartora-badge badge-open-mode">Reimbursed</span>
+                </div>
+                <button class="btn-cartora btn-secondary-cartora btn-sm-cartora w-100" data-future-feature="Receipt Image Viewer" data-future-phase="Future Update">
+                  <i data-lucide="eye" class="w-3 h-3"></i> View Digital Scan
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             8. TAB PANE: ROOM SETTINGS & ADMIN SUITE
+             ==================================================================== -->
+        <section class="workspace-section-pane d-none" id="pane-settings">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <div class="cartora-card p-4 p-md-5 mb-4">
+                <div class="d-flex align-items-center justify-content-between border-bottom pb-3 mb-4">
+                  <div>
+                    <h4 class="fw-bold mb-1">Administrative Control Suite</h4>
+                    <p class="text-secondary mb-0">Configure room operating mode, budget caps, and cart locking.</p>
+                  </div>
+                  <span class="cartora-badge badge-admin">
+                    <i data-lucide="shield" class="w-3 h-3"></i> Admin Only
+                  </span>
+                </div>
+
+                <form id="adminRoomSettingsForm" novalidate>
+                  <div id="adminSettingsPermissionNotice" class="alert alert-warning d-none mb-4 d-flex align-items-center gap-2" role="alert">
+                    <i data-lucide="shield-alert" class="w-5 h-5 flex-shrink-0"></i>
+                    <div>
+                      <strong>Admin Permission Required:</strong> You are viewing this room as a member. Only room administrators can modify operating mode, budget caps, or lock the shared cart.
+                    </div>
+                  </div>
+
+                  <!-- Basic Parameters -->
+                  <h6 class="fw-bold text-uppercase text-muted mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">Room Identity</h6>
+                  <div class="row g-3 mb-4">
+                    <div class="col-md-7">
+                      <label for="adminSettingsRoomName" class="form-label-cartora">Room Name *</label>
+                      <input type="text" class="form-control-cartora" id="adminSettingsRoomName" value="Apartment 4B Weekly Groceries" required>
+                    </div>
+                    <div class="col-md-5">
+                      <label for="adminSettingsCategory" class="form-label-cartora">Category</label>
+                      <select class="form-select-cartora" id="adminSettingsCategory">
+                        <option value="Grocery Shopping">Grocery Shopping</option>
+                        <option value="Hostel Shopping">Hostel Shopping</option>
+                        <option value="Family Shopping">Family Shopping</option>
+                        <option value="Office Supplies">Office Supplies</option>
+                        <option value="Party Shopping">Party Shopping</option>
+                        <option value="Travel Shopping">Travel Shopping</option>
+                        <option value="Custom Shopping">Custom Shopping</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label for="adminSettingsDesc" class="form-label-cartora">Description</label>
+                      <textarea class="form-control-cartora" id="adminSettingsDesc" rows="2">Shared grocery and pantry replenishment list for Apartment 4B roommates.</textarea>
+                    </div>
+                  </div>
+
+                  <!-- Operating Mode Toggle -->
+                  <h6 class="fw-bold text-uppercase text-muted mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">Operating Mode Selection</h6>
+                  <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                      <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100" style="margin:0;">
+                        <input type="radio" name="settingsOperatingMode" value="open" id="modeOpen" class="mt-1" style="accent-color: var(--primary);">
+                        <div>
+                          <div class="fw-bold text-primary mb-1">Open Mode</div>
+                          <small class="text-muted">Direct addition to cart without admin authorization required.</small>
+                        </div>
+                      </label>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 border-primary" style="margin:0;">
+                        <input type="radio" name="settingsOperatingMode" value="approval" id="modeApproval" checked class="mt-1" style="accent-color: var(--primary);">
+                        <div>
+                          <div class="fw-bold text-primary mb-1">Approval Mode</div>
+                          <small class="text-muted">Member additions require admin review in Pending Approvals queue.</small>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Budget & Free Delivery Limits -->
+                  <h6 class="fw-bold text-uppercase text-muted mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">Financial Thresholds & Budget Mode</h6>
+                  <div class="mb-3">
+                    <label class="cartora-switch">
+                      <input type="checkbox" id="adminSettingsBudgetEnabled" checked>
+                      <span class="cartora-slider"></span>
+                      <span class="fw-semibold">Enable Room Budget Tracking</span>
+                    </label>
+                  </div>
+                  <div id="adminSettingsBudgetContainer">
+                    <div class="row g-3 mb-3">
+                      <div class="col-md-6">
+                        <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 h-100" style="margin:0;">
+                          <input type="radio" name="adminSettingsBudgetMode" value="flexible" id="adminBudgetModeFlexible" checked class="mt-1" style="accent-color: var(--primary);">
+                          <div>
+                            <div class="fw-bold text-primary mb-1">Flexible Budget</div>
+                            <small class="text-muted">Allow exceeding budget with alert notifications dispatched at 80% and 100% capacity.</small>
+                          </div>
+                        </label>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 h-100 border-primary" style="margin:0;">
+                          <input type="radio" name="adminSettingsBudgetMode" value="strict" id="adminBudgetModeStrict" class="mt-1" style="accent-color: var(--primary);">
+                          <div>
+                            <div class="fw-bold text-primary mb-1">Strict Budget</div>
+                            <small class="text-muted">Prevent approved cart additions and approvals from exceeding room and member limits.</small>
+                          </div>
+                        </label>
+                      </div>
+                    </div>
+                    <div class="row g-3 mb-4">
+                      <div class="col-md-4">
+                        <label for="adminSettingsBudget" class="form-label-cartora">Room Budget (₹) *</label>
+                        <input type="number" class="form-control-cartora" id="adminSettingsBudget" value="500.00" min="0" step="10">
+                      </div>
+                      <div class="col-md-4">
+                        <label for="adminSettingsPerMemberBudget" class="form-label-cartora">Per-Member Limit (₹)</label>
+                        <input type="number" class="form-control-cartora" id="adminSettingsPerMemberBudget" value="125.00" min="0" step="10">
+                      </div>
+                      <div class="col-md-4">
+                        <label for="adminSettingsFreeDelivery" class="form-label-cartora">Free Delivery Goal (₹)</label>
+                        <input type="number" class="form-control-cartora" id="adminSettingsFreeDelivery" value="400.00" min="0" step="10">
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Cart Freeze / Lock -->
+                  <h6 class="fw-bold text-uppercase text-muted mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">Cart Lock Status</h6>
+                  <div class="p-3 rounded-3 border mb-4" style="background-color: var(--bg-subtle);">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <div>
+                        <div class="fw-bold mb-1">Lock Shared Cart</div>
+                        <small class="text-muted">When locked, members cannot add, edit, or delete items until the admin unlocks.</small>
+                      </div>
+                      <label class="cartora-switch">
+                        <input type="checkbox" id="adminCartLockSwitch">
+                        <span class="cartora-slider"></span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- Submit Settings -->
+                  <div class="d-flex justify-content-end gap-2 mb-4">
+                    <button type="submit" class="btn-cartora btn-primary-cartora" id="saveRoomSettingsBtn">
+                      <i data-lucide="save" class="w-4 h-4"></i> Save Settings
+                    </button>
+                  </div>
+                </form>
+
+                <!-- Danger Zone -->
+                <div class="p-4 rounded-3 border border-danger-subtle mt-4" style="background-color: rgba(239, 68, 68, 0.04);">
+                  <h6 class="fw-bold text-cartora-danger mb-2">Danger Zone</h6>
+                  <p class="text-secondary small mb-3">Administrative controls for ownership delegation, archiving, and deletion.</p>
+                  
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn-cartora btn-outline-cartora btn-sm-cartora" id="btnTransferOwnershipOpen" data-bs-toggle="modal" data-bs-target="#transferOwnershipModal">
+                      <i data-lucide="crown" class="w-4 h-4 text-warning"></i> Transfer Room Ownership...
+                    </button>
+                    <button type="button" class="btn-cartora btn-outline-cartora btn-sm-cartora" id="btnArchiveRoom">
+                      <i data-lucide="archive" class="w-4 h-4"></i> Archive Room
+                    </button>
+                    <button type="button" class="btn-cartora btn-danger-cartora btn-sm-cartora" id="btnDeleteRoom">
+                      <i data-lucide="trash-2" class="w-4 h-4"></i> Delete Room
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       MODALS: Add Item, Reject Reason, Transfer Ownership
+       ======================================================================== -->
+
+  <!-- Add Item Modal -->
+  <div class="modal fade" id="addItemModal" tabindex="-1" aria-labelledby="addItemModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="stat-icon primary" style="width: 36px; height: 36px;">
+              <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h5 class="modal-title fw-bold mb-0" id="addItemModalTitle">Add Product Item</h5>
+              <small class="text-muted">Add to active cart or request approval</small>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <form id="addItemForm" novalidate>
+          <div class="modal-body modal-body-cartora">
+            <div class="mb-3">
+              <label for="addItemName" class="form-label-cartora">Product Name *</label>
+              <input type="text" class="form-control-cartora" id="addItemName" placeholder="e.g. Organic Almond Milk (Unsweetened)" required>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="addItemCategory" class="form-label-cartora">Category *</label>
+                <select class="form-select-cartora" id="addItemCategory" required>
+                  <option value="Groceries" selected>Groceries</option>
+                  <option value="Beverages">Beverages</option>
+                  <option value="Snacks">Snacks</option>
+                  <option value="Household">Household</option>
+                  <option value="Tech & Office">Tech & Office</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="col-6">
+                <label for="addItemPriority" class="form-label-cartora">Priority</label>
+                <select class="form-select-cartora" id="addItemPriority">
+                  <option value="low">Low</option>
+                  <option value="medium" selected>Medium</option>
+                  <option value="high">High</option>
+                  <option value="urgent">Urgent</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="addItemPrice" class="form-label-cartora">Unit Price (₹) *</label>
+                <input type="number" class="form-control-cartora" id="addItemPrice" placeholder="4.99" min="0.01" step="0.01" required>
+              </div>
+              <div class="col-6">
+                <label for="addItemQty" class="form-label-cartora">Quantity *</label>
+                <input type="number" class="form-control-cartora" id="addItemQty" value="1" min="1" max="99" required>
+              </div>
+            </div>
+
+            <!-- Personal vs Shared Allocation Toggle -->
+            <div class="p-3 rounded-2 border mb-3" style="background-color: var(--bg-subtle);">
+              <label class="cartora-switch mb-2">
+                <input type="checkbox" id="itemIsShared" checked>
+                <span class="cartora-slider"></span>
+                <span class="fw-semibold" style="font-size: 0.875rem;">Shared Communal Item</span>
+              </label>
+              <small class="text-muted d-block">If unchecked, this expense is allocated exclusively to you in the expense splitter.</small>
+
+              <div id="personalMemberField" class="mt-2" style="display: none;">
+                <label for="addItemPersonalUser" class="form-label-cartora" style="font-size: 0.8125rem;">Allocate Personal Expense To:</label>
+                <select class="form-select-cartora" id="addItemPersonalUser">
+                  <option value="Alex Rivera" selected>Alex Rivera (You)</option>
+                  <option value="Sarah Lin">Sarah Lin</option>
+                  <option value="Marcus Vance">Marcus Vance</option>
+                  <option value="Elena Rostova">Elena Rostova</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="addItemImageUrl" class="form-label-cartora">Image URL (Optional)</label>
+              <input type="url" class="form-control-cartora" id="addItemImageUrl" placeholder="https://example.com/item.jpg">
+            </div>
+
+            <div class="mb-3">
+              <label for="addItemNotes" class="form-label-cartora">Notes or Brand Preference</label>
+              <input type="text" class="form-control-cartora" id="addItemNotes" placeholder="e.g. 64 fl oz unsweetened version only please">
+            </div>
+          </div>
+
+          <div class="modal-footer modal-footer-cartora">
+            <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn-cartora btn-primary-cartora">
+              <i data-lucide="check" class="w-4 h-4"></i> Add to Cart
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rejection Reason Modal -->
+  <div class="modal fade" id="rejectReasonModal" tabindex="-1" aria-labelledby="rejectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="stat-icon warning" style="width: 36px; height: 36px;">
+              <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h5 class="modal-title fw-bold mb-0" id="rejectModalTitle">Reject Item Request</h5>
+              <small class="text-cartora-warning" id="rejectItemTargetName">Rejecting item</small>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body modal-body-cartora">
+          <p class="text-secondary" style="font-size: 0.875rem;">
+            Provide a feedback reason so the requesting member understands why this product was not approved.
+          </p>
+
+          <div class="mb-3">
+            <label for="rejectReasonPreset" class="form-label-cartora">Standard Reason</label>
+            <select class="form-select-cartora" id="rejectReasonPreset">
+              <option value="Room budget ceiling reached">Room budget ceiling reached</option>
+              <option value="Duplicate item already in cart">Duplicate item already in cart</option>
+              <option value="Non-essential item; please resubmit next cycle">Non-essential item; please resubmit next cycle</option>
+              <option value="Brand unavailable at our local supermarket">Brand unavailable at our local supermarket</option>
+              <option value="Other / Custom Reason">Other / Custom Reason</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="rejectReasonNotes" class="form-label-cartora">Custom Admin Note (Optional)</label>
+            <textarea class="form-control-cartora" id="rejectReasonNotes" rows="2" placeholder="Explain the decision or suggest an affordable alternative..."></textarea>
+          </div>
+        </div>
+
+        <div class="modal-footer modal-footer-cartora">
+          <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn-cartora btn-danger-cartora" id="btnConfirmRejectItem">
+            Confirm Rejection
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Transfer Ownership Modal -->
+  <div class="modal fade" id="transferOwnershipModal" tabindex="-1" aria-labelledby="transferModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="stat-icon info" style="width: 36px; height: 36px;">
+              <i data-lucide="crown" class="w-5 h-5"></i>
+            </div>
+            <h5 class="modal-title fw-bold mb-0" id="transferModalTitle">Transfer Ownership</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body modal-body-cartora">
+          <p class="text-secondary" style="font-size: 0.875rem;">
+            Select a room member to transfer administrative privileges to. You will become a standard member.
+          </p>
+          <div class="mb-3">
+            <label for="newAdminSelect" class="form-label-cartora">New Room Administrator</label>
+            <select class="form-select-cartora" id="newAdminSelect">
+              <option value="Sarah Lin">Sarah Lin</option>
+              <option value="Marcus Vance">Marcus Vance</option>
+              <option value="Elena Rostova">Elena Rostova</option>
+            </select>
+          </div>
+          <div class="p-2 rounded border" style="background-color: var(--bg-subtle); font-size: 0.75rem; color: var(--text-muted);">
+            <i data-lucide="info" class="w-3 h-3 text-cartora-primary"></i> Administrative permissions are enforced by Room Admin Level Security.
+          </div>
+        </div>
+
+        <div class="modal-footer modal-footer-cartora">
+          <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" id="btnConfirmTransferOwnership" class="btn-cartora btn-primary-cartora">
+            Transfer Ownership
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle & Lucide -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Supabase JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Cartora Core JS -->
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/repository.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/room-service.js"></script>
+  <script src="js/invitation-service.js"></script>
+  <script src="js/membership-service.js"></script>
+  <script src="js/products-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/permissions.js"></script>
+  <script src="js/realtime-service.js"></script>
+  <script src="js/cart-service.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cartora-ui.js"></script>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item active" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+</body>
+</html>

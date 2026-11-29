@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartora — Shop smarter. Together.</title>
+  <meta name="description" content="One Room. One Cart. Multiple Members. Collaborative shopping, room-based cart management, budget tracking, and real-time expense splitting.">
+
+  <!-- Google Fonts: Inter & JetBrains Mono (Modern Bold Sans-Serif, No Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora Design System CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Luxury Reference Specification CSS -->
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. STICKY LUXURY HEADER & NAVIGATION
+       ======================================================================== -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <!-- CARTORA Logo & Wordmark (Modern Bold Sans-Serif) -->
+      <a href="index.html" class="luxury-brand-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="32" height="32" fill="none">
+          <rect width="36" height="36" rx="9" fill="url(#logoGoldGrad)" />
+          <path d="M9 12h3.8l2.7 10.8a1.5 1.5 0 0 0 1.45 1.2h10.9a1.5 1.5 0 0 0 1.45-1.14L30.7 16.5H13.8" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="17.5" cy="27.5" r="2" fill="#080808" />
+          <circle cx="27.5" cy="27.5" r="2" fill="#080808" />
+          <defs>
+            <linearGradient id="logoGoldGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#E8D5B5" />
+              <stop offset="0.5" stop-color="#C5A572" />
+              <stop offset="1" stop-color="#9F7E49" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="luxury-brand-title text-gold-gradient">CARTORA</span>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="luxury-search-bar d-none d-md-block">
+        <i data-lucide="search" class="w-4 h-4 luxury-search-icon"></i>
+        <input type="text" id="luxurySearchInput" class="luxury-search-input" placeholder="Search products, rooms, collections..." aria-label="Search">
+        <span class="luxury-search-shortcut">/</span>
+      </div>
+
+      <!-- Header Action Icons -->
+      <div class="luxury-header-actions">
+        <!-- Supabase Status Pill -->
+        <span class="supabase-status-pill badge px-2 py-1 me-1 d-none d-xl-inline-flex" title="Supabase Database Status"></span>
+
+        <!-- Mobile Search Trigger Button (visible on mobile < md) -->
+        <button type="button" class="luxury-header-icon-btn d-md-none" id="mobileSearchTriggerBtn" title="Search Products" aria-label="Search">
+          <i data-lucide="search" class="w-4 h-4"></i>
+        </button>
+
+        <!-- Theme Switcher (Midnight Black / Ivory White) -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme">
+          <span class="theme-icon-container"><i data-lucide="moon" class="w-4 h-4"></i></span>
+        </button>
+
+        <!-- Notification Bell with Unread Dot -->
+        <a href="notifications.html" class="luxury-header-icon-btn text-decoration-none" id="headerNotifBtn" title="Notifications" aria-label="Notifications">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse">3</span>
+        </a>
+
+        <!-- Wishlist Icon with Dynamic Counter -->
+        <a href="wishlist.html" class="luxury-header-icon-btn text-decoration-none" title="Saved Wishlist" aria-label="Wishlist">
+          <i data-lucide="heart" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse luxury-wishlist-count">2</span>
+        </a>
+
+        <!-- Cart Icon with Dynamic Counter -->
+        <a href="cart.html" class="luxury-header-icon-btn text-decoration-none" title="Collaborative Room Cart" aria-label="Cart">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse luxury-cart-count">3</span>
+        </a>
+
+        <!-- User Profile Pill / Login -->
+        <a href="login.html" class="btn-gold-outline py-1 px-3 d-none d-sm-inline-flex" style="font-size: 0.85rem;">
+          <i data-lucide="user" class="w-4 h-4"></i> Sign In
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN PAGE CONTENT
+       ======================================================================== -->
+  <main class="page-luxury-content">
+    <div class="container">
+
+      <!-- ====================================================================
+           2. HERO BANNER — "Shop smarter. Together." WITH REALISTIC BLACK HEADPHONES
+           ==================================================================== -->
+      <section class="hero-headphone-section p-4 p-md-5">
+        <div class="row align-items-center g-4">
+          <!-- Banner Typography & CTAs -->
+          <div class="col-lg-6 z-1">
+            <div class="hero-headphone-badge">
+              <i data-lucide="sparkles" class="w-3 h-3 text-warning"></i> UP TO 40% OFF (DEMO)
+            </div>
+            <h1 class="hero-headphone-title">
+              Shop smarter. <span class="text-gold-gradient">Together.</span>
+            </h1>
+            <p class="hero-headphone-subtext">
+              One Room. One Cart. Multiple Members. Collaborative shopping, room-based cart management, budget tracking, and real-time expense splitting.
+            </p>
+
+            <div class="hero-price-tag">
+              <span class="hero-price-current">₹2,499</span>
+              <span class="hero-price-original">₹3,999</span>
+              <span class="hero-discount-pill">SAVE 38% (DEMO)</span>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <button class="btn-gold-luxury" onclick="document.getElementById('trending-products').scrollIntoView({behavior: 'smooth'})">
+                <span>Explore Collection</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <button class="btn-gold-outline" data-bs-toggle="modal" data-bs-target="#createRoomModal">
+                <i data-lucide="plus-circle" class="w-4 h-4"></i> Create a Room
+              </button>
+            </div>
+          </div>
+
+          <!-- Realistic Black Headphones with Champagne Gold Lighting -->
+          <div class="col-lg-6 hero-visual-col">
+            <div class="hero-headphone-img-wrapper">
+              <img src="assets/images/hero-headphones-realistic.png?v=3.6" alt="Realistic Black Headphones with Champagne Gold Lighting" class="w-100 h-auto">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           3. FLASH DEALS, COUPONS, REWARDS & GROUP BUY CARDS
+           ==================================================================== -->
+      <section class="mb-5">
+        <div class="row g-3">
+          <!-- Card 1: Flash Deals -->
+          <div class="col-6 col-md-3">
+            <div class="quick-action-card" id="quickActionFlashDeals">
+              <div class="quick-action-icon-box">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="quick-action-title">Flash Deals <span class="badge demo-data-badge">Demo</span></h6>
+                <p class="quick-action-subtitle">Ends in 03h 45m</p>
+              </div>
+              <span class="quick-action-pill d-none d-xl-inline-block">50% Off (Demo)</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Coupons -->
+          <div class="col-6 col-md-3">
+            <div class="quick-action-card" id="quickActionCoupons">
+              <div class="quick-action-icon-box">
+                <i data-lucide="ticket" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="quick-action-title">Coupons <span class="badge demo-data-badge">Demo</span></h6>
+                <p class="quick-action-subtitle">Extra ₹500 Off</p>
+              </div>
+              <span class="quick-action-pill d-none d-xl-inline-block">Demo Voucher</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Rewards -->
+          <div class="col-6 col-md-3">
+            <div class="quick-action-card" id="quickActionRewards">
+              <div class="quick-action-icon-box">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="quick-action-title">Rewards <span class="badge demo-data-badge">Demo</span></h6>
+                <p class="quick-action-subtitle">2,450 Gold Pts</p>
+              </div>
+              <span class="quick-action-pill d-none d-xl-inline-block">Noir (Demo)</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Group Buy -->
+          <div class="col-6 col-md-3">
+            <div class="quick-action-card" id="quickActionGroupBuy">
+              <div class="quick-action-icon-box">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="quick-action-title">Group Buy</h6>
+                <p class="quick-action-subtitle">Team Up & Save</p>
+              </div>
+              <span class="quick-action-pill d-none d-xl-inline-block">Room Collab</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           4. PRODUCT CARDS: HEADPHONES ₹2,499, SNEAKERS ₹3,999, WATCHES ₹6,499
+           ==================================================================== -->
+      <section id="trending-products" class="mb-5">
+        <div class="d-flex align-items-end justify-content-between mb-4">
+          <div>
+            <span class="text-uppercase fw-bold text-gold-gradient" style="font-size: 0.8rem; letter-spacing: 0.1em;">Curated Selections</span>
+            <h2 class="font-sans-bold mb-0" style="font-size: 2rem;">Trending Products</h2>
+          </div>
+          <span class="badge py-1 px-3 text-muted" style="border: 1px solid var(--border-color); font-size: 0.75rem;">
+            Trending Now • Ready for Shared Cart
+          </span>
+        </div>
+
+        <div class="row g-4" id="trendingProductsGrid">
+          <!-- Card 1: Headphones ₹2,499 -->
+          <div class="col-12 col-md-4">
+            <div class="luxury-product-card glass-panel-luxury" data-product-id="prod-headphones">
+              <div class="product-img-wrapper">
+                <span class="product-card-badge">POPULAR</span>
+                <span class="photo-verified-pill" title="Verified camera photograph under CC BY 4.0">
+                  <i data-lucide="camera" class="w-3 h-3"></i> Real Photo
+                </span>
+                <button type="button" class="product-wishlist-btn" data-product-id="prod-headphones" aria-label="Save to Wishlist">
+                  <i data-lucide="heart" class="w-4 h-4"></i>
+                </button>
+                <img src="assets/images/product-headphones.jpg?v=3.6" alt="Sony WH-1000XM3 Headphones" loading="lazy">
+              </div>
+              <div class="product-card-body">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="product-category-subhead">SONY • Audio & Acoustics</span>
+                  <span class="badge photo-license-badge">CC BY 4.0</span>
+                </div>
+                <h3 class="product-card-title" title="Sony WH-1000XM3 Wireless Noise Cancelling Headphones">Sony WH-1000XM3 Headphones</h3>
+                <p class="product-card-subtitle text-muted text-truncate mb-2" style="font-size: 0.78rem;">Industry-leading wireless active noise cancellation</p>
+                <div class="product-rating-row">
+                  <div class="d-flex align-items-center gap-1">
+                    <i data-lucide="star" class="w-3.5 h-3.5 product-star-gold"></i>
+                  </div>
+                  <span class="text-muted" style="font-size: 0.78rem;">Demo Rating: 4.9 (284 demo reviews)</span>
+                </div>
+                <div class="product-price-row">
+                  <span class="product-current-price">₹2,499</span>
+                  <span class="product-old-price">₹3,999</span>
+                  <span class="product-discount-tag">38% OFF (Demo Discount)</span>
+                </div>
+                <button type="button" class="btn-add-to-cart-luxury" data-product-id="prod-headphones">
+                  <i data-lucide="shopping-bag" class="w-4 h-4"></i> Add to Room Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Sneakers ₹3,999 -->
+          <div class="col-12 col-md-4">
+            <div class="luxury-product-card glass-panel-luxury" data-product-id="prod-sneakers">
+              <div class="product-img-wrapper">
+                <span class="product-card-badge">TRENDING</span>
+                <span class="photo-verified-pill" title="Verified camera photograph under CC BY-SA 4.0">
+                  <i data-lucide="camera" class="w-3 h-3"></i> Real Photo
+                </span>
+                <button type="button" class="product-wishlist-btn" data-product-id="prod-sneakers" aria-label="Save to Wishlist">
+                  <i data-lucide="heart" class="w-4 h-4"></i>
+                </button>
+                <img src="assets/images/product-sneakers.jpg?v=3.6" alt="Nike Air Jordan 1 Low Sneakers" loading="lazy">
+              </div>
+              <div class="product-card-body">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="product-category-subhead">NIKE • Footwear & Style</span>
+                  <span class="badge photo-license-badge">CC BY-SA 4.0</span>
+                </div>
+                <h3 class="product-card-title" title="Nike Air Jordan 1 Low Retro Sneakers">Nike Air Jordan 1 Low Sneakers</h3>
+                <p class="product-card-subtitle text-muted text-truncate mb-2" style="font-size: 0.78rem;">Timeless silhouette with encapsulated Air cushioning</p>
+                <div class="product-rating-row">
+                  <div class="d-flex align-items-center gap-1">
+                    <i data-lucide="star" class="w-3.5 h-3.5 product-star-gold"></i>
+                  </div>
+                  <span class="text-muted" style="font-size: 0.78rem;">Demo Rating: 4.8 (192 demo reviews)</span>
+                </div>
+                <div class="product-price-row">
+                  <span class="product-current-price">₹3,999</span>
+                  <span class="product-old-price">₹5,499</span>
+                  <span class="product-discount-tag">27% OFF (Demo Discount)</span>
+                </div>
+                <button type="button" class="btn-add-to-cart-luxury" data-product-id="prod-sneakers">
+                  <i data-lucide="shopping-bag" class="w-4 h-4"></i> Add to Room Cart
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Watches ₹6,499 -->
+          <div class="col-12 col-md-4">
+            <div class="luxury-product-card glass-panel-luxury" data-product-id="prod-watches">
+              <div class="product-img-wrapper">
+                <span class="product-card-badge">FEATURED</span>
+                <span class="photo-verified-pill" title="Verified camera photograph under CC BY 2.0">
+                  <i data-lucide="camera" class="w-3 h-3"></i> Real Photo
+                </span>
+                <button type="button" class="product-wishlist-btn" data-product-id="prod-watches" aria-label="Save to Wishlist">
+                  <i data-lucide="heart" class="w-4 h-4"></i>
+                </button>
+                <img src="assets/images/product-watches.jpg?v=3.6" alt="Fossil Neutra Chronograph Watches" loading="lazy">
+              </div>
+              <div class="product-card-body">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                  <span class="product-category-subhead">FOSSIL • Accessories & Horology</span>
+                  <span class="badge photo-license-badge">CC BY 2.0</span>
+                </div>
+                <h3 class="product-card-title" title="Fossil Neutra Chronograph Amber Glass Watch">Fossil Neutra Chronograph Watches</h3>
+                <p class="product-card-subtitle text-muted text-truncate mb-2" style="font-size: 0.78rem;">Amber crystal with precision chronograph movement</p>
+                <div class="product-rating-row">
+                  <div class="d-flex align-items-center gap-1">
+                    <i data-lucide="star" class="w-3.5 h-3.5 product-star-gold"></i>
+                  </div>
+                  <span class="text-muted" style="font-size: 0.78rem;">Demo Rating: 5.0 (146 demo reviews)</span>
+                </div>
+                <div class="product-price-row">
+                  <span class="product-current-price">₹6,499</span>
+                  <span class="product-old-price">₹8,999</span>
+                  <span class="product-discount-tag">28% OFF (Demo Discount)</span>
+                </div>
+                <button type="button" class="btn-add-to-cart-luxury" data-product-id="prod-watches">
+                  <i data-lucide="shopping-bag" class="w-4 h-4"></i> Add to Room Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           5. CREATE A ROOM COLLABORATIVE BANNER
+           ==================================================================== -->
+      <section class="create-room-banner-luxury">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8 z-1">
+            <div class="room-banner-badge">
+              <i data-lucide="layers" class="w-3 h-3 text-warning"></i> Collaborative Shopping Rooms
+            </div>
+            <h2 class="room-banner-title">
+              One Room. One Cart. Multiple Members.
+            </h2>
+            <p class="room-banner-desc">
+              Pool items seamlessly into a single unified shopping cart. Invite family, friends, or roommates, monitor individual spending caps, approve items in real time, and split final expenses effortlessly.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <button class="btn-gold-luxury" data-bs-toggle="modal" data-bs-target="#createRoomModal">
+                <i data-lucide="plus-circle" class="w-4 h-4"></i> Create a Room
+              </button>
+              <button class="btn-gold-outline" data-bs-toggle="modal" data-bs-target="#joinRoomModal">
+                <i data-lucide="hash" class="w-4 h-4"></i> Join with Code (CART-4092)
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-4 text-center z-1">
+            <div class="p-4 rounded-4" style="background: rgba(197, 165, 114, 0.08); border: 1px solid rgba(197, 165, 114, 0.3);">
+              <i data-lucide="shield-check" class="w-10 h-10 text-gold-gradient mb-2"></i>
+              <h5 class="fw-bold text-white mb-1">Host Controlled</h5>
+              <p class="text-muted small mb-0">Role-based item approvals, locked budgets, and Supabase RLS security.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           6. SHARE CART, GET UPDATES & SPLIT EXPENSES (3-PILLAR FEATURE SECTION)
+           ==================================================================== -->
+      <section class="mb-5">
+        <div class="text-center mb-4">
+          <span class="text-uppercase fw-bold text-gold-gradient" style="font-size: 0.8rem; letter-spacing: 0.1em;">Collaborative Workflow</span>
+          <h2 class="font-sans-bold mb-2" style="font-size: 2.2rem;">How Cartora Works</h2>
+          <p class="text-muted mx-auto" style="max-width: 540px;">Experience friction-free shopping with complete transparency and real-time coordination.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Pillar 1: Share Cart -->
+          <div class="col-md-4">
+            <div class="feature-pillar-card glass-panel-luxury">
+              <div class="feature-pillar-icon-box">
+                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+              </div>
+              <h4 class="feature-pillar-title">Share Cart</h4>
+              <p class="feature-pillar-desc">
+                No more chaotic link pastes or repeated orders. Everyone contributes their preferred items to a single, real-time interactive room basket.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pillar 2: Get Updates -->
+          <div class="col-md-4">
+            <div class="feature-pillar-card glass-panel-luxury">
+              <div class="feature-pillar-icon-box">
+                <i data-lucide="bell-ring" class="w-6 h-6"></i>
+              </div>
+              <h4 class="feature-pillar-title">Get Updates</h4>
+              <p class="feature-pillar-desc">
+                Stay synchronized with live room activity. Instant alerts notify you when items are proposed, approved, edited, or when budget limits are approached.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pillar 3: Split Expenses -->
+          <div class="col-md-4">
+            <div class="feature-pillar-card glass-panel-luxury">
+              <div class="feature-pillar-icon-box">
+                <i data-lucide="pie-chart" class="w-6 h-6"></i>
+              </div>
+              <h4 class="feature-pillar-title">Split Expenses</h4>
+              <p class="feature-pillar-desc">
+                Automated budget tracking distributes delivery costs, calculates per-member contributions, and eliminates after-purchase payment confusion.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           7. WISHLIST, ORDERS, RETURNS & SUPPORT CARDS
+           ==================================================================== -->
+      <section class="mb-5">
+        <div class="row g-3">
+          <!-- Card 1: Wishlist -->
+          <div class="col-6 col-lg-3">
+            <div class="service-nav-card glass-panel-luxury cursor-pointer" id="serviceCardWishlist" onclick="window.location.href='wishlist.html'">
+              <div class="service-nav-icon-box">
+                <i data-lucide="heart" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="service-nav-title">Wishlist</h6>
+                <p class="service-nav-subtitle"><span class="luxury-wishlist-count">2</span> Saved Items</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Orders -->
+          <div class="col-6 col-lg-3">
+            <div class="service-nav-card glass-panel-luxury cursor-pointer" id="serviceCardOrders" onclick="window.location.href='orders.html'">
+              <div class="service-nav-icon-box">
+                <i data-lucide="package" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="service-nav-title">Orders</h6>
+                <p class="service-nav-subtitle">Active Deliveries</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Returns -->
+          <div class="col-6 col-lg-3">
+            <div class="service-nav-card glass-panel-luxury cursor-pointer" id="serviceCardReturns" onclick="window.location.href='help.html'">
+              <div class="service-nav-icon-box">
+                <i data-lucide="rotate-ccw" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="service-nav-title">Returns</h6>
+                <p class="service-nav-subtitle">30-Day White Glove</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Support -->
+          <div class="col-6 col-lg-3">
+            <div class="service-nav-card glass-panel-luxury cursor-pointer" id="serviceCardSupport" onclick="window.location.href='help.html'">
+              <div class="service-nav-icon-box">
+                <i data-lucide="headset" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h6 class="service-nav-title">Support</h6>
+                <p class="service-nav-subtitle">24/7 Concierge</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       8. FLOATING BOTTOM NAVIGATION DOCK (Home, Rooms, Cart, Orders, Profile)
+       ======================================================================== -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item active" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" id="bottomNavOrders" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge" style="background: var(--gold-primary); color: #080808;">1</span>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="py-4 border-top border-subtle" style="background: var(--bg-surface);">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 text-muted small">
+      <div class="d-flex align-items-center gap-2">
+        <span class="fw-bold text-gold-gradient">CARTORA</span>
+        <span>— Shop smarter. Together.</span>
+      </div>
+      <div>
+        <span>Default Currency: <strong>INR (₹)</strong> • Collaborative Cart Platform</span>
+      </div>
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <a href="about.html" class="text-muted text-decoration-none">About</a>
+        <a href="help.html" class="text-muted text-decoration-none">Help &amp; Support</a>
+        <a href="privacy.html" class="text-muted text-decoration-none">Privacy</a>
+        <a href="terms.html" class="text-muted text-decoration-none">Terms</a>
+        <a href="join.html" class="text-muted text-decoration-none">Join Room</a>
+        <a href="dashboard.html" class="text-muted text-decoration-none">Dashboard</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODALS: PRESERVED CARTORA BACKEND & ROOM FUNCTIONALITY
+       ======================================================================== -->
+
+  <!-- Create Room Modal (Atomic Room, Membership & Settings Creation) -->
+  <div class="modal fade" id="createRoomModal" tabindex="-1" aria-labelledby="createRoomModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-content-cartora glass-panel-luxury">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="quick-action-icon-box" style="width: 38px; height: 38px;">
+              <i data-lucide="plus-circle" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h5 class="modal-title fw-bold mb-0 text-gold-gradient" id="createRoomModalLabel">Create Collaborative Room</h5>
+              <small class="text-muted">You will automatically become the room owner & admin</small>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <form id="createRoomForm" novalidate>
+          <div class="modal-body modal-body-cartora" style="max-height: 70vh; overflow-y: auto;">
+
+            <!-- Section 1: Basic Info -->
+            <h6 class="fw-bold text-uppercase text-gold-gradient mb-3" style="font-size: 0.75rem; letter-spacing: 0.08em;">1. Room Essentials</h6>
+            <div class="row g-3 mb-4">
+              <div class="col-md-8">
+                <label for="roomName" class="form-label-cartora">Room Name *</label>
+                <input type="text" class="form-control-cartora" id="roomName" placeholder="e.g. Weekend Gadget Group Buy" required>
+              </div>
+              <div class="col-md-4">
+                <label for="roomCategory" class="form-label-cartora">Category *</label>
+                <select class="form-select-cartora" id="roomCategory" required>
+                  <option value="" selected disabled>Select Category</option>
+                  <option value="Electronics">Electronics & Audio</option>
+                  <option value="Footwear">Footwear & Sneakers</option>
+                  <option value="Watches">Watches & Horology</option>
+                  <option value="Household">Household & Essentials</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="roomDescription" class="form-label-cartora">Room Description</label>
+                <textarea class="form-control-cartora" id="roomDescription" rows="2" placeholder="Explain the room goal, shared budget notes, or delivery instructions..."></textarea>
+              </div>
+              <div class="col-md-6">
+                <label for="roomDeadline" class="form-label-cartora">Shopping Deadline</label>
+                <input type="date" class="form-control-cartora" id="roomDeadline" value="2026-12-31">
+              </div>
+              <div class="col-md-6">
+                <label for="roomMemberLimit" class="form-label-cartora">Max Member Limit</label>
+                <input type="number" class="form-control-cartora" id="roomMemberLimit" value="8" min="2" max="50">
+              </div>
+            </div>
+
+            <!-- Section 2: Room Mode -->
+            <h6 class="fw-bold text-uppercase text-gold-gradient mb-3" style="font-size: 0.75rem; letter-spacing: 0.08em;">2. Room Mode</h6>
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100" style="margin:0;">
+                  <input type="radio" name="roomMode" value="open" class="mt-1" style="accent-color: var(--gold-primary);">
+                  <div>
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <strong class="text-primary">Open Mode</strong>
+                      <span class="cartora-badge badge-open-mode">Direct Add</span>
+                    </div>
+                    <small class="text-muted">Members can directly add items to the cart. Admin retains right to edit or delete any item.</small>
+                  </div>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 border-primary" style="margin:0;">
+                  <input type="radio" name="roomMode" value="approval" checked class="mt-1" style="accent-color: var(--gold-primary);">
+                  <div>
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <strong class="text-primary">Approval Mode</strong>
+                      <span class="cartora-badge badge-approval-mode">Recommended</span>
+                    </div>
+                    <small class="text-muted">Members submit item requests. Items enter the final cart only after host review.</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Section 3: Budget Settings -->
+            <h6 class="fw-bold text-uppercase text-gold-gradient mb-3" style="font-size: 0.75rem; letter-spacing: 0.08em;">3. Budget & Delivery Settings</h6>
+            <div class="mb-3">
+              <label class="cartora-switch">
+                <input type="checkbox" id="budgetEnabled" checked>
+                <span class="cartora-slider"></span>
+                <span class="fw-semibold">Enable Room Budget Tracking</span>
+              </label>
+            </div>
+            <div id="budgetFieldsContainer" class="row g-3 mb-4">
+              <div class="col-md-4">
+                <label for="roomBudgetAmount" class="form-label-cartora">Maximum Room Budget (₹) *</label>
+                <input type="number" class="form-control-cartora" id="roomBudgetAmount" value="25000.00" min="1" step="100">
+              </div>
+              <div class="col-md-4">
+                <label for="roomPerMemberBudget" class="form-label-cartora">Per-Member Limit (₹)</label>
+                <input type="number" class="form-control-cartora" id="roomPerMemberBudget" value="5000.00" min="0" step="50" placeholder="Optional per-member cap">
+              </div>
+              <div class="col-md-4">
+                <label for="freeDeliveryThreshold" class="form-label-cartora">Free Delivery Threshold (₹)</label>
+                <input type="number" class="form-control-cartora" id="freeDeliveryThreshold" value="3000.00" min="0" step="100">
+              </div>
+
+              <!-- Budget Mode Selection -->
+              <div class="col-12 mt-2">
+                <label class="form-label-cartora mb-2">Budget Mode</label>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 h-100" style="margin:0;">
+                      <input type="radio" name="roomBudgetMode" value="flexible" checked class="mt-1" style="accent-color: var(--gold-primary);">
+                      <div>
+                        <div class="d-flex align-items-center gap-2 mb-1">
+                          <strong class="text-primary">Flexible Budget</strong>
+                          <span class="cartora-badge badge-open-mode">Soft Cap</span>
+                        </div>
+                        <small class="text-muted">Allow exceeding budget with alert notifications at 80% and 100% capacity.</small>
+                      </div>
+                    </label>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="cartora-card p-3 d-flex align-items-start gap-3 cursor-pointer w-100 h-100" style="margin:0;">
+                      <input type="radio" name="roomBudgetMode" value="strict" class="mt-1" style="accent-color: var(--gold-primary);">
+                      <div>
+                        <div class="d-flex align-items-center gap-2 mb-1">
+                          <strong class="text-primary">Strict Budget</strong>
+                          <span class="cartora-badge badge-admin">Hard Ceiling</span>
+                        </div>
+                        <small class="text-muted">Prevent approved cart totals and member limits from exceeding budget.</small>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: Member Permissions -->
+            <h6 class="fw-bold text-uppercase text-gold-gradient mb-3" style="font-size: 0.75rem; letter-spacing: 0.08em;">4. Member Permissions</h6>
+            <div class="row g-2 mb-4">
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permEditOwn" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Allow members to edit own items</span>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permDeleteOwn" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Allow members to delete own items</span>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permComments" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Allow item comments & notes</span>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permVoting" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Allow product voting</span>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permJoinApproval" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Require admin approval to join room</span>
+                </label>
+              </div>
+              <div class="col-md-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="permInvites" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.875rem;">Allow members to invite peers</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Section 5: Admin Notifications -->
+            <h6 class="fw-bold text-uppercase text-gold-gradient mb-3" style="font-size: 0.75rem; letter-spacing: 0.08em;">5. Notification Preferences</h6>
+            <div class="mb-3">
+              <label class="cartora-switch">
+                <input type="checkbox" id="notifMasterToggle" checked>
+                <span class="cartora-slider"></span>
+                <span class="fw-semibold">Master Notifications Toggle</span>
+              </label>
+            </div>
+            <div class="row g-2">
+              <div class="col-sm-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="notifItemAdd" class="child-notif-toggle" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.8125rem;">Member adds item</span>
+                </label>
+              </div>
+              <div class="col-sm-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="notifItemEdit" class="child-notif-toggle" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.8125rem;">Member edits item</span>
+                </label>
+              </div>
+              <div class="col-sm-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="notifItemRemove" class="child-notif-toggle" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.8125rem;">Member removes item</span>
+                </label>
+              </div>
+              <div class="col-sm-6">
+                <label class="d-flex align-items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="notifMemberJoin" class="child-notif-toggle" checked style="accent-color: var(--gold-primary);">
+                  <span style="font-size: 0.8125rem;">New member joins</span>
+                </label>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="modal-footer modal-footer-cartora">
+            <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn-gold-luxury">
+              <i data-lucide="check" class="w-4 h-4"></i> Create Room
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Join Room Modal -->
+  <div class="modal fade" id="joinRoomModal" tabindex="-1" aria-labelledby="joinRoomModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora glass-panel-luxury">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="quick-action-icon-box" style="width: 38px; height: 38px;">
+              <i data-lucide="log-in" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h5 class="modal-title fw-bold mb-0 text-gold-gradient" id="joinRoomModalLabel">Join Shopping Room</h5>
+              <small class="text-muted">Enter code or paste room invite link</small>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <form id="joinRoomForm" novalidate>
+          <div class="modal-body modal-body-cartora">
+            <div class="mb-3">
+              <label for="joinRoomCode" class="form-label-cartora">Room Code *</label>
+              <div class="input-group">
+                <input type="text" class="form-control-cartora text-uppercase" id="joinRoomCode" placeholder="CART-4092" maxlength="9" style="font-family: var(--font-family-mono); font-weight: 700; font-size: 1.1rem; letter-spacing: 0.05em;" required>
+              </div>
+              <small class="text-muted mt-1 d-block">Demo code available: <strong>CART-4092</strong> or <strong>CART-8821</strong></small>
+            </div>
+
+            <div class="mb-3">
+              <label for="joinRoomPassword" class="form-label-cartora">Room Password (Optional)</label>
+              <input type="password" class="form-control-cartora" id="joinRoomPassword" placeholder="Leave empty if room is open">
+            </div>
+
+            <div class="p-3 rounded-3" style="background-color: var(--bg-subtle); border: 1px solid var(--border-color);">
+              <div class="d-flex align-items-center gap-2 mb-1">
+                <i data-lucide="link" class="w-4 h-4 text-gold-gradient"></i>
+                <span class="fw-bold" style="font-size: 0.8125rem;">Invitation Link Support</span>
+              </div>
+              <small class="text-muted d-block">Direct URLs seamlessly decrypt metadata and redirect to room authorization.</small>
+            </div>
+          </div>
+
+          <div class="modal-footer modal-footer-cartora">
+            <button type="button" class="btn-cartora btn-secondary-cartora" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn-gold-luxury">
+              <i data-lucide="arrow-right" class="w-4 h-4"></i> Join Room
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Future Feature Modal -->
+  <div class="modal fade" id="futureFeatureModal" tabindex="-1" aria-labelledby="futureFeatureTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-cartora glass-panel-luxury">
+        <div class="modal-header modal-header-cartora">
+          <div class="d-flex align-items-center gap-2">
+            <div class="quick-action-icon-box" style="width: 38px; height: 38px;">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h5 class="modal-title fw-bold mb-0 text-gold-gradient" id="futureFeatureTitle">Planned Feature</h5>
+              <span id="futureFeaturePhaseBadge" class="phase-badge phase-badge-future mt-1">Upcoming Module</span>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body modal-body-cartora">
+          <p id="futureFeatureDesc" class="text-secondary" style="font-size: 0.9375rem; line-height: 1.5;">
+            This module interface is in preliminary architecture.
+          </p>
+          <div class="p-3 rounded-3 border" style="background-color: var(--bg-subtle);">
+            <div class="d-flex align-items-center gap-2 mb-1">
+              <i data-lucide="shield-alert" class="w-4 h-4 text-warning"></i>
+              <strong style="font-size: 0.8125rem;">Backend Integration In Progress</strong>
+            </div>
+            <small class="text-muted">Collaborative room carts and local syncing are fully live. Automated logistics and external fulfillment are scheduled for the next milestone.</small>
+          </div>
+        </div>
+        <div class="modal-footer modal-footer-cartora">
+          <button type="button" class="btn-gold-luxury" data-bs-dismiss="modal">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Lucide Icons (Online fallback & Local self-contained icons) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/lucide-local.js"></script>
+
+  <!-- Supabase JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Cartora Core JS -->
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/repository.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/room-service.js"></script>
+  <script src="js/invitation-service.js"></script>
+  <script src="js/membership-service.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/products-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/realtime-service.js"></script>
+  <script src="js/cart-service.js"></script>
+  <script src="js/luxury-interactions.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Connect Landing Page Join Form redirect
+      const joinForm = document.getElementById('joinRoomForm');
+      if (joinForm) {
+        joinForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (!Validation.validateJoinRoom(joinForm)) return;
+          const code = joinForm.querySelector('#joinRoomCode').value.trim().toUpperCase();
+          const room = StorageManager.getRoomByCode(code);
+          if (room) {
+            Utils.showToast('Room Found!', `Entering room ${room.code}...`, 'success');
+            setTimeout(() => {
+              window.location.href = `room.html?code=${room.code}`;
+            }, 600);
+          } else {
+            Validation.setFieldState(joinForm.querySelector('#joinRoomCode'), false, `Room code ${code} not found. Try CART-4092.`);
+          }
+        });
+      }
+
+      // Connect Landing Page Create Room Form
+      const createForm = document.getElementById('createRoomForm');
+      if (createForm) {
+        const budgetToggle = createForm.querySelector('#budgetEnabled');
+        const budgetFields = createForm.querySelector('#budgetFieldsContainer');
+        if (budgetToggle && budgetFields) {
+          budgetToggle.addEventListener('change', (e) => {
+            budgetFields.style.display = e.target.checked ? 'flex' : 'none';
+          });
+        }
+
+        createForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (!Validation.validateCreateRoom(createForm)) return;
+          const budgetEnabled = createForm.querySelector('#budgetEnabled').checked;
+          const budgetMode = createForm.querySelector('input[name="roomBudgetMode"]:checked')?.value || 'flexible';
+          const newRoom = StorageManager.createRoom({
+            name: createForm.querySelector('#roomName').value.trim(),
+            description: createForm.querySelector('#roomDescription').value.trim(),
+            category: createForm.querySelector('#roomCategory').value,
+            mode: createForm.querySelector('input[name="roomMode"]:checked').value,
+            budgetEnabled: budgetEnabled,
+            budgetMode: budgetMode,
+            budget: budgetEnabled ? Number(createForm.querySelector('#roomBudgetAmount').value) : 0,
+            perMemberBudget: budgetEnabled ? Number(createForm.querySelector('#roomPerMemberBudget')?.value || 0) : 0,
+            freeDeliveryThreshold: budgetEnabled ? Number(createForm.querySelector('#freeDeliveryThreshold').value) : 0
+          });
+          Utils.showToast('Room Created!', `Entering ${newRoom.name}...`, 'success');
+          setTimeout(() => {
+            window.location.href = `room.html?code=${newRoom.code}`;
+          }, 600);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+

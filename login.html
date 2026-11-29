@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign In — Cartora</title>
+  <title>Sign In â€” Cartora</title>
   <meta name="description" content="Sign into Cartora collaborative shopping management platform.">
 
   <!-- Google Fonts: Inter -->
@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="css/luxury-reference.css">
   <link rel="stylesheet" href="css/cartora-ui.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mobile-fix.css">
 
   <style>
     .auth-page-wrapper {
@@ -109,7 +110,7 @@
       </div>
 
       <div class="d-flex justify-content-between align-items-center text-muted small">
-        <span>© 2026 Cartora Inc.</span>
+        <span>Â© 2026 Cartora Inc.</span>
         <span>Champagne Gold Edition</span>
       </div>
     </div>
@@ -150,7 +151,7 @@
               <a href="forgot-password.html" class="text-gold-gradient text-decoration-none small fw-semibold">Forgot Password?</a>
             </div>
             <div class="password-input-wrapper">
-              <input type="password" class="form-control-luxury w-100" id="loginPassword" placeholder="••••••••••••" value="" required>
+              <input type="password" class="form-control-luxury w-100" id="loginPassword" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" value="" required>
               <button class="btn-password-inside btn-password-toggle" type="button" data-target="loginPassword" aria-label="Toggle password visibility">
                 <i data-lucide="eye" class="w-4 h-4"></i>
               </button>
@@ -163,7 +164,7 @@
               <span class="small text-secondary">Remember session</span>
             </label>
             <button type="button" id="btnFillDemoCreds" class="btn btn-link p-0 text-decoration-none small text-gold-gradient fw-semibold">
-              ⚡ Fill Demo Credentials
+              âš¡ Fill Demo Credentials
             </button>
           </div>
 
@@ -188,7 +189,7 @@
   <!-- Forgot Password Modal -->
   <div class="modal fade" id="forgotPasswordModal" tabindex="-1" aria-labelledby="forgotPasswordTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content modal-content-cartora">
+      <div class="modal-content modal-content-cartora cartora-modal-content">
         <div class="modal-header modal-header-cartora">
           <div class="d-flex align-items-center gap-2">
             <div class="stat-icon info" style="width: 36px; height: 36px;">
@@ -253,7 +254,7 @@
       const urlParams = new URLSearchParams(window.location.search);
       if (urlParams.get('status') === 'password_updated') {
         alertBox.className = 'alert alert-success d-block mb-3';
-        alertBox.textContent = '✓ Your password has been successfully updated. Please sign in with your new password.';
+        alertBox.textContent = 'âœ“ Your password has been successfully updated. Please sign in with your new password.';
       } else if (urlParams.get('reason') === 'unauthorized') {
         alertBox.className = 'alert alert-warning d-block mb-3';
         alertBox.textContent = 'Please sign in to access the requested protected page.';
@@ -308,10 +309,10 @@
         alertBox.className = 'alert d-none';
 
         try {
-          const result = await window.CartoraAuth.signIn(emailInput.value.trim(), passInput.value);
+          const result = await window.CartoraAuth.signIn({ email: emailInput.value.trim(), password: passInput.value });
           
           alertBox.className = 'alert alert-success d-block mb-3';
-          alertBox.textContent = result.isDemo ? '✓ Demo access granted! Redirecting to dashboard...' : '✓ Successfully signed in! Redirecting...';
+          alertBox.textContent = result.isDemo ? 'âœ“ Demo access granted! Redirecting to dashboard...' : 'âœ“ Successfully signed in! Redirecting...';
 
           setTimeout(() => {
             const redirectUrl = urlParams.get('redirect');
@@ -365,7 +366,7 @@
             if (window.CartoraSupabase && window.CartoraSupabase.isConfigured()) {
               await window.CartoraAuth.resetPasswordForEmail(email);
               forgotAlert.className = 'alert alert-success d-block';
-              forgotAlert.textContent = `✓ Password reset link sent to ${email}. Please check your inbox.`;
+              forgotAlert.textContent = `âœ“ Password reset link sent to ${email}. Please check your inbox.`;
             } else {
               forgotAlert.className = 'alert alert-info d-block';
               forgotAlert.textContent = `Demo Mode: Password reset instructions simulated for ${email}.`;
@@ -389,3 +390,4 @@
   <script src="js/cartora-ui.js"></script>
 </body>
 </html>
+

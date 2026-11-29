@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Wishlist — Cartora</title>
+  <meta name="description" content="Your personal and collaborative saved shopping wishlist. Transfer saved products directly to active room carts.">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Cartora CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/luxury-reference.css">
+  <link rel="stylesheet" href="css/cartora-ui.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Universal Luxury Header -->
+  <header class="luxury-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html" class="luxury-brand-logo text-decoration-none">
+          <img src="assets/logo/cartora-icon.svg" alt="Cartora Logo" width="34" height="34">
+          <span class="luxury-brand-title text-gold-gradient">CARTORA</span>
+        </a>
+        <div class="vr mx-2 d-none d-md-block opacity-25"></div>
+        <a href="dashboard.html" class="btn-gold-outline py-1 px-3 d-none d-sm-inline-flex" style="font-size: 0.85rem;">
+          <i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i> Rooms
+        </a>
+      </div>
+
+      <div class="luxury-header-actions">
+        <!-- Theme Switcher -->
+        <button type="button" class="luxury-header-icon-btn theme-toggle-btn" aria-label="Toggle Theme" title="Switch Theme" onclick="window.CartoraUI.toggleTheme()">
+          <span class="theme-icon-container"><i data-lucide="sun" class="w-4 h-4 text-warning"></i></span>
+        </button>
+
+        <!-- Cart -->
+        <a href="cart.html" class="luxury-header-icon-btn" title="Shared Cart">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse luxury-cart-count">3</span>
+        </a>
+
+        <!-- Notifications -->
+        <a href="notifications.html" class="luxury-header-icon-btn" title="Notifications">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="luxury-badge-pulse">3</span>
+        </a>
+
+        <!-- Profile -->
+        <a href="profile.html" class="d-flex align-items-center text-decoration-none">
+          <div class="avatar avatar-sm" style="background: var(--gold-gradient); color: #080808; font-weight: 700;">AR</div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="page-luxury-wrapper">
+    <div class="container">
+
+      <!-- Banner -->
+      <div class="page-banner-luxury glass-panel-luxury illuminated-border">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div>
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="cartora-badge badge-gold"><i data-lucide="heart" class="w-3.5 h-3.5"></i> Personal &amp; Shared Saves</span>
+              <span class="cartora-badge badge-demo">Instant Transfer</span>
+            </div>
+            <h1 class="page-banner-title">Saved Wishlist</h1>
+            <p class="page-banner-desc">
+              Curate items for future shopping runs. Transfer any saved product directly into active room carts with one click.
+            </p>
+          </div>
+          <button class="btn-gold-luxury py-2 px-3" onclick="if (window.CartoraSearch) window.CartoraSearch.openDrawer();">
+            <i data-lucide="search" class="w-4 h-4"></i> Browse Catalog (200+)
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Sort Filter Bar -->
+      <div class="glass-panel-luxury p-3 rounded-4 illuminated-border mb-4">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-7">
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-end-0" style="border-color: var(--border-color); color: var(--gold-primary);">
+                <i data-lucide="search" class="w-4 h-4"></i>
+              </span>
+              <input type="text" class="form-control-luxury border-start-0 ps-0" id="wishlistSearchInput" placeholder="Filter saved items by name, brand, or category..." oninput="filterWishlist(this.value)">
+            </div>
+          </div>
+          <div class="col-md-5">
+            <div class="d-flex justify-content-md-end align-items-center gap-2">
+              <span class="small text-muted">Sort:</span>
+              <select class="form-select-luxury py-1 px-3" id="wishlistSort" onchange="sortWishlist(this.value)" style="font-size: 0.85rem; width: auto;">
+                <option value="recent" selected>Recently Added</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name">Name (A-Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wishlist Items Grid -->
+      <div class="row g-4" id="wishlistGrid">
+        <!-- Item 1: Headphones -->
+        <div class="col-sm-6 col-lg-4 col-xl-3 wishlist-item-col" data-name="Active Noise Cancelling Wireless Headphones" data-price="2499" data-category="Electronics" id="wishItem-headphones">
+          <div class="luxury-product-card p-3 glass-panel-luxury illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="product-img-wrapper mb-3 position-relative">
+                <img src="assets/images/hero-headphones-realistic.png" alt="Headphones">
+                <button type="button" class="btn btn-sm btn-dark position-absolute top-0 end-0 m-2 rounded-circle p-1" style="background: rgba(0,0,0,0.6); border: none;" onclick="removeWishlistItem('wishItem-headphones', 'Headphones')" title="Remove">
+                  <i data-lucide="x" class="w-4 h-4 text-white"></i>
+                </button>
+              </div>
+              <small class="text-gold-gradient fw-bold text-uppercase d-block mb-1" style="font-size: 0.72rem;">Sony • Electronics</small>
+              <h5 class="fw-bold text-white text-truncate mb-2" title="Active Noise Cancelling Wireless Headphones">Active Noise Cancelling Headphones</h5>
+              <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="fs-5 fw-bold text-gold-gradient">₹2,499.00</span>
+                <span class="text-muted text-decoration-line-through small">₹3,999.00</span>
+              </div>
+            </div>
+
+            <div class="pt-2 border-top border-subtle d-flex gap-2">
+              <button class="btn-gold-luxury btn-sm flex-fill py-2" onclick="moveToRoomCart('elec-01', 'Active Noise Cancelling Headphones', 'CART-4092')">
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i> Move to Cart
+              </button>
+              <a href="product-details.html?id=elec-01" class="btn-gold-outline btn-sm py-2 px-2" title="View Details">
+                <i data-lucide="eye" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Sneakers -->
+        <div class="col-sm-6 col-lg-4 col-xl-3 wishlist-item-col" data-name="Nike Air Jordan 1 Low Classic Edition" data-price="3999" data-category="Fashion" id="wishItem-sneakers">
+          <div class="luxury-product-card p-3 glass-panel-luxury illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="product-img-wrapper mb-3 position-relative">
+                <img src="assets/images/product-sneakers.jpg" alt="Nike Air Jordan">
+                <button type="button" class="btn btn-sm btn-dark position-absolute top-0 end-0 m-2 rounded-circle p-1" style="background: rgba(0,0,0,0.6); border: none;" onclick="removeWishlistItem('wishItem-sneakers', 'Sneakers')" title="Remove">
+                  <i data-lucide="x" class="w-4 h-4 text-white"></i>
+                </button>
+              </div>
+              <small class="text-gold-gradient fw-bold text-uppercase d-block mb-1" style="font-size: 0.72rem;">Nike • Fashion</small>
+              <h5 class="fw-bold text-white text-truncate mb-2" title="Nike Air Jordan 1 Low Classic Edition">Nike Air Jordan 1 Low Classic</h5>
+              <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="fs-5 fw-bold text-gold-gradient">₹3,999.00</span>
+                <span class="text-muted text-decoration-line-through small">₹5,499.00</span>
+              </div>
+            </div>
+
+            <div class="pt-2 border-top border-subtle d-flex gap-2">
+              <button class="btn-gold-luxury btn-sm flex-fill py-2" onclick="moveToRoomCart('fash-01', 'Nike Air Jordan 1 Low', 'CART-4092')">
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i> Move to Cart
+              </button>
+              <a href="product-details.html?id=fash-01" class="btn-gold-outline btn-sm py-2 px-2" title="View Details">
+                <i data-lucide="eye" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: Watches -->
+        <div class="col-sm-6 col-lg-4 col-xl-3 wishlist-item-col" data-name="Fossil Neutra Chronograph Amber Glass Watch" data-price="6499" data-category="Fashion" id="wishItem-watches">
+          <div class="luxury-product-card p-3 glass-panel-luxury illuminated-border h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="product-img-wrapper mb-3 position-relative">
+                <img src="assets/images/product-watches.jpg" alt="Fossil Neutra Watch">
+                <button type="button" class="btn btn-sm btn-dark position-absolute top-0 end-0 m-2 rounded-circle p-1" style="background: rgba(0,0,0,0.6); border: none;" onclick="removeWishlistItem('wishItem-watches', 'Fossil Watch')" title="Remove">
+                  <i data-lucide="x" class="w-4 h-4 text-white"></i>
+                </button>
+              </div>
+              <small class="text-gold-gradient fw-bold text-uppercase d-block mb-1" style="font-size: 0.72rem;">Fossil • Accessories</small>
+              <h5 class="fw-bold text-white text-truncate mb-2" title="Fossil Neutra Chronograph Amber Glass Watch">Fossil Neutra Chronograph</h5>
+              <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="fs-5 fw-bold text-gold-gradient">₹6,499.00</span>
+                <span class="text-muted text-decoration-line-through small">₹8,999.00</span>
+              </div>
+            </div>
+
+            <div class="pt-2 border-top border-subtle d-flex gap-2">
+              <button class="btn-gold-luxury btn-sm flex-fill py-2" onclick="moveToRoomCart('fash-03', 'Fossil Neutra Watch', 'CART-4092')">
+                <i data-lucide="shopping-bag" class="w-4 h-4"></i> Move to Cart
+              </button>
+              <a href="product-details.html?id=fash-03" class="btn-gold-outline btn-sm py-2 px-2" title="View Details">
+                <i data-lucide="eye" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="wishlistEmptyState" class="empty-state-luxury d-none">
+        <div class="empty-state-icon-box">
+          <i data-lucide="heart" class="w-8 h-8 text-gold-gradient"></i>
+        </div>
+        <h4 class="empty-state-title">Your Wishlist is Empty</h4>
+        <p class="empty-state-desc">Save items from the catalog or shared room carts to track availability and plan group orders.</p>
+        <button class="btn-gold-luxury" onclick="if (window.CartoraSearch) window.CartoraSearch.openDrawer();">
+          <i data-lucide="search" class="w-4 h-4"></i> Explore Catalog (200+)
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation Dock -->
+  <nav class="floating-bottom-nav" aria-label="Bottom Navigation">
+    <a href="index.html" class="floating-nav-item" title="Home">
+      <i data-lucide="home" class="w-4 h-4 mb-1"></i>
+      <span>Home</span>
+    </a>
+    <a href="dashboard.html" class="floating-nav-item" title="Rooms Dashboard">
+      <i data-lucide="users" class="w-4 h-4 mb-1"></i>
+      <span>Rooms</span>
+    </a>
+    <a href="cart.html" class="floating-nav-item" title="Shared Cart">
+      <i data-lucide="shopping-bag" class="w-4 h-4 mb-1"></i>
+      <span class="floating-nav-badge luxury-cart-count">3</span>
+      <span>Cart</span>
+    </a>
+    <a href="orders.html" class="floating-nav-item" title="Orders">
+      <i data-lucide="package" class="w-4 h-4 mb-1"></i>
+      <span>Orders</span>
+    </a>
+    <a href="profile.html" class="floating-nav-item" title="User Profile">
+      <i data-lucide="user" class="w-4 h-4 mb-1"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/products-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/realtime-service.js"></script>
+  <script src="js/cart-service.js"></script>
+  <script src="js/cartora-ui.js"></script>
+
+  <script>
+    function removeWishlistItem(itemId, name) {
+      const card = document.getElementById(itemId);
+      if (card) {
+        card.remove();
+        window.CartoraUI.showToast('Removed from Wishlist', `${name} removed.`, 'info');
+        checkEmpty();
+      }
+    }
+
+    async function moveToRoomCart(productId, name, roomCode) {
+      if (window.CartoraCartService) {
+        try {
+          const res = await window.CartoraCartService.addItemFromCatalog(productId, roomCode, { quantity: 1 });
+          if (res.duplicateDetected) {
+            if (confirm(`Duplicate Product Alert!\n${res.duplicateInfo.reason}\n\nClick OK to merge and increase existing item quantity (+1).`)) {
+              await window.CartoraCartService.resolveDuplicateMerge(res.duplicateInfo.existingItem.id, 1);
+              window.CartoraUI.showToast('Quantity Increased', `Merged with existing item in ${roomCode}.`, 'success');
+            }
+          } else {
+            window.CartoraUI.showToast('Moved to Cart', `${name} transferred to ${roomCode}.`, 'success');
+          }
+        } catch (err) {
+          window.CartoraUI.showToast('Action Blocked', err.message, 'error');
+        }
+      } else if (window.CartoraSearch && typeof window.CartoraSearch.addToRoomCart === 'function') {
+        const res = window.CartoraSearch.addToRoomCart(productId, 1, roomCode);
+        if (res.success) {
+          window.CartoraUI.showToast('Moved to Cart', `${name} added to ${roomCode}.`, 'success');
+        } else {
+          window.CartoraUI.showToast('Added to Cart', `${name} transferred to room cart.`, 'success');
+        }
+      } else {
+        window.CartoraUI.showToast('Moved to Cart', `${name} transferred to ${roomCode}.`, 'success');
+      }
+    }
+
+    function filterWishlist(query) {
+      const term = query.toLowerCase().trim();
+      const items = document.querySelectorAll('.wishlist-item-col');
+      let visible = 0;
+      items.forEach(item => {
+        const name = (item.getAttribute('data-name') || '').toLowerCase();
+        const cat = (item.getAttribute('data-category') || '').toLowerCase();
+        if (name.includes(term) || cat.includes(term)) {
+          item.classList.remove('d-none');
+          visible++;
+        } else {
+          item.classList.add('d-none');
+        }
+      });
+      if (visible === 0 && term) {
+        document.getElementById('wishlistEmptyState').classList.remove('d-none');
+      } else {
+        document.getElementById('wishlistEmptyState').classList.add('d-none');
+      }
+    }
+
+    function sortWishlist(criteria) {
+      const grid = document.getElementById('wishlistGrid');
+      const items = Array.from(grid.querySelectorAll('.wishlist-item-col'));
+      if (criteria === 'price-asc') {
+        items.sort((a, b) => Number(a.getAttribute('data-price')) - Number(b.getAttribute('data-price')));
+      } else if (criteria === 'price-desc') {
+        items.sort((a, b) => Number(b.getAttribute('data-price')) - Number(a.getAttribute('data-price')));
+      } else if (criteria === 'name') {
+        items.sort((a, b) => a.getAttribute('data-name').localeCompare(b.getAttribute('data-name')));
+      }
+      items.forEach(item => grid.appendChild(item));
+    }
+
+    function checkEmpty() {
+      const items = document.querySelectorAll('.wishlist-item-col');
+      if (items.length === 0) {
+        document.getElementById('wishlistEmptyState').classList.remove('d-none');
+      }
+    }
+  </script>
+</body>
+</html>
