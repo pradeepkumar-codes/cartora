@@ -626,3 +626,32 @@ img {
     height: 36px !important;
   }
 }
+
+/* Mobile Create Room Modal Scroll Fix */
+@media (max-width: 991px) {
+    #createRoomModal {
+        overflow-y: auto !important;
+    }
+
+    #createRoomModal .modal-dialog {
+        margin: 8px auto !important;
+        width: calc(100% - 16px) !important;
+        max-height: calc(100dvh - 16px);
+    }
+
+    #createRoomModal .modal-content {
+        max-height: calc(100dvh - 16px);
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+    }
+
+    #createRoomModal .modal-body {
+        min-height: 0;
+        overflow-y: auto !important;
+    }
+
+    #createRoomModal .modal-footer {
+        flex-shrink: 0;
+    }
+}
