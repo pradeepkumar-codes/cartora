@@ -35,13 +35,13 @@
       currentRoomCode = codeParam.trim().toUpperCase();
     } else {
       try {
-        const active = localStorage.getItem('cartora_active_room_code');
+        const active = sessionStorage.getItem('cartora_active_room_code');
         if (active) currentRoomCode = active.trim().toUpperCase();
       } catch (e) {}
     }
 
     try {
-      localStorage.setItem('cartora_active_room_code', currentRoomCode);
+      sessionStorage.setItem('cartora_active_room_code', currentRoomCode);
     } catch (e) {}
 
     // 2. Setup event listeners
@@ -1155,7 +1155,7 @@
   window.switchRoom = function (code, name) {
     currentRoomCode = code.toUpperCase();
     try {
-      localStorage.setItem('cartora_active_room_code', currentRoomCode);
+      sessionStorage.setItem('cartora_active_room_code', currentRoomCode);
     } catch (e) {}
 
     if (window.CartoraRealtimeService && typeof window.CartoraRealtimeService.subscribeToRoom === 'function') {

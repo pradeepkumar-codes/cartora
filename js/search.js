@@ -86,7 +86,7 @@ const CartoraSearch = {
 
   initActiveRoom() {
     if (typeof localStorage !== 'undefined') {
-      const storedRoom = localStorage.getItem(this.activeRoomKey);
+      const storedRoom = sessionStorage.getItem(this.activeRoomKey);
       if (storedRoom) {
         this.state.activeRoomCode = storedRoom;
       } else {
@@ -95,7 +95,7 @@ const CartoraSearch = {
           const rooms = sm.getRooms();
           if (rooms && rooms.length > 0) {
             this.state.activeRoomCode = rooms[0].code;
-            localStorage.setItem(this.activeRoomKey, rooms[0].code);
+            sessionStorage.setItem(this.activeRoomKey, rooms[0].code);
           }
         }
       }
@@ -127,7 +127,7 @@ const CartoraSearch = {
   setActiveRoom(roomCode) {
     this.state.activeRoomCode = roomCode;
     if (typeof localStorage !== 'undefined') {
-      localStorage.setItem(this.activeRoomKey, roomCode);
+      sessionStorage.setItem(this.activeRoomKey, roomCode);
     }
     if (typeof document !== 'undefined') {
       this.updateTargetRoomUI();

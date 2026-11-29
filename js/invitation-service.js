@@ -22,7 +22,7 @@
      * Create a new room invitation with expiration and usage limits
      */
     async createInvitation(roomCode, { expiresHours = 168, maxUses = null, recipientEmail = null } = {}) {
-      if (window.CartoraRepository) {
+      if (window.CartoraRepository && window.CartoraAuth?.getMode?.() === 'supabase') {
         return await window.CartoraRepository.createRoomInvitation(roomCode, {
           expiresHours,
           maxUses,

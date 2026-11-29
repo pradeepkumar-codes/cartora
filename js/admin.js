@@ -22,7 +22,7 @@
     if (codeParam) {
       currentRoomCode = codeParam.trim().toUpperCase();
     } else {
-      const active = localStorage.getItem('cartora_active_room_code');
+      const active = sessionStorage.getItem('cartora_active_room_code');
       if (active) currentRoomCode = active.trim().toUpperCase();
     }
 

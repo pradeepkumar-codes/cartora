@@ -69,7 +69,7 @@
         return roomCode.trim().toUpperCase();
       }
       try {
-        const active = localStorage.getItem('cartora_active_room_code');
+        const active = sessionStorage.getItem('cartora_active_room_code');
         if (active) return active.trim().toUpperCase();
       } catch (e) {}
       return 'CART-4092';

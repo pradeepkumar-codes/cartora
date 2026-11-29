@@ -437,7 +437,10 @@
             document.getElementById('successCardTitle').textContent = 'Welcome to the Cart!';
             document.getElementById('successCardMessage').textContent = `You are now a member of ${currentPreviewRoom ? currentPreviewRoom.name : 'this room'}.`;
             actionBtn.textContent = 'Enter Shopping Cart';
-            actionBtn.href = `room.html?code=${currentPreviewRoom ? currentPreviewRoom.code : 'CART-4092'}`;
+            const joinedCode = res.roomCode || currentPreviewRoom?.code;
+            if (!joinedCode) throw new Error('Joined room code unavailable.');
+            sessionStorage.setItem('cartora_active_room_code', joinedCode);
+            actionBtn.href = `room.html?code=${encodeURIComponent(joinedCode)}`;
 
             setTimeout(() => {
               window.location.href = actionBtn.href;

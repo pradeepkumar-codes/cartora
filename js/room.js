@@ -56,6 +56,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       return;
     }
 
+    sessionStorage.setItem('cartora_active_room_code', workspaceState.room.code);
+    document.querySelectorAll('a[href="cart.html"]').forEach(a => { a.href = 'cart.html?code=' + encodeURIComponent(workspaceState.room.code); });
     renderRoomHeader();
     renderBudgetBar();
     await renderActiveTab();
@@ -93,6 +95,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Storage listeners
     window.addEventListener('cartora:items-updated', async () => {
       await refreshRoomData();
+      if (!workspaceState.room) return;
+      renderRoomHeader();
       renderBudgetBar();
       await renderActiveTab();
     });
@@ -792,7 +796,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
 
       try {
-        window.StorageManager.addItem(newItem);
+        const saved = window.StorageManager.addItem(newItem);
+        window.StorageManager.logActivity(r.code, 'item_added', { targetId: saved.id, targetName: saved.name, updatedValue: { quantity: saved.quantity, price: saved.price } });
       } catch (err) {
         Utils.showToast('Budget Blocked', err.message, 'error');
         return;

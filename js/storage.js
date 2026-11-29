@@ -398,7 +398,7 @@ const Storage = {
     // Cross-tab synchronization
     window.addEventListener('storage', (event) => {
       if (event.storageArea === localStorage) {
-        if (event.key === STORAGE_KEYS.ITEMS) {
+        if (event.key === STORAGE_KEYS.ITEMS || event.key === STORAGE_KEYS.ACTIVITY) {
           window.dispatchEvent(new CustomEvent('cartora:items-updated'));
         }
 
@@ -857,6 +857,11 @@ const Storage = {
 
   // User Profile
   getCurrentUser() {
+    const user = window.CartoraAuth?.getUser?.();
+    if (user) {
+      const name = user.user_metadata?.full_name || user.email || "Demo user";
+      return { id: user.id, name, email: user.email, avatar: name.slice(0, 2).toUpperCase() };
+    }
     try {
       const u = JSON.parse(localStorage.getItem(STORAGE_KEYS.USER));
       if (u) return u;

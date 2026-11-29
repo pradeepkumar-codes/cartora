@@ -15,22 +15,7 @@
         return await window.CartoraRepository.getRoomMembers(roomCode);
       }
 
-      // Demo mode fallback
-      const room = window.StorageManager.getRoomByCode(roomCode);
-      const members = [
-        { id: 'user-alex', name: 'Alex Rivera (You)', role: 'owner', status: 'approved', avatar: 'AR' },
-        { id: 'user-sarah', name: 'Sarah Lin', role: 'co-admin', status: 'approved', avatar: 'SL' },
-        { id: 'user-marcus', name: 'Marcus Vance', role: 'member', status: 'approved', avatar: 'MV' },
-        { id: 'user-elena', name: 'Elena Rostova', role: 'member', status: 'approved', avatar: 'ER' }
-      ];
-
-      const pendingKey = 'cartora_demo_pending_members_' + roomCode;
-      const pending = JSON.parse(localStorage.getItem(pendingKey) || '[]');
-
-      return {
-        approvedMembers: members,
-        pendingRequests: pending
-      };
+      return window.StorageManager.getRoomMembers(roomCode);
     }
 
     /**
@@ -57,41 +42,29 @@
         throw new Error('Incorrect room password.');
       }
 
-      if (room.membersCount >= (room.memberLimit || 10)) {
-        throw new Error('Room has reached its maximum member capacity.');
+      roomCode = room.code.toUpperCase();
+      const user = window.CartoraAuth?.getUser?.();
+      if (!user?.id) throw new Error('Please sign in first.');
+      const { approvedMembers, pendingRequests } = window.StorageManager.getRoomMembers(roomCode);
+      if (approvedMembers.some(m => m.id === user.id)) return { success: true, status: 'approved', roomCode };
+      if (pendingRequests.some(m => m.id === user.id)) return { success: true, status: 'pending', roomCode };
+      if (approvedMembers.length >= (room.memberLimit || 10)) throw new Error('Room is full.');
+      const name = user.user_metadata?.full_name || user.email || 'Demo member';
+      const member = { id: user.id, name, email: user.email, role: 'member', status: 'approved', avatar: name.slice(0,2).toUpperCase(), canAddItems: true, canApproveItems: false, canInvite: true };
+      if (room.permissions?.joinApproval) {
+        pendingRequests.push({ ...member, status: 'pending' });
+        localStorage.setItem('cartora_demo_pending_members_' + roomCode, JSON.stringify(pendingRequests));
+        return { success: true, status: 'pending', requiresApproval: true, roomCode };
       }
-
-      const requiresApproval = Boolean(room.permissions?.joinApproval);
-      if (requiresApproval) {
-        const pendingKey = 'cartora_demo_pending_members_' + roomCode;
-        const pending = JSON.parse(localStorage.getItem(pendingKey) || '[]');
-        const user = window.CartoraAuth?.getUser();
-        const pendingUser = {
-          id: user?.id || 'demo-req-' + Date.now(),
-          name: user?.user_metadata?.full_name || 'New Shopper',
-          role: 'member',
-          status: 'pending',
-          avatar: 'NS',
-          requested_at: new Date().toISOString()
-        };
-        pending.push(pendingUser);
-        localStorage.setItem(pendingKey, JSON.stringify(pending));
-
-        return {
-          success: true,
-          status: 'pending',
-          requiresApproval: true,
-          message: 'Your request to join has been submitted for admin approval.'
-        };
-      }
-
-      // Direct join
-      room.membersCount = (room.membersCount || 1) + 1;
-      window.StorageManager.updateRoom(roomCode, { membersCount: room.membersCount });
+      approvedMembers.push(member);
+      localStorage.setItem('cartora_demo_members_' + roomCode, JSON.stringify(approvedMembers));
+      window.StorageManager.updateRoom(roomCode, { membersCount: approvedMembers.length });
+      window.StorageManager.logActivity(roomCode, 'member_joined', { targetType: 'member', targetId: user.id, targetName: name });
 
       return {
         success: true,
         status: 'approved',
+        roomCode,
         requiresApproval: false,
         message: 'Successfully joined room!'
       };
@@ -107,11 +80,18 @@
         return await window.CartoraRepository.joinViaInvitation(inviteToken, password);
       }
 
-      return {
-        success: true,
-        status: 'approved',
-        message: 'Joined room via invitation link.'
-      };
+      for (const room of window.StorageManager.getRooms()) {
+        const key = 'cartora_demo_invites_' + room.code;
+        const invites = JSON.parse(localStorage.getItem(key) || '[]');
+        const invite = invites.find(i => i.invite_token === inviteToken);
+        if (!invite) continue;
+        if (invite.is_revoked || Date.parse(invite.expires_at) <= Date.now() || (invite.max_uses != null && invite.uses_count >= invite.max_uses)) throw new Error('Invitation expired or unavailable.');
+        const result = await this.joinRoom(room.code, password);
+        invite.uses_count = (invite.uses_count || 0) + 1;
+        localStorage.setItem(key, JSON.stringify(invites));
+        return { ...result, roomCode: room.code };
+      }
+      throw new Error('Invitation not found.');
     }
 
     /**
@@ -122,24 +102,9 @@
         return await window.CartoraRepository.respondToJoinRequest(roomCode, userId, approve);
       }
 
-      // Demo mode fallback
-      const pendingKey = 'cartora_demo_pending_members_' + roomCode;
-      let pending = JSON.parse(localStorage.getItem(pendingKey) || '[]');
-      pending = pending.filter(p => p.id !== userId);
-      localStorage.setItem(pendingKey, JSON.stringify(pending));
-
-      if (approve) {
-        const room = window.StorageManager.getRoomByCode(roomCode);
-        if (room) {
-          window.StorageManager.updateRoom(roomCode, { membersCount: (room.membersCount || 1) + 1 });
-        }
-      }
-
-      return {
-        success: true,
-        action: approve ? 'approved' : 'declined',
-        message: approve ? 'Member request approved!' : 'Member request declined.'
-      };
+      const room = window.StorageManager.getRoomByCode(roomCode);
+      if (!room || room.adminId !== window.CartoraAuth?.getUser?.()?.id) throw new Error('Only the owner can review requests.');
+      return window.StorageManager.manageMember(roomCode, userId, approve ? 'approve_join' : 'reject_join');
     }
 
     /**
